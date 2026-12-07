@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>One Step Desk</title>
+<style>
+:root{font:18px/1.5 system-ui,sans-serif;color:#132d36;background:#f1f4ed}
+*{box-sizing:border-box}body{max-width:760px;margin:auto;padding:clamp(14px,4vw,40px)}
+h1{font:clamp(37px,7vw,62px)/1.1 Georgia,serif;margin:0 0 6px}p{margin:.45em 0 1em}section{background:#fffef8;border:2px solid #536e6b;border-radius:8px;padding:clamp(14px,4vw,28px);margin:18px 0}label{display:block;font-weight:650}textarea{display:block;width:100%;min-height:145px;padding:.6em;font:inherit;color:inherit;background:white;border:2px solid #526966}button{padding:.55em .88em;min-height:44px;border:2px solid #245659;border-radius:4px;background:white;color:#143638;font:inherit;cursor:pointer}button.main{background:#184d50;color:white}.controls{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}.quiet{background:#1e3034;color:#f4f1dd}.quiet section{color:#f9f4df;background:#243a40;border-color:#91aca3}.big{font-size:1.25rem}button:focus-visible,textarea:focus-visible,input:focus-visible,h2:focus-visible{outline:4px solid #df8c28;outline-offset:3px}button:disabled{opacity:.55;cursor:default}fieldset{border:0;padding:0}fieldset label{display:inline-flex;align-items:center;font-weight:400;gap:.35em;margin-right:1em}input{width:20px;height:20px}[hidden]{display:none}#item{overflow-wrap:anywhere;margin:10px 0}#count{font-weight:650;color:#465b59}.quiet #count{color:#bfd5ca}legend{font-size:1rem;font-weight:600}#state{min-height:1.4em}
+</style><main><h1>One Step Desk</h1><p>Work through written instructions one step at a time, at your own pace.</p>
+<section id="edit"><label for="notes">Instructions · one step per line</label><p id="hint">Use your own list or edit the example. Blank lines are skipped.</p><textarea id="notes" aria-describedby="hint">Find the room number on your timetable.
+Open the building map.
+Locate the lift or stairs nearest your entrance.
+Write the room number and floor on a note.</textarea><div class="controls"><button id="begin" class="main">Start my steps</button></div></section>
+<section id="reader" hidden><p id="count"></p><h2 id="item" tabindex="-1"></h2><div class="controls"><button id="advance" class="main">Done · next step</button><button id="back">Previous step</button><button id="pause">Pause</button><button id="change">Edit list</button></div></section>
+<section id="paused" hidden><h2 id="pauseTitle" tabindex="-1">Paused</h2><p id="where"></p><button id="resume" class="main">Resume here</button></section>
+<section id="finish" hidden><h2 id="finishedTitle" tabindex="-1">All steps complete</h2><p id="summary"></p><div class="controls"><button id="again" class="main">Repeat these steps</button><button id="newList">Edit list</button></div></section>
+<fieldset><legend>Reading preferences</legend><label><input type="checkbox" id="larger">Larger text</label><label><input type="checkbox" id="dark">Dark background</label></fieldset><p aria-live="polite" id="state"></p><p>Instructions stay in this tab. Closing or refreshing the page clears your list.</p></main><script>
+const el=id=>document.getElementById(id);let steps=[],position=0;
+function parseList(s){return s.split(/\r?\n/).map(t=>t.trim()).filter(Boolean)}
+function view(id){for(const s of ['edit','reader','paused','finish'])el(s).hidden=s!==id;el('state').textContent=''}
+function reader(){view('reader');el('count').textContent='Step '+(position+1)+' of '+steps.length;el('item').textContent=steps[position];el('advance').textContent=position===steps.length-1?'Finish list':'Done · next step';el('back').disabled=position===0;el('item').focus()}
+function edit(){view('edit');el('notes').focus()}
+el('begin').onclick=()=>{const list=parseList(el('notes').value);if(!list.length){el('state').textContent='Enter at least one instruction to start.';el('notes').focus();return}const old=steps[position];if(list[position]!==old)position=Math.max(0,list.indexOf(old));steps=list;reader()};
+el('back').onclick=()=>{if(position){position--;reader()}};
+el('advance').onclick=()=>{if(position+1<steps.length){position++;reader()}else{view('finish');el('summary').textContent='You completed '+steps.length+(steps.length===1?' step.':' steps.');el('finishedTitle').focus()}};
+el('pause').onclick=()=>{view('paused');el('where').textContent='Your place is saved at step '+(position+1)+' of '+steps.length+' until this tab closes.';el('pauseTitle').focus()};
+el('resume').onclick=reader;el('change').onclick=edit;el('newList').onclick=edit;el('again').onclick=()=>{position=0;reader()};
+el('larger').onchange=()=>document.body.classList.toggle('big',el('larger').checked);
+el('dark').onchange=()=>document.body.classList.toggle('quiet',el('dark').checked);
+</script></html>
