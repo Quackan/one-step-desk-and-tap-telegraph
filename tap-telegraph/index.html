@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tap Telegraph | Morse timing lab</title>
+<style>
+:root{color-scheme:dark;font-family:"Segoe UI",sans-serif;color:#f6edcf;background:#122526}*{box-sizing:border-box}
+body{max-width:840px;margin:auto;padding:clamp(20px,5vw,55px)}h1{font:normal clamp(48px,8vw,78px)/.94 Georgia,serif;margin:18px 0}h2{font-size:18px;letter-spacing:.03em;margin:0 0 12px}
+p{line-height:1.5;color:#c4d3c8}.top{color:#ffbd83;text-transform:uppercase;letter-spacing:.2em;font:12px Consolas,monospace}
+.panel{border:1px solid #536d67;padding:19px;border-radius:8px;margin:14px 0;background:#193030}
+.controls{display:flex;gap:8px;flex-wrap:wrap}button{background:#294440;border:1px solid #63817a;border-radius:5px;color:#fff7dd;font:inherit;padding:9px 14px;cursor:pointer}
+button:focus-visible{outline:3px solid #fff}button:disabled{opacity:.48;cursor:auto}#key{touch-action:none;user-select:none;background:#e7bb86;color:#202c29;border:0;border-bottom:4px solid #957954;font-weight:700;min-height:70px;min-width:210px}#key.down{background:#ffa85b;border-bottom-width:1px}
+output{font:32px Consolas,monospace;color:#ffe0a6;overflow-wrap:anywhere;display:block;min-height:1.4em}.small{font-size:14px}summary{cursor:pointer;color:#d8d5af}#pulses{letter-spacing:.2em;color:#aae2cd}.quiet{margin:7px 0;color:#acbeb7}#model{font:14px Consolas,monospace}.label{font-size:12px;color:#aabbac;letter-spacing:.08em;text-transform:uppercase}
+</style>
+<main>
+<div class="top">Signal workshop</div><h1>Tap Telegraph</h1>
+<p>Teach a decoder the difference between your short and long taps. Then send a word with one key.</p>
+<section class="panel"><h2>1. Set your timing</h2><p id="guide">Try the sample operator, or calibrate with your own taps.</p>
+<div class="controls"><button id="cal">Calibrate my taps</button><button id="demo">Play SOS example</button></div><p id="model"></p></section>
+<section class="panel"><h2>2. Send a message</h2><p class="small">Hold the brass key or the space bar. End each letter explicitly, so pauses never split a letter by accident.</p>
+<button id="key" aria-label="Telegraph key, press and hold">Hold to transmit</button>
+<p class="label">Current letter</p><output id="pulses" aria-live="polite">—</output>
+<p id="feedback" class="quiet small" role="status">Ready.</p>
+<div class="controls"><button id="finish">End letter</button><button id="undo">Undo tap</button><button id="space">Word space</button><button id="clear">Clear message</button></div>
+<p class="label">Decoded message</p><output id="message" aria-live="polite"></output></section>
+<details><summary>Morse alphabet and model notes</summary><p id="alphabet"></p><p>The decoder learns two duration centers from three labeled taps of each kind. It compares taps on a logarithmic scale and marks uncertain ones with ?. Timing alone cannot distinguish overlapping classes. The sample operator uses 100 ms and 300 ms centers. Everything runs locally.</p></details>
+</main>
+<script>
+const alphabet = Object.fromEntries("A .- B -... C -.-. D -.. E . F ..-. G --. H .... I .. J .--- K -.- L .-.. M -- N -. O --- P .--. Q --.- R .-. S ... T - U ..- V ...- W .-- X -..- Y -.-- Z --..".match(/[A-Z] [.-]+/g).map(pair=>pair.split(" ")));
+const letters = Object.fromEntries(Object.entries(alphabet).map(([key,code])=>[code,key]));
+function centers(samples){
+  const median = a=>[...a].sort((x,y)=>x-y)[1];
+  const short = median(samples.slice(0,3)), long = median(samples.slice(3));
+  return long >= 1.7*short ? [short,long] : null;
+}
+function classify(ms,[short,long]){
+  if(ms<25 || ms>2500)return "?";
+  const a=Math.abs(Math.log(ms/short)), b=Math.abs(Math.log(ms/long));
+  if(Math.min(a,b)>Math.log(2.2) || Math.abs(a-b)<.2*Math.log(long/short))return "?";
+  return a<b?".":"-";
+}
+const el=id=>document.getElementById(id);
+let timing=[100,300], samples=null, current="", message="", started=null, source=null, own=false;
+function render(){
+  el("model").textContent=(own?"Your timing":"Sample timing")+" · short "+Math.round(timing[0])+" ms · long "+Math.round(timing[1])+" ms";
+  el("pulses").textContent=current || "—";el("message").textContent=message || "…";
+  el("finish").disabled=!current || current.includes("?") || !letters[current] || samples!==null;
+  el("undo").disabled=!current || samples!==null;el("space").disabled=!message || message.endsWith(" ") || !!current || samples!==null;
+}
+function cancelHold(){started=null;source=null;el("key").classList.remove("down")}
+function begin(kind){if(started!==null)return;source=kind;started=performance.now();el("key").classList.add("down")}
+function end(kind){
+  if(started===null || source!==kind)return;
+  const ms=Math.round(performance.now()-started);cancelHold();
+  if(samples!==null){
+    if(ms<25 || ms>2500){el("feedback").textContent="That sample was outside 25–2,500 ms. Try again.";return}
+    samples.push(ms);
+    if(samples.length===6){
+      const fit=centers(samples);samples=null;
+      if(fit){timing=fit;own=true}
+      el("guide").textContent=fit?"Calibration complete. Try your first letter.":"Short and long samples overlapped. Previous timing retained. Recalibrate with longer dashes.";
+    }else{el("guide").textContent="Hold a "+(samples.length<3?"SHORT":"LONG")+" tap ("+(samples.length%3+1)+" of 3)."}
+    el("feedback").textContent="Sample recorded: "+ms+" ms.";
+  }else{
+    if(current.length>=4){el("feedback").textContent="Four taps already. End this letter or undo a tap.";return}
+    const mark=classify(ms,timing);current+=mark;
+    el("feedback").textContent=ms+" ms · "+(mark==="?"?"uncertain. Undo this tap and try again.":mark==="."?"short":"long");
+  }
+  render();
+}
+el("key").onpointerdown=e=>{if(e.button!==0)return;e.preventDefault();el("key").focus();el("key").setPointerCapture(e.pointerId);begin(e.pointerId)};
+el("key").onpointerup=e=>end(e.pointerId);el("key").onpointercancel=cancelHold;
+document.onkeydown=e=>{if(e.code!=="Space" || (e.target.closest("button,summary") && e.target!==el("key")))return;e.preventDefault();if(!e.repeat)begin("keyboard")};
+document.onkeyup=e=>{if(e.code==="Space" && source==="keyboard"){e.preventDefault();end("keyboard")}};
+window.addEventListener("blur",cancelHold);
+el("cal").onclick=()=>{cancelHold();samples=[];current="";el("guide").textContent="Hold a SHORT tap (1 of 3).";el("feedback").textContent="Use three short taps, then three long taps.";el("key").focus();render()};
+el("finish").onclick=()=>{if(!letters[current])return;message+=letters[current];current="";el("feedback").textContent="Letter added.";render()};
+el("undo").onclick=()=>{current=current.slice(0,-1);render()};
+el("space").onclick=()=>{message+=" ";render()};
+el("clear").onclick=()=>{message="";current="";el("feedback").textContent="Message cleared.";render()};
+el("demo").onclick=()=>{cancelHold();samples=null;timing=[100,300];own=false;current="";
+  const groups=[[93,108,104],[291,312,282],[111,95,99]];
+  const codes=groups.map(g=>g.map(x=>classify(x,timing)).join(""));
+  message=codes.map(c=>letters[c]).join("");el("guide").textContent="Sample decoded. Try your own timing with Calibrate my taps.";
+  el("feedback").textContent=groups.map((g,i)=>g.join("/")+" ms → "+codes[i]+" → "+letters[codes[i]]).join("  |  ");render()};
+el("alphabet").textContent=Object.entries(alphabet).map(([l,c])=>l+" "+c).join("   ·   ");render();
+</script></html>
