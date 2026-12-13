@@ -1,0 +1,91 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Hushways • A walk in seven decisions</title>
+<style>*{box-sizing:border-box}body{background:#102a26;color:#fffef0;margin:auto;max-width:1440px;padding:14px;font:16px/1.45 system-ui}nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 14px}button,a{padding:8px 13px;background:#194238;color:#fcffe9;border:1px solid #50756b;border-radius:9px;cursor:pointer;font:inherit;text-decoration:none}button:hover,a:hover{background:#245949}button:disabled{opacity:.5}#play{background:#c1ef95;color:#15342d;font-weight:bold}#status{margin-right:auto}canvas{width:100%;border-radius:14px}#summary{color:#ccdeca}button:focus-visible,a:focus-visible{outline:3px solid orange}</style>
+<nav><a href="./">↖ Planner</a><span id="status" role="status">Running the public agent graph…</span><button id="prev" disabled>Back</button><button id="play" disabled>Play tour</button><button id="next" disabled>Next</button><button id="save" disabled>Record tour</button></nav><canvas width="1920" height="1080" id="view" aria-label="Interactive tour of the live festival planner" aria-describedby="summary"></canvas><p id="summary" aria-live="polite"></p><div hidden><svg width="1510" height="950" xmlns="http://www.w3.org/2000/svg" class="map" viewBox="0 0 755 475" role="group" aria-label="Festival walking map. Select a destination. Numbers show walking minutes."><style>text{font:600 16px Arial,sans-serif;fill:#122f2b;paint-order:stroke;stroke:#f3f4e9;stroke-width:5;stroke-linejoin:round}.dist{font:bold 14px monospace;stroke-width:4}.water{font:italic 20px Georgia,serif;fill:#246e73;stroke:none}</style><rect width="755" height="475" fill="#e4e9d6"/><defs><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.1" fill="#cbd9bf"/></pattern><pattern id="waves" width="35" height="24" patternUnits="userSpaceOnUse"><path d="M4 9q6 -6 12 0t12 0" stroke="#94c9c7" fill="none" stroke-width="1.6"/></pattern></defs><rect width="755" height="475" fill="url(#dots)"/><path fill="#b8e0df" d="M550 0Q580 88 678 102L755 123V475H0V415Q133 392 251 425T428 409L478 374 526 376Q640 386 693 273Q727 176 616 118T512 0Z"/><path fill="url(#waves)" d="M550 0Q580 88 678 102L755 123V475H0V415Q133 392 251 425T428 409L478 374 526 376Q640 386 693 273Q727 176 616 118T512 0Z"/>
+<path fill="#b4ce9d" d="M0 3H338L285 98Q142 66 93 214L0 252Z"/><g id="trees"></g><g fill="#d4d2bd" stroke="#ccc8ab" stroke-width="2"><path d="M305 140l33 -69 61 16 -30 69Z"/><path d="M42 293l-22 -36 54 -26 21 37Z"/><path d="M455 284l88 -13 -46 65Z"/><path d="M591 309l43 -34 13 15 -46 40Z"/></g><path d="M22 379Q192 345 262 186T479 38M156 417L277 241 376 274 416 359 598 382" stroke="#fffcf2" stroke-width="8" fill="none"/>
+<g fill="#e69e75" stroke="#fff6e7" stroke-width="4"><circle cx="306" cy="312" r="43"/><circle cx="306" cy="312" r="31"/><path d="M438 79l55 -30 21 45 -58 30Z"/><rect x="612" y="194" width="73" height="55" rx="6"/></g><text x="580" y="450" class="water">East Basin</text><path d="M39 66L48 31L57 66L48 59Z" fill="#234934"/><text x="42" y="24">N</text><g id="paths"></g><g id="nodes"></g></svg></div>
+<script type="module">
+import {places,place,edges,state,loud} from './route.js';
+import {plan} from './router.js';
+const $=id=>document.getElementById(id);
+let seed=82,rand=()=>((seed=seed*16807%2147483647)/2147483647);
+for(let i=0;i<125;i++){
+ const x=rand()*630,y=rand()*381,r=3+rand()*7;
+ if((x<270&&y<107)||(x<89&&y<214)||(x>480&&y>135&&x<570&&y<200)||(x>280&&x<379&&y>364))$('trees').innerHTML+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+(i%2?'#85b283':'#6e9d78')+'" stroke="#dbe9c6" stroke-width="1.6"/>';
+}
+function draw(r){
+ let path=r?.pick?.path||'';
+ $('paths').innerHTML=edges.map((e,i)=>{
+ let [a,b,m,,s]=e,[,x,y]=places[a],[,X,Y]=places[b],on=path.includes(a+b)||path.includes(b+a),c=state.closures.has(i),color=['#77ae94','#ca922c','#df653f','#ba4931'][loud(e)];
+ const l='<path d="M'+x+' '+y+'L'+X+' '+Y+'" fill="none" stroke-linecap="round" ';
+ return l+'stroke="#fffdf4" stroke-width="'+(on?20:11)+'"/>'+l+'stroke="'+(c?'#84796d':on?'#0b5345':color)+'" stroke-width="'+(on?14:6)+'" '+(c?'stroke-dasharray="4 11"':'')+'/>'+(on?l+'stroke="#c8fba6" stroke-width="3" stroke-dasharray="6 9"/>':'')+'<text class="dist" x="'+((x+X)/2-5)+'" y="'+((y+Y)/2+4)+'">'+(c?'×':m+(s?' ▥':''))+'</text>'
+ }).join('');
+ $('nodes').innerHTML=Object.entries(places).map(([id,[name,x,y]])=>'<g class="node" data-id="'+id+'" '+(id==='A'?'':'tabindex="0" role="button" aria-label="Walk to '+name+'"')+'><circle cx="'+x+'" cy="'+y+'" r="13" fill="'+(state.goal===id?'#d1fb8a':path.includes(id)?'#fff':'#f7f3df')+'" stroke="#092c26" stroke-width="5"/><text x="'+x+'" y="'+(y+(['B','F','A'].includes(id)?38:-24))+'" text-anchor="middle">'+name+'</text></g>').join('');
+}
+
+const queries=[["Fastest walk to cinema"],["Step free to cinema in 5 minutes"],["Step free to cinema in 6 minutes"],["Step free to cinema in 6 minutes",2],["Step free to cinema in 8 minutes",2],["Step free to cinema in 8 minutes",2,true],["Step free to cinema in 10 minutes",2,true]];
+const story=[
+['The four-minute shortcut','The cinema is only four minutes away. But the shortest path has stairs, and every minute is loud.'],
+['When five minutes won’t work','A visitor asks for a step-free route. Hushways keeps that constraint and asks for one more minute.'],
+['One more minute','With six minutes, there is one possible walk. It avoids the stairs but still passes through the arena.'],
+['The pier gate closes','The venue closes the Arena–Pier path. The same six-minute request now has no answer. The new minimum is seven.'],
+['A quieter option','Give the visitor eight minutes. A detour through the gardens and tea room avoids every loud segment.'],
+['The show just ended','People stream out of the show. Five minutes of that same path are now loud. The old advice has a cost.'],
+['Two minutes buy quiet','At ten minutes, the studio route avoids the crowd. Try your own constraints in the planner. No API key needed.']
+];
+const c=$('view'),g=c.getContext('2d'),slides=[],dark='#113f34',light='#fcfbec',lime='#c0f295',time=8500;
+function box(x,y,w,h,col){g.fillStyle=col;g.fillRect(x,y,w,h)}
+function text(s,x,y,font,col=dark,max=1700){g.fillStyle=col;g.font=font;g.fillText(s,x,y,max)}
+function wrap(s,x,y,w,size,dy,col){g.font=size+'px Arial';g.fillStyle=col;let line='';for(let word of s.split(' ')){if(g.measureText(line+word).width>w){g.fillText(line,x,y);y+=dy;line=''}line+=word+' '}g.fillText(line,x,y);return y}
+let active=0,start=0,tick=0,playing=false,recording=false;
+async function init(){
+ for(let [i,[request,closed=-1,show=false]] of queries.entries()){
+ Object.assign(state,{step:false,show,closures:new Set([closed]),goal:'C',limit:10,peer:false});
+ let {data,trace,answer}=await plan(new URL('.',location.href).href,request);
+ if(!data||!trace.some(e=>e[1]==='website_compare_walks'))throw Error('The venue did not return a verified result.');
+ if((data.pick?.path||'-')!==['ABC','-','ABFC','-','AEGC','AEGC','AEDC'][i])throw Error('The routing data changed. Open the planner to see the new paths.');
+ draw(data);
+ const img=new Image(),xml=new XMLSerializer().serializeToString(document.querySelector('svg.map'));
+ img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(xml);await img.decode();
+ slides.push({img,data,request,answer,show,closed,trace})
+ }
+ present(0);controls(false);
+}
+function render(i,p){
+ const {img,data:r,request,show,closed,trace}=slides[i],v=r.pick;
+ box(0,0,1920,1080,'#f6f4ea');
+ text('∿  Hushways',68,78,'bold 52px Arial');
+ text('QUAYSIDE ARTS FESTIVAL     /     SIMULATED VENUE',774,70,'bold 25px monospace');
+ text('0'+(i+1)+'  /  07',1688,70,'bold 25px monospace');
+ box(70,114,1780,3,'#adc6b7');box(70,114,1780*(i+p)/7,5,'#0c7555');
+ text(story[i][0],70,206,'64px Georgia',dark,1115);
+ text(show?'AFTER SHOW    •    CROWD ON':closed>=0?'CLOSURE    •    ARENA TO PIER':'AFTERNOON    •    ALL PATHS OPEN',1274,195,'bold 26px monospace','#996035',575);
+ g.drawImage(img,70,242,1000,629);
+ box(1098,242,752,629,dark);
+ text('FROM THE SOUTH GATE',1140,302,'bold 24px monospace',lime);
+ text(request,1140,360,'38px Georgia',light,667);
+ box(1140,397,656,1,'#66897a');
+ text(v?v.mins+' min':'No route fits',1140,493,'70px Georgia',lime);
+ text(v?(v.steps?'Uses stairs':'Step-free')+'    /    '+v.hot+' min in loud zones':'Minimum walk   ·   '+r.best.mins+' min',1140,553,'32px Arial',light);
+ wrap([...(v||r.best).path].map(place).join(' → '),1140,625,650,33,44,light);
+ text(r.valid+' of '+r.options+' paths within budget',1140,744,'28px Arial',lime);
+ text(trace.filter(e=>e[0]==='agent'||e[1]==='website_compare_walks').map(e=>e[1]).join(' → '),1140,822,'25px monospace',light,650);
+ box(0,904,1920,176,'#092d28');wrap(story[i][1],72,972,1770,39,52,light)
+}
+function present(i){active=i;render(i,0);$('status').textContent=(i+1)+' / 7 · '+story[i][0];$('summary').textContent=story[i][1]+' '+slides[i].answer}
+function controls(lock){for(const k of ['prev','next','save','play'])$(k).disabled=lock;$('save').disabled=lock||!window.MediaRecorder||!c.captureStream}
+function stop(){clearInterval(tick);playing=false;$('play').textContent='Play tour'}
+function play(end){stop();playing=true;start=performance.now();present(0);$('play').textContent='Pause';
+ tick=setInterval(()=>{let t=(performance.now()-start)/time,i=Math.floor(t);if(i>=slides.length){stop();render(6,1);end?.();return}if(active!==i)present(i);render(i,t-i)},100)}
+$('play').onclick=()=>{if(playing)stop();else play()};
+for(let [k,dir] of [['prev',-1],['next',1]])$(k).onclick=()=>{stop();present((active+dir+7)%7)};
+$('save').onclick=()=>{
+ stop();controls(true);
+ try{
+ const stream=c.captureStream(15),parts=[],rec=new MediaRecorder(stream,{mimeType:'video/webm',videoBitsPerSecond:4500000});
+ rec.ondataavailable=e=>{if(e.data.size)parts.push(e.data)};
+ rec.onstop=()=>{stream.getTracks().forEach(t=>t.stop());controls(false);const b=new Blob(parts,{type:'video/webm'});if(!b.size){$('status').textContent='Recording empty. Retry.';return}const link=document.createElement('a');link.href=URL.createObjectURL(b);link.download='Hushways.webm';link.textContent='Save video';document.querySelector('nav').append(link);link.click();$('status').textContent='Video ready';$('save').textContent='Record again'};
+ $('save').textContent='Recording · keep this tab visible';rec.start();play(()=>rec.stop());
+ }catch(e){controls(false);$('status').textContent=e.message}
+};
+init().catch(e=>{$('status').textContent='Could not load the tour. '+e.message})
+</script></html>
