@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "description": "Read-only fictional pavilion guide",
+    "stops": {
+      "E": "Garden benches in shade",
+      "G": "Tea room with seats",
+      "D": "Studio reading nook",
+      "F": "Pier benches"
+    }
+  },
+  "llm_config": {
+    "model_name": "hushways-lexical-v1"
+  },
+  "tools": [
+    {
+      "name": "rest_guide",
+      "function": {
+        "description": "Map a venue path string to supported rest stops",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "request": {
+              "type": "string",
+              "description": "The visitor’s route request"
+            }
+          },
+          "required": [
+            "request"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "instructions": "Read the venue stops in metadata. Report only stops whose single-letter IDs occur on the requested path.",
+      "tools": []
+    }
+  ]
+}

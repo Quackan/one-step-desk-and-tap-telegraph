@@ -1,0 +1,41 @@
+{
+  "brand": "Hushways",
+  "networks": [
+    {
+      "name": "hushways",
+      "front_man": "concierge",
+      "hocon": "./network.json",
+      "description": "Compare paths through a fictional arts festival with live closure controls, step limits and an acoustic exposure budget.",
+      "sample_queries": [
+        "Step free to the cinema in 10 minutes",
+        "Quietest walk to the studio",
+        "Fastest route to the cinema"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "browser://hushways",
+    "mock": false,
+    "publisher_funded": true
+  },
+  "allowed_peers": [
+    "https://raw.githubusercontent.com"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": []
+  },
+  "actions": {
+    "version": 1,
+    "module": "./route.js",
+    "agentTools": [
+      "compare_walks"
+    ]
+  },
+  "deployment": {
+    "mode": "static",
+    "browser_mock": false,
+    "direct_byok": false,
+    "public_mcp_facade": false
+  }
+}

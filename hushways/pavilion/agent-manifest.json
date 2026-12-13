@@ -1,0 +1,20 @@
+{
+  "brand": "Quayside Pavilion",
+  "networks": [
+    {
+      "name": "rest",
+      "front_man": "rest_guide",
+      "hocon": "./network.json",
+      "description": "Read-only fictional pavilion guide"
+    }
+  ],
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed"
+  },
+  "llm_router": {
+    "base_url": "browser://hushways",
+    "mock": false,
+    "publisher_funded": true
+  }
+}

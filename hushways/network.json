@@ -1,0 +1,70 @@
+{
+  "metadata": {
+    "description": "Compare paths through a fictional arts festival with live closure controls, step limits and an acoustic exposure budget.",
+    "sample_queries": [
+      "Step free to the cinema in 10 minutes",
+      "Quietest walk to the studio",
+      "Fastest route to the cinema"
+    ]
+  },
+  "llm_config": {
+    "model_name": "hushways-lexical-v1"
+  },
+  "max_steps": 8,
+  "tools": [
+    {
+      "name": "concierge",
+      "function": {
+        "description": "Clarify a guest's constraints, then delegate path ranking.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "request": {
+              "type": "string",
+              "description": "The visitor’s route request"
+            }
+          },
+          "required": [
+            "request"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "instructions": "Delegate to navigator. Explain the step-free status and the extra time to avoid loud segments. Do not imply any route is medically safe. Use only the simulated venue data. When explicitly asked about rest stops consult the pavilion rest network after consent. Send only the path IDs.",
+      "tools": [
+        "navigator",
+        "https://raw.githubusercontent.com/Quackan/one-step-desk-and-tap-telegraph/main/hushways/pavilion/rest"
+      ]
+    },
+    {
+      "name": "navigator",
+      "function": {
+        "description": "Find the quietest feasible walk and its cost relative to the fastest.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "request": {
+              "type": "string",
+              "description": "The visitor’s route request"
+            }
+          },
+          "required": [
+            "request"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "instructions": "Read the current venue through website_compare_walks with the request exactly as given. Report infeasibility and the least adjustment without quietly relaxing constraints.",
+      "tools": [
+        "website_compare_walks"
+      ]
+    },
+    {
+      "name": "website_compare_walks",
+      "toolbox": "website_compare_walks"
+    }
+  ],
+  "link_labels": {
+    "https://raw.githubusercontent.com/Quackan/one-step-desk-and-tap-telegraph/main/hushways/pavilion/rest": "Pavilion rest stops"
+  }
+}
