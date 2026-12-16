@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 542" width="1040" height="542" role="img" aria-labelledby="title desc">
+<title id="title">Same total, different mistakes</title><desc id="desc">Five sixteen-loop rows expose a moved marker, a loop crossing the marker, an offset eyelet and a wrong decrease direction.</desc>
+<g font-family="Arial, sans-serif">
+<rect x="0" y="0" width="1040" height="542" rx="14" fill="#f9f8f2"/>
+<text x="28" y="40" fill="#08675e" font-size="15" font-weight="700" text-anchor="start">MARKER DRIFT     /     LANTERN SCARF</text>
+<text x="28" y="83" fill="#172f36" font-size="33" font-weight="700" text-anchor="start">Sixteen stitches in. Sixteen loops out.</text>
+<text x="28" y="113" fill="#172f36" font-size="18" font-weight="500" text-anchor="start">Read left to right in working order. The orange line separates the two panels.</text>
+<text x="28" y="162" fill="#08675e" font-size="14" font-weight="700" text-anchor="start">ROW</text>
+<text x="243" y="162" fill="#08675e" font-size="14" font-weight="700" text-anchor="start">NEW LOOPS</text>
+<text x="846" y="162" fill="#08675e" font-size="14" font-weight="700" text-anchor="start">OLD</text>
+<text x="941" y="162" fill="#08675e" font-size="14" font-weight="700" text-anchor="start">NEW</text>
+<text x="28" y="202" fill="#172f36" font-size="18" font-weight="600" text-anchor="start">Original</text>
+<text x="28" y="221" fill="#08675e" font-size="12" font-weight="700" text-anchor="start">MATCH</text>
+<rect x="243" y="186" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M258 196v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="279" y="186" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M294 196v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="315" y="186" width="30" height="38" rx="5" fill="#ffe5d3"/>
+<circle cx="330" cy="205" r="7" fill="none" stroke="#a33b20" stroke-width="2.6"/>
+<rect x="351" y="186" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M359 214L373 196" stroke="#172f36" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="387" y="186" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M402 196v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="423" y="186" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M438 196v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="459" y="186" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M474 196v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="495" y="186" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M510 196v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M528 179v50" stroke="#a33b20" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="531" y="186" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M546 196v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="567" y="186" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M582 196v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="603" y="186" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M618 196v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="639" y="186" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M654 196v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="675" y="186" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M697 214L683 196" stroke="#172f36" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="711" y="186" width="30" height="38" rx="5" fill="#ffe5d3"/>
+<circle cx="726" cy="205" r="7" fill="none" stroke="#a33b20" stroke-width="2.6"/>
+<rect x="747" y="186" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M762 196v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="783" y="186" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M798 196v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="846" y="211" fill="#172f36" font-size="19" font-weight="700" text-anchor="start">8 / 8</text>
+<text x="941" y="211" fill="#172f36" font-size="19" font-weight="700" text-anchor="start">8 / 8</text>
+<text x="28" y="263" fill="#172f36" font-size="18" font-weight="600" text-anchor="start">Marker moved</text>
+<text x="28" y="282" fill="#a33b20" font-size="12" font-weight="700" text-anchor="start">INPUT</text>
+<rect x="243" y="247" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M258 257v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="279" y="247" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M294 257v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="315" y="247" width="30" height="38" rx="5" fill="#ffe5d3"/>
+<circle cx="330" cy="266" r="7" fill="none" stroke="#a33b20" stroke-width="2.6"/>
+<rect x="351" y="247" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M359 275L373 257" stroke="#172f36" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="387" y="247" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M402 257v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="423" y="247" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M438 257v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="459" y="247" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M474 257v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M492 240v50" stroke="#a33b20" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="495" y="247" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M510 257v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="531" y="247" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M546 257v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="567" y="247" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M582 257v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="603" y="247" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M618 257v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="639" y="247" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M654 257v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="675" y="247" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M697 275L683 257" stroke="#172f36" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="711" y="247" width="30" height="38" rx="5" fill="#ffe5d3"/>
+<circle cx="726" cy="266" r="7" fill="none" stroke="#a33b20" stroke-width="2.6"/>
+<rect x="747" y="247" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M762 257v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="783" y="247" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M798 257v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="846" y="272" fill="#a33b20" font-size="19" font-weight="700" text-anchor="start">7 / 9</text>
+<text x="941" y="272" fill="#a33b20" font-size="19" font-weight="700" text-anchor="start">7 / 9</text>
+<text x="28" y="324" fill="#172f36" font-size="18" font-weight="600" text-anchor="start">Loop across marker</text>
+<text x="28" y="343" fill="#a33b20" font-size="12" font-weight="700" text-anchor="start">OUTPUT</text>
+<rect x="243" y="308" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M258 318v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="279" y="308" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M294 318v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="315" y="308" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M323 336L337 318" stroke="#172f36" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="351" y="308" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M366 318v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="387" y="308" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M402 318v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="423" y="308" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M438 318v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="459" y="308" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M474 318v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M492 301v50" stroke="#a33b20" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="495" y="308" width="30" height="38" rx="5" fill="#ffe5d3"/>
+<circle cx="510" cy="327" r="7" fill="none" stroke="#a33b20" stroke-width="2.6"/>
+<rect x="531" y="308" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M546 318v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="567" y="308" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M582 318v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="603" y="308" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M618 318v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="639" y="308" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M654 318v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="675" y="308" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M697 336L683 318" stroke="#172f36" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="711" y="308" width="30" height="38" rx="5" fill="#ffe5d3"/>
+<circle cx="726" cy="327" r="7" fill="none" stroke="#a33b20" stroke-width="2.6"/>
+<rect x="747" y="308" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M762 318v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="783" y="308" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M798 318v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="846" y="333" fill="#172f36" font-size="19" font-weight="700" text-anchor="start">8 / 8</text>
+<text x="941" y="333" fill="#a33b20" font-size="19" font-weight="700" text-anchor="start">7 / 9</text>
+<text x="28" y="385" fill="#172f36" font-size="18" font-weight="600" text-anchor="start">Eyelet offset</text>
+<text x="28" y="404" fill="#a33b20" font-size="12" font-weight="700" text-anchor="start">EYELET</text>
+<rect x="243" y="369" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M258 379v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="279" y="369" width="30" height="38" rx="5" fill="#ffe5d3"/>
+<circle cx="294" cy="388" r="7" fill="none" stroke="#a33b20" stroke-width="2.6"/>
+<rect x="315" y="369" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M330 379v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="351" y="369" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M359 397L373 379" stroke="#172f36" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="387" y="369" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M402 379v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="423" y="369" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M438 379v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="459" y="369" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M474 379v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="495" y="369" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M510 379v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M528 362v50" stroke="#a33b20" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="531" y="369" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M546 379v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="567" y="369" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M582 379v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="603" y="369" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M618 379v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="639" y="369" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M654 379v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="675" y="369" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M697 397L683 379" stroke="#172f36" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="711" y="369" width="30" height="38" rx="5" fill="#ffe5d3"/>
+<circle cx="726" cy="388" r="7" fill="none" stroke="#a33b20" stroke-width="2.6"/>
+<rect x="747" y="369" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M762 379v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="783" y="369" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M798 379v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="846" y="394" fill="#172f36" font-size="19" font-weight="700" text-anchor="start">8 / 8</text>
+<text x="941" y="394" fill="#172f36" font-size="19" font-weight="700" text-anchor="start">8 / 8</text>
+<text x="28" y="446" fill="#172f36" font-size="18" font-weight="600" text-anchor="start">Wrong lean</text>
+<text x="28" y="465" fill="#a33b20" font-size="12" font-weight="700" text-anchor="start">REFLECTION</text>
+<rect x="243" y="430" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M258 440v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="279" y="430" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M294 440v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="315" y="430" width="30" height="38" rx="5" fill="#ffe5d3"/>
+<circle cx="330" cy="449" r="7" fill="none" stroke="#a33b20" stroke-width="2.6"/>
+<rect x="351" y="430" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M359 458L373 440" stroke="#172f36" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="387" y="430" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M402 440v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="423" y="430" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M438 440v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="459" y="430" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M474 440v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="495" y="430" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M510 440v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M528 423v50" stroke="#a33b20" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="531" y="430" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M546 440v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="567" y="430" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M582 440v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="603" y="430" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M618 440v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="639" y="430" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M654 440v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="675" y="430" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M683 458L697 440" stroke="#172f36" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="711" y="430" width="30" height="38" rx="5" fill="#ffe5d3"/>
+<circle cx="726" cy="449" r="7" fill="none" stroke="#a33b20" stroke-width="2.6"/>
+<rect x="747" y="430" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M762 440v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="783" y="430" width="30" height="38" rx="5" fill="#d8edeb"/>
+<path d="M798 440v18" stroke="#08675e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="846" y="455" fill="#172f36" font-size="19" font-weight="700" text-anchor="start">8 / 8</text>
+<text x="941" y="455" fill="#172f36" font-size="19" font-weight="700" text-anchor="start">8 / 8</text>
+<path d="M28 491H1012" stroke="#b2c9c5" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="28" y="521" fill="#172f36" font-size="16" font-weight="500" text-anchor="start">Vertical = knit      Circle = yarn over      Diagonal = decrease lean      OLD / NEW counts are shown per panel.</text>
+</g></svg>

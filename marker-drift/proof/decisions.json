@@ -1,0 +1,227 @@
+[
+  {
+    "name": "Original",
+    "bundle": "sha256-8fbfdc248640a7a10a3fd491eb37ffc43ed126f0a018f1c73e87e54be227c09b",
+    "pack": {
+      "byteSha256": "b83212ab2505a30a7af2bc6c82959823f5abefaaab8a1ae0d20fd5b5944a1005",
+      "stateRoot": "sha256-8cf78b24afc3aadc7de52694408d093b0b49a6d9d2e42a895dd822bf10ed0967"
+    },
+    "rowSha256": "a8132f85bba7a314d6dbff1f13edf19f5bdea48691d1c48f73e33198e7e04d0c",
+    "check": {
+      "row": "K K YO K2TOG K K K K | K K K K SSK YO K K",
+      "consumed": [
+        8,
+        8
+      ],
+      "made": [
+        8,
+        8
+      ],
+      "holes": [
+        [
+          3
+        ],
+        [
+          6
+        ]
+      ],
+      "decision": "MATCH",
+      "detail": "Both panels balance. Eyelets and lean are reflected."
+    },
+    "candidates": []
+  },
+  {
+    "name": "Marker moved",
+    "bundle": "sha256-8fbfdc248640a7a10a3fd491eb37ffc43ed126f0a018f1c73e87e54be227c09b",
+    "pack": {
+      "byteSha256": "b83212ab2505a30a7af2bc6c82959823f5abefaaab8a1ae0d20fd5b5944a1005",
+      "stateRoot": "sha256-8cf78b24afc3aadc7de52694408d093b0b49a6d9d2e42a895dd822bf10ed0967"
+    },
+    "rowSha256": "0ec37fc5c1b7337ce409d333e3333327294fd2fee048bac06ca16aa69d6bc3fc",
+    "check": {
+      "row": "K K YO K2TOG K K K | K K K K K SSK YO K K",
+      "consumed": [
+        7,
+        9
+      ],
+      "made": [
+        7,
+        9
+      ],
+      "holes": [
+        [
+          3
+        ],
+        [
+          7
+        ]
+      ],
+      "decision": "INPUT",
+      "detail": "Check the marker at panel 1. Old stitches used: 7 / 9."
+    },
+    "candidates": [
+      "K K YO K2TOG K K K K | K K K K SSK YO K K"
+    ]
+  },
+  {
+    "name": "Loop across marker",
+    "bundle": "sha256-8fbfdc248640a7a10a3fd491eb37ffc43ed126f0a018f1c73e87e54be227c09b",
+    "pack": {
+      "byteSha256": "b83212ab2505a30a7af2bc6c82959823f5abefaaab8a1ae0d20fd5b5944a1005",
+      "stateRoot": "sha256-8cf78b24afc3aadc7de52694408d093b0b49a6d9d2e42a895dd822bf10ed0967"
+    },
+    "rowSha256": "675d01965d850b0bbe94ecafff1333263b896d3543dad9a63090cfef59ce71ef",
+    "check": {
+      "row": "K K K2TOG K K K K | YO K K K K SSK YO K K",
+      "consumed": [
+        8,
+        8
+      ],
+      "made": [
+        7,
+        9
+      ],
+      "holes": [
+        [],
+        [
+          1,
+          7
+        ]
+      ],
+      "decision": "OUTPUT",
+      "detail": "Check the loop count at panel 1. New loops: 7 / 9."
+    },
+    "candidates": [
+      "K K YO K2TOG K K K K | K K K K SSK YO K K"
+    ]
+  },
+  {
+    "name": "Eyelet offset",
+    "bundle": "sha256-8fbfdc248640a7a10a3fd491eb37ffc43ed126f0a018f1c73e87e54be227c09b",
+    "pack": {
+      "byteSha256": "b83212ab2505a30a7af2bc6c82959823f5abefaaab8a1ae0d20fd5b5944a1005",
+      "stateRoot": "sha256-8cf78b24afc3aadc7de52694408d093b0b49a6d9d2e42a895dd822bf10ed0967"
+    },
+    "rowSha256": "f11770d677b24d4480a260dd7ab53d2554c9ece1fe17a4e105bddb04b14106a7",
+    "check": {
+      "row": "K YO K K2TOG K K K K | K K K K SSK YO K K",
+      "consumed": [
+        8,
+        8
+      ],
+      "made": [
+        8,
+        8
+      ],
+      "holes": [
+        [
+          2
+        ],
+        [
+          6
+        ]
+      ],
+      "decision": "EYELET",
+      "detail": "Panel 1 needs eyelets at 3. Found 2."
+    },
+    "candidates": [
+      "K K YO K2TOG K K K K | K K K K SSK YO K K"
+    ]
+  },
+  {
+    "name": "Wrong lean",
+    "bundle": "sha256-8fbfdc248640a7a10a3fd491eb37ffc43ed126f0a018f1c73e87e54be227c09b",
+    "pack": {
+      "byteSha256": "b83212ab2505a30a7af2bc6c82959823f5abefaaab8a1ae0d20fd5b5944a1005",
+      "stateRoot": "sha256-8cf78b24afc3aadc7de52694408d093b0b49a6d9d2e42a895dd822bf10ed0967"
+    },
+    "rowSha256": "24367f9d65f9d54277d637cbad10a11fb0c82c8239924d88cef5d83cb782b43f",
+    "check": {
+      "row": "K K YO K2TOG K K K K | K K K K K2TOG YO K K",
+      "consumed": [
+        8,
+        8
+      ],
+      "made": [
+        8,
+        8
+      ],
+      "holes": [
+        [
+          3
+        ],
+        [
+          6
+        ]
+      ],
+      "decision": "REFLECTION",
+      "detail": "Panel 2, column 5 needs SSK. Found K2TOG."
+    },
+    "candidates": [
+      "K K YO K2TOG K K K K | K K K K SSK YO K K",
+      "K K YO SSK K K K K | K K K K K2TOG YO K K"
+    ]
+  },
+  {
+    "name": "Purl borders",
+    "bundle": "sha256-8fbfdc248640a7a10a3fd491eb37ffc43ed126f0a018f1c73e87e54be227c09b",
+    "pack": {
+      "byteSha256": "b83212ab2505a30a7af2bc6c82959823f5abefaaab8a1ae0d20fd5b5944a1005",
+      "stateRoot": "sha256-8cf78b24afc3aadc7de52694408d093b0b49a6d9d2e42a895dd822bf10ed0967"
+    },
+    "rowSha256": "4febcb59fb2430ef8c45781338ffec075e8cbdcefb0f87b36f2373de1a9ac58e",
+    "check": {
+      "row": "P K YO K2TOG K K K K | K K K K SSK YO K P",
+      "consumed": [
+        8,
+        8
+      ],
+      "made": [
+        8,
+        8
+      ],
+      "holes": [
+        [
+          3
+        ],
+        [
+          6
+        ]
+      ],
+      "decision": "MATCH",
+      "detail": "Both panels balance. Eyelets and lean are reflected."
+    },
+    "candidates": []
+  },
+  {
+    "name": "Two edits needed",
+    "bundle": "sha256-8fbfdc248640a7a10a3fd491eb37ffc43ed126f0a018f1c73e87e54be227c09b",
+    "pack": {
+      "byteSha256": "b83212ab2505a30a7af2bc6c82959823f5abefaaab8a1ae0d20fd5b5944a1005",
+      "stateRoot": "sha256-8cf78b24afc3aadc7de52694408d093b0b49a6d9d2e42a895dd822bf10ed0967"
+    },
+    "rowSha256": "7ef9ecdb215d53b7269798dac5bf2f616724789f878db8a8c65b21973736193d",
+    "check": {
+      "row": "K YO K K2TOG K K K K | K K K K K2TOG YO K K",
+      "consumed": [
+        8,
+        8
+      ],
+      "made": [
+        8,
+        8
+      ],
+      "holes": [
+        [
+          2
+        ],
+        [
+          6
+        ]
+      ],
+      "decision": "EYELET",
+      "detail": "Panel 1 needs eyelets at 3. Found 2."
+    },
+    "candidates": []
+  }
+]
