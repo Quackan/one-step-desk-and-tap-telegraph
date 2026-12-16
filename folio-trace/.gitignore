@@ -1,0 +1,7 @@
+__pycache__/
+downloads/
+archive/
+shelf/
+*.pdf
+replay.json
+byte-check.json

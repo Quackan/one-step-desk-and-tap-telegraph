@@ -1,0 +1,86 @@
+[
+  {
+    "key": "po",
+    "publisher": "PLOS",
+    "doi": "10.1371/journal.pone.0068400",
+    "topic": "Urban perception",
+    "record": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0119352",
+    "versions": [
+      "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0119352.s001",
+      "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0119352.s002"
+    ],
+    "review": {
+      "doi": "10.1371/journal.pone.0068400",
+      "before": "e3ae1f1f2b87c0fdb294ff87334aa77c0b71d3e82431070b0893d275a96765cd",
+      "after": "325e225c6408e1d03f961ec79eab691cb2d6f92b5b05ca6f4b6d9c823cdeafe2",
+      "notice": "https://doi.org/10.1371/journal.pone.0119352"
+    },
+    "expected_pages": [
+      9
+    ],
+    "description": "Table 3 in the archived original and corrected PDFs, S1 and S2.",
+    "labels": [
+      "Table 3."
+    ]
+  },
+  {
+    "key": "e",
+    "publisher": "eLife",
+    "doi": "10.7554/eLife.82410",
+    "topic": "Retinal motion",
+    "record": "https://api.elifesciences.org/articles/82410/versions",
+    "versions": [
+      "https://cdn.elifesciences.org/articles/82410/elife-82410-v1.pdf",
+      "https://cdn.elifesciences.org/articles/82410/elife-82410-v2.pdf"
+    ],
+    "review": {
+      "doi": "10.7554/eLife.82410",
+      "before": "88c7228e0142d9d7cecb26ffe32afefe506361d8731c7f5cf1eda8db29cac343",
+      "after": "32910efe120503275c37fe8c2cacfc4b329832a0f46195b349281af406b4a96b",
+      "notice": "https://doi.org/10.7554/eLife.91492"
+    },
+    "expected_pages": [
+      7,
+      9,
+      10,
+      11,
+      24,
+      25
+    ],
+    "description": "Axis ticks in figures 4, 5, 6, 7, 15 and 16. The public version registry labels both editions as versions of record.",
+    "labels": [
+      "Figure 4.",
+      "Figure 5.",
+      "Figure 6.",
+      "Figure 7.",
+      "Figure 15.",
+      "Figure 16."
+    ]
+  },
+  {
+    "key": "a",
+    "publisher": "Association for Computational Linguistics",
+    "doi": "10.18653/2026.findings-aacl.217",
+    "topic": "Encoder pretraining",
+    "record": "https://aclanthology.org/2026.findings-aacl.217/",
+    "versions": [
+      "https://aclanthology.org/2026.findings-aacl.217v1.pdf",
+      "https://aclanthology.org/2026.findings-aacl.217v2.pdf"
+    ],
+    "review": {
+      "doi": "10.18653/2026.findings-aacl.217",
+      "before": "09a3b0d448d68b4589356d82c233f1fc910b75196301653cc5699a1411e64df4",
+      "after": "d9a1b1c3507bb451f17fac2f898f4312e7e6ee5c14bede153826f4cfe5245a25",
+      "notice": "https://github.com/acl-org/acl-anthology/issues/10799"
+    },
+    "expected_pages": [
+      5,
+      6
+    ],
+    "description": "Figure 1 and Table 1. The publisher lists the two PDFs and the revision request describes the edits. No separate correction DOI assumed.",
+    "labels": [
+      "Figure 1:",
+      "Table 1:"
+    ]
+  }
+]
