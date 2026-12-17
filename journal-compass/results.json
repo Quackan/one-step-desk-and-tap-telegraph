@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "all_links": 151,
+    "comparable": 106,
+    "control_listed": 95,
+    "control_manual": 2,
+    "control_possible": 0,
+    "correct_alert": 88,
+    "listed": 0,
+    "manual": 63,
+    "rows": 139,
+    "rows_with_reference": 97,
+    "wrong_alert": 0
+  },
+  "sha256": "39b7a090dda0ed445cbbadf0b741292ba5f4e12a9c9c9a296a8cffdb1e0593ed"
+}

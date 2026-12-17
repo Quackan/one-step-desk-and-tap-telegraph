@@ -1,0 +1,31 @@
+{
+  "roster": [
+    {
+      "id": "AA",
+      "title": "Almanac of Apricots",
+      "source": "Fictional registrar record reviewed 2026-12-16",
+      "urls": [
+        "https://apricots.example"
+      ]
+    }
+  ],
+  "inbox": [
+    {
+      "received": "2026-12-18T01:30:00+07:00",
+      "title": "Almanac of Apricots",
+      "url": "https://other.example",
+      "evidence": {
+        "interest": {
+          "finding": "yes",
+          "source": "Fictional letter 1",
+          "reason": "Editor instructed staff to accept papers solely to collect fees despite adverse reviews."
+        },
+        "misleading": {
+          "finding": "yes",
+          "source": "Fictional letter 2",
+          "reason": "Named editor denies serving on the advertised board."
+        }
+      }
+    }
+  ]
+}
