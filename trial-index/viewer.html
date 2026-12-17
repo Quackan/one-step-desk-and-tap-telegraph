@@ -1,0 +1,27 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trial Index • Results desk</title>
+<style>body{font:17px/1.6 system-ui;max-width:760px;margin:6vh auto;padding:1rem;background:#f5f5ee;color:#15343d}input,button,select{font:inherit;padding:.4em}input{max-width:90%}button{border:0;background:#d5ebe7;color:#154137;margin:.2em;cursor:pointer}article{border-top:1px solid #b3bfbc;padding:12px 0}a{color:#066262}strong{color:#954018}h1{font:44px Georgia}</style>
+<h1>Trial Index</h1><p>Restored registry links from a simulated export loss. Links show associations, not verified outcomes. Select a linked ID to trace the connection back. External links open the original records.</p>
+<label>Find <input id="term" type="search" placeholder="PMID or NCT identifier"></label>
+<select aria-label="View" id="view"><option value="papers">Papers</option><option value="trials">Trials</option><option value="added">Enriched papers</option></select>
+<p id="info" aria-live="polite"></p><main></main>
+<script>
+const db=/*DATA*/null, q=document.querySelector('#term'), mode=document.querySelector('#view'), main=document.querySelector('main')
+function render(){
+ const paper=mode.value!=='trials', rows=Object.entries(paper?db.papers:db.trials).filter(([id,r])=>id.includes(q.value.trim().toUpperCase())&&(mode.value!=='added'||r.added.length))
+ document.querySelector('#info').textContent=rows.length+' records • '+db.unresolved.length+' unresolved source rows kept in index.json'
+ main.replaceChildren()
+ for(const [id,row] of rows){
+  let a=document.createElement('article'),link=document.createElement('a')
+  link.href=row.url;link.textContent=(paper?'PMID ':'')+id;link.target='_blank';link.rel='noopener';a.append(link,' → ')
+  for(const other of paper?row.trial_ids:row.pmids){
+   let b=document.createElement('button');b.textContent=other
+   b.onclick=()=>{mode.value=paper?'trials':'papers';q.value=other;render();q.focus();scrollTo(0,0)}
+   a.append(b)
+   if(paper&&row.added.includes(other)){let mark=document.createElement('strong');mark.textContent=' + registry';a.append(mark)}
+  }
+  main.append(a)
+ }
+}
+q.oninput=mode.onchange=render;render()
+</script>
