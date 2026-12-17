@@ -1,0 +1,16 @@
+{
+  "journal_rows": 55989,
+  "distinct_pairs": {
+    "total": 127278,
+    "mapped": 124746,
+    "pct": 98.01
+  },
+  "padded_only_rescued": 24667,
+  "fully_mapped_publications": {
+    "total": 55952,
+    "mapped": 53930,
+    "pct": 96.39
+  },
+  "unresolved": 2532,
+  "out_of_sample_pairs": 0
+}
