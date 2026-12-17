@@ -1,0 +1,41 @@
+PASS 17379 observations, 731 matched days, 24 monthly records
+{
+  "control": {
+    "ordinals": [
+      [
+        1,
+        31
+      ]
+    ],
+    "records": 31,
+    "sha256": "562766722b03cc6ae866cc7e2cd43f41335f06fd6000e977b5d4df62b1ce13c5"
+  },
+  "month": "2011-01",
+  "observations": {
+    "ordinals": [
+      [
+        1,
+        688
+      ]
+    ],
+    "records": 688,
+    "sha256": "fe8845932191395d92a9982c63d29f03589eb9b114c2e2e8fe304fd16d724d2a"
+  },
+  "row_sha256": "1342e8175fc8f8031e735eed8ac3564881585dca7a44485c0ec42fd869e03e9e"
+}
+PASS supplied deposit and clean rebuild. Absent slots: 165
+HOLD overwrite attempt - will not overwrite
+HOLD one rental added - differs at 2011-01
+HOLD last month removed - missing records
+HOLD swapped months - differs at 2011-01
+HOLD rewritten total and sidecar - external receipt
+HOLD replacement sidecar even with its new pin - differs on replay
+HOLD different source - source archive differs
+HOLD different engine text - differs on replay
+HOLD different recipe - differs on replay
+HOLD missing sidecar - provenance.json
+HOLD repeated observation - duplicate
+HOLD broken parts - bad count
+HOLD balanced edit of parts and count - control mismatch
+HOLD missing control date - date coverage
+PASS all 14 intentional failures held. Changes were confined to memory or temporary files.

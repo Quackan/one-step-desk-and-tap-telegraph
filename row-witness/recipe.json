@@ -1,0 +1,13 @@
+{
+  "source": "https://doi.org/10.24432/C5W894",
+  "archive_sha256": "b70182d0d0508e9abbb79306ce5c0cec34869000f8220175ac83d11dbe845401",
+  "observations": "hour.csv",
+  "control": "day.csv",
+  "date": "dteday",
+  "slot": "hr",
+  "parts": ["casual", "registered"],
+  "total": "cnt",
+  "from": "2011-01-01",
+  "through": "2012-12-31",
+  "operation": "sum recorded counts by calendar month without imputing absent hours"
+}

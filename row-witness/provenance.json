@@ -1,0 +1,617 @@
+{
+  "format": "row-witness/1",
+  "rows": [
+    {
+      "control": {
+        "ordinals": [
+          [
+            1,
+            31
+          ]
+        ],
+        "records": 31,
+        "sha256": "562766722b03cc6ae866cc7e2cd43f41335f06fd6000e977b5d4df62b1ce13c5"
+      },
+      "month": "2011-01",
+      "observations": {
+        "ordinals": [
+          [
+            1,
+            688
+          ]
+        ],
+        "records": 688,
+        "sha256": "fe8845932191395d92a9982c63d29f03589eb9b114c2e2e8fe304fd16d724d2a"
+      },
+      "row_sha256": "1342e8175fc8f8031e735eed8ac3564881585dca7a44485c0ec42fd869e03e9e"
+    },
+    {
+      "control": {
+        "ordinals": [
+          [
+            32,
+            59
+          ]
+        ],
+        "records": 28,
+        "sha256": "59a71d7b8708b9659d333ef484f5909f6e6248f73d715292132dfea5c5409f16"
+      },
+      "month": "2011-02",
+      "observations": {
+        "ordinals": [
+          [
+            689,
+            1337
+          ]
+        ],
+        "records": 649,
+        "sha256": "201645de8bffdf755dcaf674949e794c97a5e926d5bbfe5b900639b09a3588db"
+      },
+      "row_sha256": "8aa48f140a87744444e7c2a747bc5d8854077cbc877df740ef1fb1d03d4c9337"
+    },
+    {
+      "control": {
+        "ordinals": [
+          [
+            60,
+            90
+          ]
+        ],
+        "records": 31,
+        "sha256": "8c715efc9710a12d8da949907839765442a8a8fb26641ecb40682f72722886d5"
+      },
+      "month": "2011-03",
+      "observations": {
+        "ordinals": [
+          [
+            1338,
+            2067
+          ]
+        ],
+        "records": 730,
+        "sha256": "e9fe534e68f74c8c6fb6682e98334f2ceb0571ff84e2d5514dcf2116c8963834"
+      },
+      "row_sha256": "3c0be96313286716ce377bc39e814dd4e78ffd040b800ca735cfb3acbf6be7b6"
+    },
+    {
+      "control": {
+        "ordinals": [
+          [
+            91,
+            120
+          ]
+        ],
+        "records": 30,
+        "sha256": "eef9bac950839d13c7ca306d107d13765281c258bd173a200b820ff4135c1329"
+      },
+      "month": "2011-04",
+      "observations": {
+        "ordinals": [
+          [
+            2068,
+            2786
+          ]
+        ],
+        "records": 719,
+        "sha256": "ac85fe5f9768b0dedd16ab0a3cffd28e61ac1061e5d9ed8a467d337b226fdb89"
+      },
+      "row_sha256": "3fb64e9e30f2b08b089d1209a5a1ed7a324e5ba1ccd0ad915ba8d2eaea36016b"
+    },
+    {
+      "control": {
+        "ordinals": [
+          [
+            121,
+            151
+          ]
+        ],
+        "records": 31,
+        "sha256": "4ba204da7eddbd88cc338f7e604992811c5fed2da38c2332b5004e3cc56f7ebd"
+      },
+      "month": "2011-05",
+      "observations": {
+        "ordinals": [
+          [
+            2787,
+            3530
+          ]
+        ],
+        "records": 744,
+        "sha256": "250efc597418ec66362532362cc102a0d00faade47690ee233644ff9e6ae4c33"
+      },
+      "row_sha256": "e54504804bf9b771985552da46d6d69efefc95e9170949bf8c1d754a2f90091d"
+    },
+    {
+      "control": {
+        "ordinals": [
+          [
+            152,
+            181
+          ]
+        ],
+        "records": 30,
+        "sha256": "5ab144206e566aaaef297f8f3e516545e5ef9aedfb96fef6ace4e4e4d6d965e2"
+      },
+      "month": "2011-06",
+      "observations": {
+        "ordinals": [
+          [
+            3531,
+            4250
+          ]
+        ],
+        "records": 720,
+        "sha256": "22fe21397fd0945e51bfff1caf244fefc48b2a878a62a1c0bf6c075d80f69226"
+      },
+      "row_sha256": "68202a436814bbcae8736d44620c2e9766559cf5bac3ab88e4a83a874ddbf9f9"
+    },
+    {
+      "control": {
+        "ordinals": [
+          [
+            182,
+            212
+          ]
+        ],
+        "records": 31,
+        "sha256": "9e0278cb6c4587c088575a72deb7241303902591d5d85dffab5eb7956e82aefd"
+      },
+      "month": "2011-07",
+      "observations": {
+        "ordinals": [
+          [
+            4251,
+            4994
+          ]
+        ],
+        "records": 744,
+        "sha256": "98da960d74a43da3e8985da9f139209b8da9fbc67e92540dd98f3012957da694"
+      },
+      "row_sha256": "1c78b443ebb6f9f1936d7ed68ddc4a3d635020244744d5792b0151ca8a209b0b"
+    },
+    {
+      "control": {
+        "ordinals": [
+          [
+            213,
+            243
+          ]
+        ],
+        "records": 31,
+        "sha256": "c7a9c08c5d9cad9f524ed84cbba11f6c2234f8478a189a538388b1ed8ed03807"
+      },
+      "month": "2011-08",
+      "observations": {
+        "ordinals": [
+          [
+            4995,
+            5725
+          ]
+        ],
+        "records": 731,
+        "sha256": "6023a314b7e8c9ebd29b161183a4f7678d99ca6c83261d494a1e81998e6a6ce4"
+      },
+      "row_sha256": "c1ba6e9756d20a31791c3870bc2a69be179437d63a65e9a2d6c8f82f90acf896"
+    },
+    {
+      "control": {
+        "ordinals": [
+          [
+            244,
+            273
+          ]
+        ],
+        "records": 30,
+        "sha256": "b1004de7e97421cd713a03971d3b97bebe11e2095a3c77612c1e819a47f02a7f"
+      },
+      "month": "2011-09",
+      "observations": {
+        "ordinals": [
+          [
+            5726,
+            6442
+          ]
+        ],
+        "records": 717,
+        "sha256": "cac2688a227d016734e57d839882c5681151a88dd3da001e3e109cbffbcac771"
+      },
+      "row_sha256": "7da9b6f1648db66030940708ee4021a3b3316d6478a231f32b8968b25a6e4f75"
+    },
+    {
+      "control": {
+        "ordinals": [
+          [
+            274,
+            304
+          ]
+        ],
+        "records": 31,
+        "sha256": "24b37704aec84b33e7fa426f46f423461e38f14d5f2bd5fd2d36aa278132d93f"
+      },
+      "month": "2011-10",
+      "observations": {
+        "ordinals": [
+          [
+            6443,
+            7185
+          ]
+        ],
+        "records": 743,
+        "sha256": "4cee16995e55fca202c1654e1763d3d3d21fadb74227623cdf7a3ecb7694dcf6"
+      },
+      "row_sha256": "97f13770c4b781a7352496a2838bdb750f82a7685acc2df96f478f5a0a82325f"
+    },
+    {
+      "control": {
+        "ordinals": [
+          [
+            305,
+            334
+          ]
+        ],
+        "records": 30,
+        "sha256": "81f72073e0beb7e77db507fc444a70866f8fff3ca70156c2f6ab6e36ac22813d"
+      },
+      "month": "2011-11",
+      "observations": {
+        "ordinals": [
+          [
+            7186,
+            7904
+          ]
+        ],
+        "records": 719,
+        "sha256": "1219d6f4115874adfc01ebad79c14b8ce444f81d482365fb0cb1d82dac9fecc5"
+      },
+      "row_sha256": "95e4258e63f00cde336313c56a422a8c5b90da7d9c03223cff099bcfd4b5d15d"
+    },
+    {
+      "control": {
+        "ordinals": [
+          [
+            335,
+            365
+          ]
+        ],
+        "records": 31,
+        "sha256": "fae8b12d6b6d881ef487976a625848ffa1e9187f61c7b33512bb78ec0accf671"
+      },
+      "month": "2011-12",
+      "observations": {
+        "ordinals": [
+          [
+            7905,
+            8645
+          ]
+        ],
+        "records": 741,
+        "sha256": "9c781d4346901f9cb50eab012e6e4871dd543542f4f6169a9565aa14d91404ff"
+      },
+      "row_sha256": "c8c07e126618d0610eedea0ac60094c15a883746dd9d553c020ef4e8557448bc"
+    },
+    {
+      "control": {
+        "ordinals": [
+          [
+            366,
+            396
+          ]
+        ],
+        "records": 31,
+        "sha256": "edb6bf2d350ac27b2bcaa41183077c6e9db06aa882c4fe3ce9e20205261703c6"
+      },
+      "month": "2012-01",
+      "observations": {
+        "ordinals": [
+          [
+            8646,
+            9386
+          ]
+        ],
+        "records": 741,
+        "sha256": "b654564d757a2f3c6a256c78d103eb06fadd24c66ece3c61b3a7ce53a8b143bb"
+      },
+      "row_sha256": "aca280e9fa6f710af368ff937ca4657200f38e78eeed5caf332e7d0c1a784073"
+    },
+    {
+      "control": {
+        "ordinals": [
+          [
+            397,
+            425
+          ]
+        ],
+        "records": 29,
+        "sha256": "23e7e3a91eaa0fe73c3eca201207b274504a5631f6113a25e9a03c9a78974175"
+      },
+      "month": "2012-02",
+      "observations": {
+        "ordinals": [
+          [
+            9387,
+            10078
+          ]
+        ],
+        "records": 692,
+        "sha256": "01062004a94bc87e185dea556f6d12adf511cac275112896bc2cc12487157f45"
+      },
+      "row_sha256": "3e79d2af2f2ff59b0f6d9db84091cdf85990d844b1552041867ed64fb807e4e4"
+    },
+    {
+      "control": {
+        "ordinals": [
+          [
+            426,
+            456
+          ]
+        ],
+        "records": 31,
+        "sha256": "6c5b0116f5a828c10c735efd77747c8ac9996fc716ec6272a106db6bd925edb9"
+      },
+      "month": "2012-03",
+      "observations": {
+        "ordinals": [
+          [
+            10079,
+            10821
+          ]
+        ],
+        "records": 743,
+        "sha256": "44d58eef5f4afbcd0e182c11c01711f84db4273663c95b06bd49c178e6175d3c"
+      },
+      "row_sha256": "b140dddbe5b79904e523b16a2d2113089d5c45618851d32d7b256322ad12f3f6"
+    },
+    {
+      "control": {
+        "ordinals": [
+          [
+            457,
+            486
+          ]
+        ],
+        "records": 30,
+        "sha256": "787e6bd8acd916a9fbf9f824ab76658b389fa2d90ab5f664a0cdafbddf0b288b"
+      },
+      "month": "2012-04",
+      "observations": {
+        "ordinals": [
+          [
+            10822,
+            11539
+          ]
+        ],
+        "records": 718,
+        "sha256": "b32f505f17d118c094605845b0ca69557c4b6617223236fc853e4f9324c41a8d"
+      },
+      "row_sha256": "1c43e197ead5d0d69e51b37a260315b763bab54ece6cad400c23c56471852347"
+    },
+    {
+      "control": {
+        "ordinals": [
+          [
+            487,
+            517
+          ]
+        ],
+        "records": 31,
+        "sha256": "1ae0c350779d75d0489261d1591be9d5093cff1543f1aa91293bf5e383cad797"
+      },
+      "month": "2012-05",
+      "observations": {
+        "ordinals": [
+          [
+            11540,
+            12283
+          ]
+        ],
+        "records": 744,
+        "sha256": "1488b3daac98e69d048fa8bb690cec619ff5931b94b1a50decb9de925d0a82cc"
+      },
+      "row_sha256": "7cc784660e5e869a907d453d0467d1df4e53934394f3347b5ca215c693abfb63"
+    },
+    {
+      "control": {
+        "ordinals": [
+          [
+            518,
+            547
+          ]
+        ],
+        "records": 30,
+        "sha256": "3ccd4168ea353aa06be0b352159515e9d75c32dc0449b182c17a5c128baa2780"
+      },
+      "month": "2012-06",
+      "observations": {
+        "ordinals": [
+          [
+            12284,
+            13003
+          ]
+        ],
+        "records": 720,
+        "sha256": "6543e7366981fadbd33f1a66055dba41424d2efdb26e2c1aa02cd42567578cf6"
+      },
+      "row_sha256": "ee969181784da28cd73bbccb65cef52f7113e307d2be6bf2f8c951e4b75488c0"
+    },
+    {
+      "control": {
+        "ordinals": [
+          [
+            548,
+            578
+          ]
+        ],
+        "records": 31,
+        "sha256": "b37619c88dcffb49b86dbc012328bf9b8e0c0a5f596e18a6dd6a750949df71b2"
+      },
+      "month": "2012-07",
+      "observations": {
+        "ordinals": [
+          [
+            13004,
+            13747
+          ]
+        ],
+        "records": 744,
+        "sha256": "01b9f6ea8e415ca183b31b1990782a63729d810fb39b4c61fc231077209e7f2c"
+      },
+      "row_sha256": "008399106f6e9838036c0df881ab4a6ebb4d05e1aace6d8504751d1172037604"
+    },
+    {
+      "control": {
+        "ordinals": [
+          [
+            579,
+            609
+          ]
+        ],
+        "records": 31,
+        "sha256": "32eeb17512c90b3e312037b5677d7b9253fc8a61fde30f2f258caae16899fbf5"
+      },
+      "month": "2012-08",
+      "observations": {
+        "ordinals": [
+          [
+            13748,
+            14491
+          ]
+        ],
+        "records": 744,
+        "sha256": "4dcdaef273edb39f45e5a3630f83b204b9ce7fd3e8cbbcea9947e47606d54a49"
+      },
+      "row_sha256": "b43faa81895b91ada70d0a4754399a15a7c153a46d02165c5bf56b8ea0382500"
+    },
+    {
+      "control": {
+        "ordinals": [
+          [
+            610,
+            639
+          ]
+        ],
+        "records": 30,
+        "sha256": "695d7ae4148d1053f37f7a65edffa01000deebd5cc79ef80cabefb7cd2e58284"
+      },
+      "month": "2012-09",
+      "observations": {
+        "ordinals": [
+          [
+            14492,
+            15211
+          ]
+        ],
+        "records": 720,
+        "sha256": "499f89d15d36eed6920ac7534cc6fc09bfb12e255b1ad9870cd640fe0a419702"
+      },
+      "row_sha256": "5adfb250c6d46b20958d56ea85c12deff74f3b7e99e2bebd5c557642093cbed3"
+    },
+    {
+      "control": {
+        "ordinals": [
+          [
+            640,
+            670
+          ]
+        ],
+        "records": 31,
+        "sha256": "64d5771435659c85e46b84a5c54c1bda855ebc71e516cd284b3284b7cfbcc3d1"
+      },
+      "month": "2012-10",
+      "observations": {
+        "ordinals": [
+          [
+            15212,
+            15919
+          ]
+        ],
+        "records": 708,
+        "sha256": "d764653294693365b71de068afd730a717e33d83bff1cd506dc9119b4b148511"
+      },
+      "row_sha256": "465a4202136d0ca905067e02e903a7e9939ba2a529b1f16f7c85fff4cb93ad9a"
+    },
+    {
+      "control": {
+        "ordinals": [
+          [
+            671,
+            700
+          ]
+        ],
+        "records": 30,
+        "sha256": "b70c3525b13e83ccd229a98c0f6d9832b12121b8e0f3294d893bc5fa00ea5fd5"
+      },
+      "month": "2012-11",
+      "observations": {
+        "ordinals": [
+          [
+            15920,
+            16637
+          ]
+        ],
+        "records": 718,
+        "sha256": "284080f822012d4b583ca7e250bf7f63fa1b6f41453193ce8a53b652689b59ef"
+      },
+      "row_sha256": "df12f012ea3b0f3320e1db86b0c5efbbde742415800a126cd67bfe80d4e0e114"
+    },
+    {
+      "control": {
+        "ordinals": [
+          [
+            701,
+            731
+          ]
+        ],
+        "records": 31,
+        "sha256": "5de983a9527bb3c06510706e60c8a7c07b0a6046908e81f2e7a81ee9ee4716d9"
+      },
+      "month": "2012-12",
+      "observations": {
+        "ordinals": [
+          [
+            16638,
+            17379
+          ]
+        ],
+        "records": 742,
+        "sha256": "8aee32dcbb59dddc3af7987b1818d13abdd5dfba41ae69dd6867b71db8ce8d8c"
+      },
+      "row_sha256": "c062e770b6422f711cbb1d4205b0fc220d66c7f60855eca1c3ab364ed1319cbe"
+    }
+  ],
+  "steps": [
+    {
+      "action": "acquire",
+      "archive_sha256": "b70182d0d0508e9abbb79306ce5c0cec34869000f8220175ac83d11dbe845401",
+      "id": "380128b7de218318674049b0f6c36428ac22013354f42297c0fb4f1c1e2ebae9",
+      "previous": null,
+      "source": "https://doi.org/10.24432/C5W894"
+    },
+    {
+      "action": "select",
+      "id": "708c4e817edb3ac8922dca57076df406f8b4f37320350e422bd8048e35d1ece1",
+      "members": {
+        "day.csv": "a6bcf826782d3c0fbfdcbeead17cd0884185a0dafe8ff10cd48a874ee7ba18be",
+        "hour.csv": "e03de4ee4ef4dc376ac6e04bf829673c6269e8eba5c60fa121640fa2f829504f"
+      },
+      "previous": "380128b7de218318674049b0f6c36428ac22013354f42297c0fb4f1c1e2ebae9"
+    },
+    {
+      "action": "reconcile_and_sum",
+      "engine_sha256": "ccdfcd248384f6cdc818cae044f6ec5c33d3a04e2186799b2665894f52423ff6",
+      "id": "2376a155c06820d11a630c1ef7014c93a5af6e0cb4a47b76ea8cf3998cb96a81",
+      "matched_days": 731,
+      "observed_slots": 17379,
+      "previous": "708c4e817edb3ac8922dca57076df406f8b4f37320350e422bd8048e35d1ece1",
+      "recipe_sha256": "08e03aefcb149ade7cc2bcee6c804005a6330793e273f1778bd50192f048478f",
+      "row_evidence_sha256": "02f73881eab75df3eda368c7772493e5fa06b3a147893f3cfb6ac0dc2d8cb537"
+    },
+    {
+      "action": "deposit",
+      "file": "monthly.csv",
+      "id": "2b572ab3452a5f8a1863610803176bf4e1241b17080a0d3966f49e01a1cb380f",
+      "previous": "2376a155c06820d11a630c1ef7014c93a5af6e0cb4a47b76ea8cf3998cb96a81",
+      "rows": 24,
+      "sha256": "1591087a6ae3334e70de8e8eecb316d341374c065662b582261b09b70e15e624"
+    }
+  ]
+}
