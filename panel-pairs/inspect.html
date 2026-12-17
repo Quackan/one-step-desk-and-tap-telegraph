@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Panel Pairs · evidence viewer</title>
+<style>body{max-width:900px;margin:3em auto;padding:0 20px;font:16px/1.5 system-ui;color:#172f35;background:#f4f6f4}main{padding:24px;background:white;border:1px solid #bbc9c6}label{display:block;margin-top:15px;font-weight:bold}input{max-width:100%;margin-top:7px}canvas{max-width:100%;height:auto}h1{font:40px Georgia}output{display:block;margin:1em 0;color:#165551}code{overflow-wrap:anywhere}</style>
+<h1>Panel Pairs</h1><p>Review repeated details locally. Regular textures, borders and deliberate repeats can trigger the same signal.</p>
+<main><p>Run <code>python scan.py figure.png &gt; evidence.json</code> in a UTF-8 shell. Choose the same figure and the JSON below. Files stay in this tab.</p>
+<label>1. Source figure<br><input type="file" id="figure" accept="image/*"></label>
+<label>2. Matching scan<br><input type="file" id="data" accept=".json"></label>
+<label><input type="checkbox" id="show" checked> Show matched points</label>
+<output id="result" role="status">Waiting for both files.</output><canvas id="canvas"></canvas>
+<p>Check the source files and caption with the author before deciding whether any correction is needed. A clear scan does not rule out manipulation.</p></main>
+<script>
+const find=id=>document.getElementById(id),surface=find('canvas'),c=surface.getContext('2d');
+async function view(){
+ const img=find('figure').files[0],file=find('data').files[0];if(!img||!file)return;
+ try{
+  const d=JSON.parse(await file.text()),im=await createImageBitmap(img);
+  if(im.width!==d.width||im.height!==d.height||!Array.isArray(d.links)||d.links.length>3000)throw Error();
+  surface.width=im.width;surface.height=im.height;c.drawImage(im,0,0);im.close();
+  if(find('show').checked)for(let [[x,y],[u,v]] of d.links){
+    c.lineWidth=Math.max(1.3,d.width/900);c.strokeStyle='#ffac18';c.beginPath();c.moveTo(x,y);c.lineTo(u,v);c.stroke();
+    for(let [a,b] of [[x,y],[u,v]]){c.beginPath();c.arc(a,b,3*c.lineWidth,0,Math.PI*2);c.fillStyle='#142435';c.fill();c.stroke()}
+  }
+  find('result').textContent=(d.review?'Manual comparison recommended. ':'Below review threshold. ')+d.links.length+' independent pairs. Verify the source matches the scan.';
+ }catch{surface.width=0;find('result').textContent='Choose the original browser-readable image and its matching UTF-8 JSON scan.'}
+}
+document.querySelectorAll('input').forEach(x=>x.onchange=view);
+</script></html>
