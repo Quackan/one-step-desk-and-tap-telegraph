@@ -1,0 +1,2371 @@
+{
+ "info": {
+  "api": "https://api.crossref.org/works",
+  "byPrefix": {
+   "10.1364": 200,
+   "10.36227": 200,
+   "10.5194": 200
+  },
+  "cutoff": "2026-09-30",
+  "excluded": {
+   "other_target_type": 12
+  },
+  "nArticles": 479,
+  "nPreprints": 588,
+  "queried": "2026-12-17T06:34:44+00:00"
+ },
+ "known": {
+  "10.1364/opticaopen.28953122": {
+   "journal": "10.1016/j.physo.2026.100442",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.28953122.v4": {
+   "journal": "10.1016/j.physo.2026.100442",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.30039688": {
+   "journal": "10.1364/josab.608691",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.30039688.v3": {
+   "journal": "10.1364/josab.608691",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.30734750": {
+   "journal": "10.47852/bonviewjopr62028840",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.30734750.v2": {
+   "journal": "10.47852/bonviewjopr62028840",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.30932231": {
+   "journal": "10.1364/ol.596339",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.30932231.v2": {
+   "journal": "10.1364/ol.596339",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.31545481": {
+   "journal": "10.1364/boe.596576",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.31545481.v2": {
+   "journal": "10.1364/boe.596576",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.31843153": {
+   "journal": "10.1364/ao.597257",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.31843153.v2": {
+   "journal": "10.1364/ao.597257",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.31861888": {
+   "journal": "10.1364/oe.599467",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.31861888.v3": {
+   "journal": "10.1364/oe.599467",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.31964601": {
+   "journal": "10.1364/optcon.601340",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.31964601.v2": {
+   "journal": "10.1364/optcon.601340",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.31975110.v2": {
+   "journal": "10.1364/oe.601452",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32110630": {
+   "journal": "10.1002/nap2.70338",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32110630.v2": {
+   "journal": "10.1002/nap2.70338",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32147182": {
+   "journal": "10.1017/hpl.2026.10228",
+   "reciprocal": false
+  },
+  "10.1364/opticaopen.32147182.v3": {
+   "journal": "10.1017/hpl.2026.10228",
+   "reciprocal": false
+  },
+  "10.1364/opticaopen.32156733": {
+   "journal": "10.1364/oe.610271",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32156733.v2": {
+   "journal": "10.1364/oe.610271",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32156733.v3": {
+   "journal": "10.1364/oe.610271",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32159328": {
+   "journal": "10.1364/oe.604705",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32159328.v2": {
+   "journal": "10.1364/oe.604705",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32159424": {
+   "journal": "10.1364/oe.596434",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32159424.v1": {
+   "journal": "10.1364/oe.596434",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32197119": {
+   "journal": "10.1364/ol.604053",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32197119.v1": {
+   "journal": "10.1364/ol.604053",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32226972": {
+   "journal": "10.1088/1361-6501/aeaafa",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32226972.v1": {
+   "journal": "10.1088/1361-6501/aeaafa",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32231169": {
+   "journal": "10.1016/j.infrared.2026.106824",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32231169.v1": {
+   "journal": "10.1016/j.infrared.2026.106824",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32249067": {
+   "journal": "10.1364/josab.605412",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32249067.v1": {
+   "journal": "10.1364/josab.605412",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32262279": {
+   "journal": "10.1364/ome.605588",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32262279.v1": {
+   "journal": "10.1364/ome.605588",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32273586": {
+   "journal": "10.1364/josab.608209",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32273586.v1": {
+   "journal": "10.1364/josab.608209",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32293314": {
+   "journal": "10.1364/opticaq.596723",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32293314.v1": {
+   "journal": "10.1364/opticaq.596723",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32304879": {
+   "journal": "10.1364/jocn.605888",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32304879.v1": {
+   "journal": "10.1364/jocn.605888",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32304879.v2": {
+   "journal": "10.1364/jocn.605888",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32314290": {
+   "journal": "10.1364/boe.605242",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32314290.v1": {
+   "journal": "10.1364/boe.605242",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32314290.v2": {
+   "journal": "10.1364/boe.605242",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32314419": {
+   "journal": "10.1364/ao.605921",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32314419.v1": {
+   "journal": "10.1364/ao.605921",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32316006": {
+   "journal": "10.1364/optica.606117",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32347713": {
+   "journal": "10.1364/josaa.606468",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32347713.v1": {
+   "journal": "10.1364/josaa.606468",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32377623": {
+   "journal": "10.1364/ol.606575",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32377623.v1": {
+   "journal": "10.1364/ol.606575",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32406966": {
+   "journal": "10.1364/prj.606476",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32406966.v1": {
+   "journal": "10.1364/prj.606476",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32406966.v2": {
+   "journal": "10.1364/prj.606476",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32406966.v3": {
+   "journal": "10.1364/prj.606476",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32520672": {
+   "journal": "10.1364/optcon.607278",
+   "reciprocal": false
+  },
+  "10.1364/opticaopen.32520672.v1": {
+   "journal": "10.1364/optcon.607278",
+   "reciprocal": false
+  },
+  "10.1364/opticaopen.32532882": {
+   "journal": "10.1364/oe.607412",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32532882.v1": {
+   "journal": "10.1364/oe.607412",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32537133": {
+   "journal": "10.1364/oe.607430",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32537133.v1": {
+   "journal": "10.1364/oe.607430",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32537133.v2": {
+   "journal": "10.1364/oe.607430",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32541939": {
+   "journal": "10.1364/oe.605068",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32541939.v1": {
+   "journal": "10.1364/oe.605068",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32553189": {
+   "journal": "10.1364/ol.610987",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32553189.v3": {
+   "journal": "10.1364/ol.610987",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32561469": {
+   "journal": "10.1364/oe.607560",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32561469.v1": {
+   "journal": "10.1364/oe.607560",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32561469.v2": {
+   "journal": "10.1364/oe.607560",
+   "reciprocal": false
+  },
+  "10.1364/opticaopen.32578095": {
+   "journal": "10.1364/oe.616009",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32578095.v1": {
+   "journal": "10.1364/oe.616009",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32594367": {
+   "journal": "10.1364/josaa.608506",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32594367.v1": {
+   "journal": "10.1364/josaa.608506",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32598948": {
+   "journal": "10.1364/optcon.609425",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32598948.v1": {
+   "journal": "10.1364/optcon.609425",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32651544": {
+   "journal": "10.1364/oe.608276",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32651544.v1": {
+   "journal": "10.1364/oe.608276",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32660205": {
+   "journal": "10.1364/josaa.613202",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32660205.v1": {
+   "journal": "10.1364/josaa.613202",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32670654": {
+   "journal": "10.1364/oe.607976",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32670654.v1": {
+   "journal": "10.1364/oe.607976",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32685741": {
+   "journal": "10.1364/oe.601786",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32685741.v1": {
+   "journal": "10.1364/oe.601786",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32685828": {
+   "journal": "10.1364/oe.608898",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32685828.v1": {
+   "journal": "10.1364/oe.608898",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32687070": {
+   "journal": "10.1364/oe.603936",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32687070.v1": {
+   "journal": "10.1364/oe.603936",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32732643": {
+   "journal": "10.1364/ao.609033",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32732643.v1": {
+   "journal": "10.1364/ao.609033",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32758731": {
+   "journal": "10.1364/ao.599567",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32758731.v1": {
+   "journal": "10.1364/ao.599567",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32796744": {
+   "journal": "10.1364/oe.609038",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32796744.v1": {
+   "journal": "10.1364/oe.609038",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32796744.v2": {
+   "journal": "10.1364/oe.609038",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32799564": {
+   "journal": "10.1364/oe.609780",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32799564.v1": {
+   "journal": "10.1364/oe.609780",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32816012": {
+   "journal": "10.1364/josab.609944",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32816012.v1": {
+   "journal": "10.1364/josab.609944",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32825852": {
+   "journal": "10.1364/oe.609857",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32825852.v1": {
+   "journal": "10.1364/oe.609857",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32835545": {
+   "journal": "10.1364/ol.610127",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32835545.v1": {
+   "journal": "10.1364/ol.610127",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32856923.v1": {
+   "journal": "10.1364/ol.610453",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32882333": {
+   "journal": "10.1364/boe.610389",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32882333.v1": {
+   "journal": "10.1364/boe.610389",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32896046": {
+   "journal": "10.1364/josab.609561",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32896046.v1": {
+   "journal": "10.1364/josab.609561",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32907665": {
+   "journal": "10.1364/josab.610696",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32907665.v1": {
+   "journal": "10.1364/josab.610696",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32931188": {
+   "journal": "10.1364/josab.610881",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32931188.v1": {
+   "journal": "10.1364/josab.610881",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32946116": {
+   "journal": "10.1364/josaa.611036",
+   "reciprocal": false
+  },
+  "10.1364/opticaopen.32946116.v1": {
+   "journal": "10.1364/josaa.611036",
+   "reciprocal": false
+  },
+  "10.1364/opticaopen.32953283": {
+   "journal": "10.1364/ol.611085",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32953283.v1": {
+   "journal": "10.1364/ol.611085",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32959367": {
+   "journal": "10.1364/ao.611220",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32959367.v1": {
+   "journal": "10.1364/ao.611220",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32984576": {
+   "journal": "10.1364/ol.611472",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.32984576.v1": {
+   "journal": "10.1364/ol.611472",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33000542": {
+   "journal": "10.1364/oe.611710",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33000542.v1": {
+   "journal": "10.1364/oe.611710",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33017084": {
+   "journal": "10.1364/oe.612005",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33017084.v1": {
+   "journal": "10.1364/oe.612005",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33017084.v2": {
+   "journal": "10.1364/oe.612005",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33039593": {
+   "journal": "10.1364/oe.612124",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33039593.v1": {
+   "journal": "10.1364/oe.612124",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33046796": {
+   "journal": "10.1109/jlt.2026.3756896",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33046796.v1": {
+   "journal": "10.1109/jlt.2026.3756896",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33052988": {
+   "journal": "10.1364/josab.612251",
+   "reciprocal": false
+  },
+  "10.1364/opticaopen.33052988.v1": {
+   "journal": "10.1364/josab.612251",
+   "reciprocal": false
+  },
+  "10.1364/opticaopen.33087713": {
+   "journal": "10.1364/oe.612586",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33087713.v1": {
+   "journal": "10.1364/oe.612586",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33121349": {
+   "journal": "10.1364/ao.613115",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33121349.v1": {
+   "journal": "10.1364/ao.613115",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33122822": {
+   "journal": "10.1088/2515-7647/aece47",
+   "reciprocal": false
+  },
+  "10.1364/opticaopen.33122822.v1": {
+   "journal": "10.1088/2515-7647/aece47",
+   "reciprocal": false
+  },
+  "10.1364/opticaopen.33155951": {
+   "journal": "10.1364/jocn.606258",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33155951.v1": {
+   "journal": "10.1364/jocn.606258",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33162041": {
+   "journal": "10.1109/jphot.2026.3749583",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33162041.v1": {
+   "journal": "10.1109/jphot.2026.3749583",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33164669": {
+   "journal": "10.1364/oe.607372",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33164669.v1": {
+   "journal": "10.1364/oe.607372",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33287031": {
+   "journal": "10.1364/oe.603693",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33287031.v1": {
+   "journal": "10.1364/oe.603693",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33329985": {
+   "journal": "10.1364/josab.615402",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33329985.v1": {
+   "journal": "10.1364/josab.615402",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33339177": {
+   "journal": "10.1364/oe.615425",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33339177.v1": {
+   "journal": "10.1364/oe.615425",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33341931": {
+   "journal": "10.1364/ol.614241",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33341931.v1": {
+   "journal": "10.1364/ol.614241",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33345579": {
+   "journal": "10.1364/oe.612155",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33345579.v1": {
+   "journal": "10.1364/oe.612155",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33389872": {
+   "journal": "10.1364/oe.615891",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33389872.v1": {
+   "journal": "10.1364/oe.615891",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33413380.v1": {
+   "journal": "10.1364/josaa.618303",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33413380.v2": {
+   "journal": "10.1364/josaa.618303",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33415273": {
+   "journal": "10.1364/ol.616210",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33415273.v1": {
+   "journal": "10.1364/ol.616210",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33436144": {
+   "journal": "10.1364/oe.616456",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33436144.v1": {
+   "journal": "10.1364/oe.616456",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33436252": {
+   "journal": "10.1364/oe.616402",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33436252.v1": {
+   "journal": "10.1364/oe.616402",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33439744": {
+   "journal": "10.1364/oe.615393",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33439744.v1": {
+   "journal": "10.1364/oe.615393",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33454999": {
+   "journal": "10.1364/oe.614896",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33454999.v1": {
+   "journal": "10.1364/oe.614896",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33465673": {
+   "journal": "10.1051/epjconf/202638909003",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33465673.v1": {
+   "journal": "10.1051/epjconf/202638909003",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33716656.v1": {
+   "journal": "10.1364/optcon.618269",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33751801": {
+   "journal": "10.1364/josab.605114",
+   "reciprocal": false
+  },
+  "10.1364/opticaopen.33751801.v1": {
+   "journal": "10.1364/josab.605114",
+   "reciprocal": false
+  },
+  "10.1364/opticaopen.33753523": {
+   "journal": "10.1364/oe.612261",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33753523.v1": {
+   "journal": "10.1364/oe.612261",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33831643": {
+   "journal": "10.1364/oe.615161",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33831643.v1": {
+   "journal": "10.1364/oe.615161",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33868330": {
+   "journal": "10.1364/oe.618035",
+   "reciprocal": false
+  },
+  "10.1364/opticaopen.33868330.v1": {
+   "journal": "10.1364/oe.618035",
+   "reciprocal": false
+  },
+  "10.1364/opticaopen.33945607": {
+   "journal": "10.1364/boe.618954",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33945607.v1": {
+   "journal": "10.1364/boe.618954",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33959836": {
+   "journal": "10.1364/ol.618904",
+   "reciprocal": false
+  },
+  "10.1364/opticaopen.33959836.v1": {
+   "journal": "10.1364/ol.618904",
+   "reciprocal": false
+  },
+  "10.1364/opticaopen.33960226.v1": {
+   "journal": "10.1364/oe.613182",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33961234": {
+   "journal": "10.1364/prj.607456",
+   "reciprocal": false
+  },
+  "10.1364/opticaopen.33961234.v1": {
+   "journal": "10.1364/prj.607456",
+   "reciprocal": false
+  },
+  "10.1364/opticaopen.33963214": {
+   "journal": "10.1364/ol.619155",
+   "reciprocal": false
+  },
+  "10.1364/opticaopen.33963214.v1": {
+   "journal": "10.1364/ol.619155",
+   "reciprocal": false
+  },
+  "10.1364/opticaopen.33968938": {
+   "journal": "10.1364/ol.614924",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33968938.v1": {
+   "journal": "10.1364/ol.614924",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33978556": {
+   "journal": "10.1364/josab.619211",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33978556.v1": {
+   "journal": "10.1364/josab.619211",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33995268": {
+   "journal": "10.1364/oe.619514",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.33995268.v1": {
+   "journal": "10.1364/oe.619514",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.34003644": {
+   "journal": "10.1364/ol.620400",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.34003644.v1": {
+   "journal": "10.1364/ol.620400",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.34021653": {
+   "journal": "10.1364/ao.619769",
+   "reciprocal": true
+  },
+  "10.1364/opticaopen.34021653.v1": {
+   "journal": "10.1364/ao.619769",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.171169361.12989585/v3": {
+   "journal": "10.1109/tcomm.2025.3547734",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.171639117.73358192/v3": {
+   "journal": "10.1109/tsg.2025.3555402",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.172054425.55676002/v2": {
+   "journal": "10.1109/access.2026.3652618",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.172227485.50628341/v2": {
+   "journal": "10.3390/electronics15245838",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.172927049.98678655/v5": {
+   "journal": "10.1016/j.newideapsych.2026.101325",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.172978275.56140460/v2": {
+   "journal": "10.1109/access.2026.3658743",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.173161032.20267860/v4": {
+   "journal": "10.1109/access.2025.3641382",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.173272736.62578672/v2": {
+   "journal": "10.1038/s41597-026-07182-7",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.173473281.15481296/v2": {
+   "journal": "10.1109/tcomm.2025.3547734",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.173896890.08692216/v3": {
+   "journal": "10.1145/3800953",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.174063060.01215875/v4": {
+   "journal": "10.1109/ojcoms.2026.3680064",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.174123363.39857764/v3": {
+   "journal": "10.1109/tte.2025.3618308",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.174682617.72420368/v2": {
+   "journal": "10.1016/j.aop.2026.170368",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.174970275.53478483/v2": {
+   "journal": "10.1007/s44163-025-00813-9",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.174970275.53478483/v3": {
+   "journal": "10.1007/s44163-025-00813-9",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.175086646.69392157/v4": {
+   "journal": "10.1109/ms.2025.3637338",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.175373761.11911918/v2": {
+   "journal": "10.1109/ojcoms.2026.3678841",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.175393457.79277555/v2": {
+   "journal": "10.1109/comst.2026.3672428",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.175459793.36286510/v2": {
+   "journal": "10.1109/lawp.2026.3687893",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.175606971.13699431/v2": {
+   "journal": "10.1038/s44334-026-00094-9",
+   "reciprocal": false
+  },
+  "10.36227/techrxiv.175648104.47032893/v3": {
+   "journal": "10.1109/access.2026.3658250",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.175743183.30504990/v2": {
+   "journal": "10.1109/tap.2026.3661246",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.175743183.30504990/v3": {
+   "journal": "10.1109/tap.2026.3661246",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.175751155.51223016/v2": {
+   "journal": "10.1109/tro.2026.3686250",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.175951916.60039552/v2": {
+   "journal": "10.1109/access.2026.3651218",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.175952493.32124919/v2": {
+   "journal": "10.1016/j.aeue.2026.156260",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176105795.59798801/v2": {
+   "journal": "10.1007/s10845-026-02873-9",
+   "reciprocal": false
+  },
+  "10.36227/techrxiv.176107627.74496874/v2": {
+   "journal": "10.1016/j.optcom.2026.133016",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176186862.26934091/v2": {
+   "journal": "10.1109/jlt.2026.3662004",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176315829.99987178/v2": {
+   "journal": "10.1007/s10845-026-02890-8",
+   "reciprocal": false
+  },
+  "10.36227/techrxiv.176344109.92386395/v2": {
+   "journal": "10.1109/jestpe.2026.3668868",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176369792.29441055/v2": {
+   "journal": "10.1016/j.vehcom.2026.101028",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176472673.39230179/v3": {
+   "journal": "10.3934/electreng.2026017",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176531822.25885031/v2": {
+   "journal": "10.1109/access.2026.3672467",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176541757.73983335/v2": {
+   "journal": "10.70528/ijlrp.v7.i1.1918",
+   "reciprocal": false
+  },
+  "10.36227/techrxiv.176541757.78479422/v2": {
+   "journal": "10.47941/ijce.3493",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176592058.84380101/v2": {
+   "journal": "10.1109/tnano.2026.3728685",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176619129.98487483/v2": {
+   "journal": "10.1109/ojcoms.2026.3694216",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176689834.47499901/v2": {
+   "journal": "10.1109/tbiom.2026.3664679",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176704340.03116826/v2": {
+   "journal": "10.1109/jsen.2026.3664856",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176779674.48931473/v2": {
+   "journal": "10.1109/taslpro.2026.3703201",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176800434.49068726/v2": {
+   "journal": "10.26599/cvm.2026.9450539",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176800927.72032896/v2": {
+   "journal": "10.1016/j.artmed.2026.103463",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176834017.70221537/v2": {
+   "journal": "10.1109/msec.2026.3662569",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176834017.70221537/v3": {
+   "journal": "10.1109/msec.2026.3662569",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176945882.23563107/v1": {
+   "journal": "10.1007/s10994-026-07103-0",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176945884.42345088/v1": {
+   "journal": "10.1109/tcad.2026.3716610",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176945932.23080525/v1": {
+   "journal": "10.1109/taes.2026.3722172",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176945933.35607093/v1": {
+   "journal": "10.1109/taes.2026.3708812",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176948206.65480682/v1": {
+   "journal": "10.1109/les.2026.3659557",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176948217.76093650/v1": {
+   "journal": "10.1016/j.cosrev.2026.101006",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176948306.60312113/v1": {
+   "journal": "10.1109/jiot.2026.3664751",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176948312.20102226/v1": {
+   "journal": "10.1109/ojpel.2026.3727057",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176948352.23951073/v1": {
+   "journal": "10.1109/tcpmt.2026.3721915",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176948353.34447358/v1": {
+   "journal": "10.1109/tvt.2026.3691119",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176948377.75703795/v1": {
+   "journal": "10.1109/tgrs.2026.3698504",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176948526.60354381/v1": {
+   "journal": "10.1109/tg.2026.3656267",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176948739.99014017/v1": {
+   "journal": "10.1109/tsg.2026.3734303",
+   "reciprocal": false
+  },
+  "10.36227/techrxiv.176948899.97904698/v1": {
+   "journal": "10.1109/tie.2026.3684229",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176963939.98784842/v1": {
+   "journal": "10.54963/jac.v1i1.2311",
+   "reciprocal": false
+  },
+  "10.36227/techrxiv.176969865.50159694/v1": {
+   "journal": "10.1109/tmech.2026.3695384",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176972132.21250188/v1": {
+   "journal": "10.1109/jiot.2026.3703862",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176972133.38919604/v1": {
+   "journal": "10.1109/ojcoms.2026.3700939",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176972170.00928821/v1": {
+   "journal": "10.1109/lmwt.2026.3687240",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176978432.25821490/v1": {
+   "journal": "10.1109/tcomm.2026.3658396",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.176978436.67951352/v1": {
+   "journal": "10.1109/tap.2026.3666033",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177004225.53122803/v1": {
+   "journal": "10.1109/tnsm.2026.3743621",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177004278.80225811/v1": {
+   "journal": "10.1109/access.2026.3674651",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177004877.75352102/v1": {
+   "journal": "10.1002/sim.70632",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177004900.08308496/v1": {
+   "journal": "10.1109/twc.2026.3711673",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177004916.61674766/v1": {
+   "journal": "10.1016/j.energy.2026.143319",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177005411.18149114/v1": {
+   "journal": "10.1109/tte.2026.3698101",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177006069.92717813/v1": {
+   "journal": "10.1109/ojits.2026.3706124",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177006471.19665190/v1": {
+   "journal": "10.1109/tg.2026.3710843",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177015951.12026500/v1": {
+   "journal": "10.1109/tgrs.2026.3710599",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177015951.15061014/v1": {
+   "journal": "10.1109/tgrs.2026.3711320",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177015971.14589508/v1": {
+   "journal": "10.1007/s00339-026-10421-8",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177031331.10995367/v1": {
+   "journal": "10.1016/j.array.2026.101353",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177031347.79544129/v1": {
+   "journal": "10.1109/tgrs.2026.3708162",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177031374.46021287/v1": {
+   "journal": "10.1109/jiot.2026.3700641",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177031375.54781012/v1": {
+   "journal": "10.1109/jiot.2026.3685248",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177031376.64393277/v1": {
+   "journal": "10.1109/tec.2026.3665964",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177040566.66969165/v1": {
+   "journal": "10.1109/tte.2026.3760334",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177040568.85746065/v1": {
+   "journal": "10.1109/tmrb.2026.3742591",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177040597.75784815/v1": {
+   "journal": "10.1109/jsen.2026.3685286",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177040709.94231360/v1": {
+   "journal": "10.1109/tte.2026.3691278",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177041622.28959748/v1": {
+   "journal": "10.3390/systems14040364",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177041622.28959748/v2": {
+   "journal": "10.3390/systems14040364",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177065779.97353273/v1": {
+   "journal": "10.1109/tcsvt.2026.3756793",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177069642.29561654/v1": {
+   "journal": "10.3389/fmars.2026.1829139",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177078156.67095518/v1": {
+   "journal": "10.1109/access.2026.3679391",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177078543.37939459/v1": {
+   "journal": "10.1002/advs.74794",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177078597.78852460/v1": {
+   "journal": "10.3389/fnano.2026.1788527",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177083383.32620364/v1": {
+   "journal": "10.1109/ojies.2026.3673007",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177083629.95649324/v1": {
+   "journal": "10.1016/j.bspc.2026.111021",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177083633.33301384/v1": {
+   "journal": "10.1109/tccn.2026.3746213",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177083678.82048088/v1": {
+   "journal": "10.1109/tmag.2026.3719465",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177083705.59954340/v1": {
+   "journal": "10.1109/tcomm.2026.3662272",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177084183.33288267/v1": {
+   "journal": "10.46620/25-0039",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177084183.33288267/v2": {
+   "journal": "10.46620/25-0039",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177084811.12766219/v1": {
+   "journal": "10.1109/jphot.2026.3693167",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177084883.34086781/v1": {
+   "journal": "10.1109/tits.2026.3710322",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177090793.36067652/v1": {
+   "journal": "10.1016/j.apacoust.2026.111549",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177091606.62750801/v1": {
+   "journal": "10.1109/ojcoms.2026.3679178",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177091899.90759407/v1": {
+   "journal": "10.1109/twc.2026.3710813",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177092128.89129370/v1": {
+   "journal": "10.1016/j.aichem.2026.100118",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177092212.24396187/v1": {
+   "journal": "10.1109/icjece.2026.3738518",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177092215.56318963/v1": {
+   "journal": "10.1016/j.epsr.2026.113586",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177092219.91727099/v1": {
+   "journal": "10.1109/access.2026.3700264",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177092235.51992731/v1": {
+   "journal": "10.1109/tie.2026.3675196",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177101044.46670952/v1": {
+   "journal": "10.1109/access.2026.3698607",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177102146.64196787/v1": {
+   "journal": "10.1109/jsen.2026.3666127",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177102147.72143804/v1": {
+   "journal": "10.1109/tpwrs.2026.3761760",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177102160.09141057/v1": {
+   "journal": "10.1109/mcomstd.2026.3718634",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177102163.30933787/v1": {
+   "journal": "10.1109/tcomm.2026.3752713",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177102186.63648582/v1": {
+   "journal": "10.1109/access.2026.3709206",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177102187.74761558/v1": {
+   "journal": "10.1109/twc.2026.3680799",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177102187.78874941/v1": {
+   "journal": "10.1109/taes.2026.3692759",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177102188.82902634/v1": {
+   "journal": "10.1109/jlt.2026.3664749",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177126498.89871265/v1": {
+   "journal": "10.2478/pead-2026-0021",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177126530.00074342/v1": {
+   "journal": "10.1007/s12667-026-00846-8",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177126537.75181426/v1": {
+   "journal": "10.1109/tnsm.2026.3705859",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177127369.91636887/v1": {
+   "journal": "10.1109/mc.2026.3677545",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177129953.34278009/v1": {
+   "journal": "10.1109/jiot.2026.3709379",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177138881.15794631/v1": {
+   "journal": "10.1109/tafe.2026.3687491",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177138907.79327321/v1": {
+   "journal": "10.1109/tvt.2026.3740048",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177138914.44704530/v1": {
+   "journal": "10.47191/etj/v11i04.01",
+   "reciprocal": false
+  },
+  "10.36227/techrxiv.177138918.83154468/v1": {
+   "journal": "10.1109/lgrs.2026.3696540",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177138925.57781587/v1": {
+   "journal": "10.1063/5.0231166",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177138973.36328027/v1": {
+   "journal": "10.1109/tgrs.2026.3751848",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177138973.36328027/v2": {
+   "journal": "10.1109/tgrs.2026.3751848",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177151817.79428431/v1": {
+   "journal": "10.1109/mc.2025.3592878",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177155628.83126625/v1": {
+   "journal": "10.1109/twc.2026.3749407",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177155636.68666321/v1": {
+   "journal": "10.1615/jmachlearnmodelcomput.2026065081",
+   "reciprocal": false
+  },
+  "10.36227/techrxiv.177155969.95181198/v1": {
+   "journal": "10.1109/ojcoms.2026.3687306",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177156334.48822054/v1": {
+   "journal": "10.1109/tmc.2026.3741410",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177160634.47016186/v1": {
+   "journal": "10.1109/twc.2026.3665583",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177162419.97240372/v1": {
+   "journal": "10.1109/tcsvt.2026.3675005",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177162683.31463217/v1": {
+   "journal": "10.1109/tpami.2026.3721625",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177162777.70986297/v1": {
+   "journal": "10.1109/access.2026.3683508",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177162955.55068299/v1": {
+   "journal": "10.65521/ijeecs.v15i1s.3056",
+   "reciprocal": false
+  },
+  "10.36227/techrxiv.177162964.49399026/v1": {
+   "journal": "10.1109/tpel.2026.3715566",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177203475.54045626/v1": {
+   "journal": "10.1109/lca.2026.3659512",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177204616.68724692/v1": {
+   "journal": "10.1109/jsen.2026.3727185",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177204982.27913462/v1": {
+   "journal": "10.1109/ojcs.2026.3675959",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177205035.55641176/v1": {
+   "journal": "10.33140/ijaste.02.01.01",
+   "reciprocal": false
+  },
+  "10.36227/techrxiv.177205037.73557195/v1": {
+   "journal": "10.1109/jsen.2026.3680522",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177205041.14536362/v1": {
+   "journal": "10.1109/lca.2026.3679449",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177205042.28773512/v1": {
+   "journal": "10.1016/j.jmapro.2026.05.034",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177208037.72137285/v1": {
+   "journal": "10.33140/jaee.03.01.02",
+   "reciprocal": false
+  },
+  "10.36227/techrxiv.177211784.47796713/v1": {
+   "journal": "10.1109/ojcoms.2026.3712273",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177212479.91567605/v1": {
+   "journal": "10.1109/mgrs.2026.3665978",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177220005.50171723/v1": {
+   "journal": "10.1145/3849811",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177220010.02583150/v1": {
+   "journal": "10.1109/jmmct.2026.3715919",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177220244.49137069/v1": {
+   "journal": "10.1109/mcomstd.2026.3718533",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177220347.77114729/v1": {
+   "journal": "10.53941/tgina.2026.100001",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177220349.99587584/v1": {
+   "journal": "10.1109/comst.2026.3727751",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177220373.33750436/v1": {
+   "journal": "10.1109/tce.2026.3760933",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177220451.12572265/v1": {
+   "journal": "10.1109/taes.2026.3667118",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177220801.10851684/v1": {
+   "journal": "10.1109/tvt.2026.3735055",
+   "reciprocal": false
+  },
+  "10.36227/techrxiv.177220801.13492815/v1": {
+   "journal": "10.1109/tnse.2026.3683486",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177222520.05713934/v1": {
+   "journal": "10.1007/s11760-026-05395-2",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177222596.69506770/v1": {
+   "journal": "10.1109/tdsc.2026.3738256",
+   "reciprocal": false
+  },
+  "10.36227/techrxiv.177222631.11146214/v1": {
+   "journal": "10.1016/j.jmapro.2026.07.081",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177223034.47211916/v1": {
+   "journal": "10.1109/comst.2026.3678505",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177223056.64309964/v1": {
+   "journal": "10.1109/twc.2026.3696550",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177223056.67567680/v1": {
+   "journal": "10.1109/lnet.2026.3691249",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177223066.67359148/v1": {
+   "journal": "10.1109/jlt.2026.3687232",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177223067.71914713/v1": {
+   "journal": "10.1109/tmc.2026.3715333",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177223092.20082464/v1": {
+   "journal": "10.1109/tcsi.2026.3676412",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177223092.27607998/v1": {
+   "journal": "10.3390/s26061958",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177272764.41333245/v1": {
+   "journal": "10.1109/tcomm.2026.3729485",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177272856.61618037/v1": {
+   "journal": "10.1109/tvcg.2026.3707675",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177272910.04153054/v1": {
+   "journal": "10.1016/j.ndteint.2026.103791",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177273591.10248842/v1": {
+   "journal": "10.1088/1741-2552/ae7764",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177273593.36403581/v1": {
+   "journal": "10.1109/tcomm.2026.3677353",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177273711.10008818/v1": {
+   "journal": "10.1002/alz71966_000617",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177273739.92991616/v1": {
+   "journal": "10.63620/mkpjsshr.2026.1061",
+   "reciprocal": false
+  },
+  "10.36227/techrxiv.177273783.33405285/v1": {
+   "journal": "10.1109/access.2026.3756624",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177273828.87023416/v1": {
+   "journal": "10.1109/lwc.2026.3722513",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177273856.67344358/v1": {
+   "journal": "10.1109/jphot.2026.3683204",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177273899.97147441/v1": {
+   "journal": "10.1109/ojcoms.2026.3719514",
+   "reciprocal": false
+  },
+  "10.36227/techrxiv.177273912.20931964/v1": {
+   "journal": "10.66104/pfc4hs96",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177274566.60439305/v1": {
+   "journal": "10.1109/tip.2026.3715847",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177281033.30855835/v1": {
+   "journal": "10.1007/s11684-026-1229-8",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.177281447.78646347/v1": {
+   "journal": "10.3390/metrology6040070",
+   "reciprocal": false
+  },
+  "10.36227/techrxiv.177282429.94858408/v1": {
+   "journal": "10.1108/aeat-02-2026-0069",
+   "reciprocal": true
+  },
+  "10.36227/techrxiv.24038829.v3": {
+   "journal": "10.1109/jmw.2026.3749260",
+   "reciprocal": false
+  },
+  "10.5194/ar-2026-25": {
+   "journal": "10.5194/ar-4-559-2026",
+   "reciprocal": true
+  },
+  "10.5194/ar-2026-28": {
+   "journal": "10.5194/ar-4-603-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-1744": {
+   "journal": "10.5194/amt-19-7585-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-1806": {
+   "journal": "10.5194/amt-19-7387-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-1866": {
+   "journal": "10.5194/amt-19-7113-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-2024": {
+   "journal": "10.5194/gmd-19-10479-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-2076": {
+   "journal": "10.5194/gmd-19-10433-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-2389": {
+   "journal": "10.5194/gmd-19-10989-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-2444": {
+   "journal": "10.5194/acp-26-17749-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-2475": {
+   "journal": "10.5194/amt-19-7693-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-2485": {
+   "journal": "10.5194/amt-19-6517-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-2510": {
+   "journal": "10.5194/amt-19-6805-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-2573": {
+   "journal": "10.5194/nhess-26-5541-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-2703": {
+   "journal": "10.5194/amt-19-7505-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-2761": {
+   "journal": "10.5194/gmd-19-11969-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-2887": {
+   "journal": "10.5194/amt-19-7951-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-2958": {
+   "journal": "10.5194/amt-19-7729-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3036": {
+   "journal": "10.5194/amt-19-6757-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3168": {
+   "journal": "10.5194/amt-19-7901-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3174": {
+   "journal": "10.5194/acp-26-15721-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3212": {
+   "journal": "10.5194/acp-26-16415-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3215": {
+   "journal": "10.5194/amt-19-8399-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3241": {
+   "journal": "10.5194/acp-26-17587-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3275": {
+   "journal": "10.5194/acp-26-16067-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3350": {
+   "journal": "10.5194/gmd-19-11907-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3354": {
+   "journal": "10.5194/hess-30-7225-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3360": {
+   "journal": "10.5194/acp-26-14015-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3401": {
+   "journal": "10.5194/nhess-26-6393-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3406": {
+   "journal": "10.5194/soil-12-1121-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3471": {
+   "journal": "10.5194/acp-26-16873-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3474": {
+   "journal": "10.5194/se-17-1139-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3479": {
+   "journal": "10.5194/amt-19-7529-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3512": {
+   "journal": "10.5194/tc-20-7557-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3546": {
+   "journal": "10.5194/acp-26-17059-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3568": {
+   "journal": "10.5194/gmd-19-11549-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3604": {
+   "journal": "10.5194/hess-30-7149-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3616": {
+   "journal": "10.5194/acp-26-14329-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3620": {
+   "journal": "10.5194/gmd-19-10763-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3623": {
+   "journal": "10.5194/bg-23-9057-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3628": {
+   "journal": "10.5194/os-22-3863-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3643": {
+   "journal": "10.5194/acp-26-14637-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3655": {
+   "journal": "10.5194/gmd-19-9831-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3667": {
+   "journal": "10.5194/gmd-19-11351-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3680": {
+   "journal": "10.5194/gmd-19-11843-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3682": {
+   "journal": "10.5194/acp-26-17949-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3708": {
+   "journal": "10.5194/gmd-19-11061-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3742": {
+   "journal": "10.5194/acp-26-16939-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3744": {
+   "journal": "10.5194/wcd-7-2305-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3771": {
+   "journal": "10.5194/amt-19-7217-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3774": {
+   "journal": "10.5194/acp-26-17177-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3780": {
+   "journal": "10.5194/acp-26-14073-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3792": {
+   "journal": "10.5194/acp-26-17213-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3814": {
+   "journal": "10.5194/soil-12-915-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3839": {
+   "journal": "10.5194/gc-9-525-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3840": {
+   "journal": "10.5194/bg-23-7345-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3851": {
+   "journal": "10.5194/amt-19-8055-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3864": {
+   "journal": "10.5194/acp-26-14793-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3879": {
+   "journal": "10.5194/acp-26-17241-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3883": {
+   "journal": "10.5194/soil-12-1327-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3889": {
+   "journal": "10.5194/acp-26-16917-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3891": {
+   "journal": "10.5194/acp-26-16225-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3897": {
+   "journal": "10.5194/acp-26-14655-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3899": {
+   "journal": "10.5194/bg-23-8673-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3901": {
+   "journal": "10.5194/bg-23-8655-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3909": {
+   "journal": "10.5194/acp-26-17689-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3910": {
+   "journal": "10.5194/bg-23-8733-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3913": {
+   "journal": "10.5194/nhess-26-5633-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3918": {
+   "journal": "10.5194/amt-19-7607-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3926": {
+   "journal": "10.5194/amt-19-8229-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3931": {
+   "journal": "10.5194/gchron-8-495-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3953": {
+   "journal": "10.5194/acp-26-15081-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3954": {
+   "journal": "10.5194/acp-26-15117-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3957": {
+   "journal": "10.5194/soil-12-1241-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3959": {
+   "journal": "10.5194/acp-26-14205-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-3997": {
+   "journal": "10.5194/acp-26-16837-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4006": {
+   "journal": "10.5194/nhess-26-6371-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4008": {
+   "journal": "10.5194/acp-26-14471-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4014": {
+   "journal": "10.5194/hess-30-7257-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4029": {
+   "journal": "10.5194/bg-23-8947-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4040": {
+   "journal": "10.5194/amt-19-8175-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4041": {
+   "journal": "10.5194/tc-20-6883-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4045": {
+   "journal": "10.5194/acp-26-15735-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4100": {
+   "journal": "10.5194/nhess-26-6299-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4106": {
+   "journal": "10.5194/acp-26-17317-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4108": {
+   "journal": "10.5194/wcd-7-2277-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4109": {
+   "journal": "10.5194/acp-26-14259-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4117": {
+   "journal": "10.5194/acp-26-15763-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4128": {
+   "journal": "10.5194/acp-26-17861-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4130": {
+   "journal": "10.5194/gc-9-537-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4140": {
+   "journal": "10.5194/wcd-7-2155-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4147": {
+   "journal": "10.5194/acp-26-15611-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4158": {
+   "journal": "10.5194/acp-26-17277-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4160": {
+   "journal": "10.5194/acp-26-16703-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4178": {
+   "journal": "10.5194/acp-26-15333-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4184": {
+   "journal": "10.5194/wcd-7-2437-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4195": {
+   "journal": "10.5194/gchron-8-817-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4196": {
+   "journal": "10.5194/tc-20-6613-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4199": {
+   "journal": "10.5194/esd-17-1629-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4209": {
+   "journal": "10.5194/gc-9-591-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4218": {
+   "journal": "10.5194/amt-19-8315-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4222": {
+   "journal": "10.5194/nhess-26-5815-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4225": {
+   "journal": "10.5194/amt-19-7667-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4256": {
+   "journal": "10.5194/acp-26-17133-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4265": {
+   "journal": "10.5194/acp-26-16667-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4266": {
+   "journal": "10.5194/gmd-19-11265-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4269": {
+   "journal": "10.5194/acp-26-16003-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4275": {
+   "journal": "10.5194/tc-20-6855-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4276": {
+   "journal": "10.5194/acp-26-16857-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4290": {
+   "journal": "10.5194/gmd-19-10669-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4291": {
+   "journal": "10.5194/wcd-7-2193-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4292": {
+   "journal": "10.5194/gi-15-335-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4310": {
+   "journal": "10.5194/tc-20-7531-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4317": {
+   "journal": "10.5194/acp-26-16805-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4321": {
+   "journal": "10.5194/acp-26-16341-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4328": {
+   "journal": "10.5194/acp-26-17023-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4358": {
+   "journal": "10.5194/amt-19-6957-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4361": {
+   "journal": "10.5194/acp-26-15653-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4378": {
+   "journal": "10.5194/gi-15-357-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4380": {
+   "journal": "10.5194/bg-23-8577-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4389": {
+   "journal": "10.5194/acp-26-16295-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4397": {
+   "journal": "10.5194/gchron-8-785-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4398": {
+   "journal": "10.5194/os-22-3981-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4403": {
+   "journal": "10.5194/gchron-8-679-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4413": {
+   "journal": "10.5194/amt-19-7835-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4445": {
+   "journal": "10.5194/bg-23-8537-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4471": {
+   "journal": "10.5194/gi-15-237-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4474": {
+   "journal": "10.5194/nhess-26-5559-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4499": {
+   "journal": "10.5194/acp-26-16985-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4502": {
+   "journal": "10.5194/bg-23-8961-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4540": {
+   "journal": "10.5194/nhess-26-6219-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4562": {
+   "journal": "10.5194/bg-23-8981-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4574": {
+   "journal": "10.5194/tc-20-6697-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4596": {
+   "journal": "10.5194/bg-23-9115-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4604": {
+   "journal": "10.5194/nhess-26-6093-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4608": {
+   "journal": "10.5194/amt-19-8199-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4613": {
+   "journal": "10.5194/acp-26-16683-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4651": {
+   "journal": "10.5194/amt-19-8285-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4654": {
+   "journal": "10.5194/amt-19-8123-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4663": {
+   "journal": "10.5194/amt-19-6857-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4682": {
+   "journal": "10.5194/acp-26-16325-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4683": {
+   "journal": "10.5194/bg-23-8639-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4695": {
+   "journal": "10.5194/acp-26-17821-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4704": {
+   "journal": "10.5194/acp-26-17849-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4706": {
+   "journal": "10.5194/nhess-26-5909-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4720": {
+   "journal": "10.5194/nhess-26-6055-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4731": {
+   "journal": "10.5194/amt-19-7343-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4746": {
+   "journal": "10.5194/se-17-1407-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4762": {
+   "journal": "10.5194/amt-19-8331-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4764": {
+   "journal": "10.5194/gmd-19-11405-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4766": {
+   "journal": "10.5194/acp-26-16765-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4788": {
+   "journal": "10.5194/acp-26-17669-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4795": {
+   "journal": "10.5194/amt-19-7071-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4822": {
+   "journal": "10.5194/bg-23-9021-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4850": {
+   "journal": "10.5194/tc-20-7471-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4880": {
+   "journal": "10.5194/cp-22-2229-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4883": {
+   "journal": "10.5194/acp-26-15683-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4905": {
+   "journal": "10.5194/acp-26-16501-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4938": {
+   "journal": "10.5194/acp-26-17513-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-4948": {
+   "journal": "10.5194/acp-26-17407-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-5050": {
+   "journal": "10.5194/bg-23-8827-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-5054": {
+   "journal": "10.5194/amt-19-8417-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-5113": {
+   "journal": "10.5194/amt-19-8351-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-5254": {
+   "journal": "10.5194/amt-19-7403-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-5307": {
+   "journal": "10.5194/amt-19-7421-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-5476": {
+   "journal": "10.5194/acp-26-17487-2026",
+   "reciprocal": true
+  },
+  "10.5194/egusphere-2026-5483": {
+   "journal": "10.5194/acp-26-17805-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-131": {
+   "journal": "10.5194/essd-18-6995-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-330": {
+   "journal": "10.5194/essd-18-9453-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-343": {
+   "journal": "10.5194/essd-18-8275-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-360": {
+   "journal": "10.5194/essd-18-9571-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-391": {
+   "journal": "10.5194/essd-18-8865-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-418": {
+   "journal": "10.5194/essd-18-7367-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-420": {
+   "journal": "10.5194/essd-18-9289-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-440": {
+   "journal": "10.5194/essd-18-8471-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-447": {
+   "journal": "10.5194/essd-18-8211-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-458": {
+   "journal": "10.5194/essd-18-8329-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-469": {
+   "journal": "10.5194/essd-18-9057-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-473": {
+   "journal": "10.5194/essd-18-8971-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-496": {
+   "journal": "10.5194/essd-18-9335-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-504": {
+   "journal": "10.5194/essd-18-7661-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-506": {
+   "journal": "10.5194/essd-18-7743-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-511": {
+   "journal": "10.5194/essd-18-9371-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-521": {
+   "journal": "10.5194/essd-18-7839-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-530": {
+   "journal": "10.5194/essd-18-8617-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-532": {
+   "journal": "10.5194/essd-18-8903-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-540": {
+   "journal": "10.5194/essd-18-9031-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-544": {
+   "journal": "10.5194/essd-18-9137-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-546": {
+   "journal": "10.5194/essd-18-9505-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-552": {
+   "journal": "10.5194/essd-18-9269-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-570": {
+   "journal": "10.5194/essd-18-9535-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-576": {
+   "journal": "10.5194/essd-18-9553-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-587": {
+   "journal": "10.5194/essd-18-8037-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-607": {
+   "journal": "10.5194/essd-18-8129-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-680": {
+   "journal": "10.5194/essd-18-9607-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-683": {
+   "journal": "10.5194/essd-18-9011-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-691": {
+   "journal": "10.5194/essd-18-8949-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-707": {
+   "journal": "10.5194/essd-18-8377-2026",
+   "reciprocal": true
+  },
+  "10.5194/essd-2026-719": {
+   "journal": "10.5194/essd-18-9407-2026",
+   "reciprocal": true
+  },
+  "10.5194/ms-2026-165": {
+   "journal": "10.5194/ms-17-1121-2026",
+   "reciprocal": true
+  },
+  "10.5194/wes-2026-151": {
+   "journal": "10.5194/wes-11-4305-2026",
+   "reciprocal": true
+  }
+ }
+}

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PairProof · Version register</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6f0;color:#142e32;font:16px/1.48 system-ui,sans-serif;--line:#cdd4ca;--jade:#106554}main{max-width:1230px;margin:auto;padding:24px 4vw}header,.row,footer{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}header{padding-bottom:20px;border-bottom:2px solid}b.logo{font:700 30px Georgia;letter-spacing:-1px}header i{color:var(--jade);font-style:normal;margin-right:8px}label,small{font:600 12px/1.5 Consolas,monospace;text-transform:uppercase;letter-spacing:1px}button,input,select{font:inherit;color:inherit;border:1px solid #92a69d;border-radius:5px;background:#fff;padding:10px 14px}select{max-width:100%}button,select,summary{cursor:pointer}button:hover,summary:hover{color:var(--jade);background:#e4efe6}a{color:var(--jade);text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}h1{font:normal 37px/1.1 Georgia;margin:27px 0 9px}p{margin:7px 0 15px}.sub,footer{color:#495e60;font-size:14px}.stats{display:flex;list-style:none;padding:0;gap:23px;margin:22px 0;flex-wrap:wrap}.stats li{padding-right:22px;border-right:1px solid var(--line)}.stats li:last-child{border:0}.stats strong{font-size:23px;display:block;font-variant-numeric:tabular-nums}.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}input{flex:1;min-width:180px}.desk{display:grid;grid-template-columns:35% minmax(0,1fr);border:1px solid var(--line);background:white;border-radius:7px;overflow:hidden}
+#list{height:525px;overflow:auto;border-right:1px solid var(--line)}.item{border-radius:0;border:none;border-bottom:1px solid var(--line);text-align:left;width:100%;padding:16px 20px;display:block;font-size:14px}.item span{display:-webkit-box;overflow:hidden;-webkit-line-clamp:2;-webkit-box-orient:vertical}.item[aria-current=true]{background:#e1efe9;box-shadow:inset 4px 0 var(--jade)}
+article{padding:24px 28px;min-width:0}h2{font:normal 21px/1.22 Georgia;margin:5px 0;overflow-wrap:anywhere}.doi{font:14px/1.4 Consolas,monospace}.pair{border-bottom:1px solid var(--line);padding:13px 0 17px}.direction{font-size:13px;font-weight:600;color:#146350}.tag{font:600 11px/1.5 Consolas,monospace;letter-spacing:1px;color:var(--jade);text-transform:uppercase}.hold{color:#95440f}.item .tag{display:inline-block;margin-bottom:5px}.review{font-size:14px;margin:14px 0}.nums{font:14px/1.4 Consolas,monospace;background:#f1f4f0;padding:10px 12px;margin-top:15px}details{font-size:14px;padding-top:14px}summary{color:var(--jade);font-weight:600}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#132e32;color:#eee;padding:14px;font-size:13px}footer{margin-top:15px}#list:empty{height:0}.empty{padding:26px}#count{align-self:center;font-size:13px}.pick{padding:5px 9px;font:13px Consolas,monospace;overflow-wrap:anywhere;max-width:100%}
+@media(max-width:780px){main{padding:18px}.desk{display:block}#list{height:185px;border-right:0;border-bottom:2px solid var(--line)}article{padding:18px}.stats{gap:11px}.stats li{padding-right:8px;font-size:13px}.stats strong{font-size:19px}h1{font-size:30px}.filters>*{width:100%}header{gap:10px}.row{gap:6px}button.item{padding:12px 16px}}
+@media(max-width:450px){.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stats li{border:0;line-height:1.25;font-size:12px}.stats strong{margin-bottom:3px}}
+</style>
+<main>
+<header><b class="logo"><i>⇄</i>PairProof</b><small>Journal tools &nbsp; / &nbsp; 11</small>
+<select id="cohort" aria-label="Sample"><option value="0">2025 validation</option><option value="1">2026 development</option></select></header>
+<h1>Trace a paper in both directions</h1>
+<p class="sub">Search either DOI. Inspect the match, follow sibling versions or preview a proposed Crossref relation. This offline register cannot submit changes.</p>
+<ul class="stats" id="stats"></ul>
+<div class="filters"><input type="search" placeholder="Search by title or DOI" aria-label="Search by title or DOI" id="query">
+<select id="scope" aria-label="Show records"><option value="all">All preprints</option><option value="review">Needs review</option><option value="gap">Missing reverse link</option><option value="many">Multiple versions</option></select>
+<span id="count" aria-live="polite"></span></div>
+<div class="desk"><aside id="list" aria-label="Results"></aside><article id="detail" aria-live="polite"></article></div>
+<footer><span>Quackan · Created with OpenAI Codex · Public Crossref metadata</span><a href="https://www.crossref.org/documentation/schema-library/markup-guide-metadata-segments/relationships/">Crossref relationship guide</a></footer>
+</main>
+<script>
+const data=/*DATA*/[], $=id=>document.getElementById(id), pct=x=>Math.round(1000*x)/10+'%';
+function add(box,kind,value,cls=''){let el=document.createElement(kind);el.textContent=value;el.className=cls;box.append(el);return el}
+function link(box,doi){let a=add(box,'a',doi,'doi');a.href='https://doi.org/'+encodeURI(doi).replaceAll('#','%23');a.rel='noopener noreferrer';a.target='_blank'}
+function inspect(r){
+ const b=$('detail'),ok=r.decision==='link';b.replaceChildren();
+ for(let btn of $('list').children)btn.setAttribute('aria-current',String(btn.dataset.doi===r.preprint));
+ const h=add(b,'div','','row');add(h,'span',ok?'Linked locally':'Hold for review','tag'+(ok?'':' hold'));add(h,'span',r.reason,'sub');
+ for(let [kind,title,id] of [['Preprint',r.left,r.preprint],[ok?'Journal article':'Nearest candidate',r.right,r.candidate]]){
+  if(!id)continue;let pane=add(b,'div','','pair');add(pane,'small',kind);add(pane,'h2',title);link(pane,id)
+ }
+ if(r.candidate)add(b,'div','Title '+pct(r.title)+'   ·   Authors '+pct(r.authors)+'   ·   Score '+pct(r.score),'nums');
+ let note=add(b,'div','','review');
+ if(ok){add(note,'div','isPreprintOf ⇄ hasPreprint   ·   '+r.reverse.length+' preprint record'+(r.reverse.length===1?'':'s'),'direction');
+ for(let d of r.reverse)if(d!==r.preprint){let btn=add(note,'button','View '+d,'pick');btn.onclick=()=>{ $('scope').value='all';$('query').value=d;render(d) }}}
+ else add(note,'span','No automatic link or XML. Check the publication details manually.','hold');
+ const known=add(b,'details','');add(known,'summary','Check the held-out registry record');
+ add(known,'p','Recorded journal DOI');link(known,r.recorded);
+ add(known,'p',(!ok?'Withheld from automatic linking. ':r.recorded===r.candidate?'Match agrees with the deposit. ':'Mismatch. ')+(r.reciprocal?'Reverse link present in snapshot.':'Reverse link absent in snapshot.'));
+ if(ok){const more=add(b,'details','');add(more,'summary','Preview relation XML');add(more,'pre',r.xml);add(more,'p','Fragment for the preprint registrant to check. Crossref creates the reverse link from one DOI assertion.')}
+}
+function render(selected){
+ const pool=data[Number($('cohort').value)],s=$('stats'),l=$('list'),d=$('detail'),scope=$('scope').value;
+ const q=$('query').value.trim().toLowerCase().replace(/^https?:\/\/doi.org\//,'');
+ const ok=pool.filter(r=>r.decision==='link'),correct=ok.filter(r=>r.candidate===r.recorded);
+ s.replaceChildren();l.replaceChildren();d.replaceChildren();
+ for(let [v,name] of [[pool.length,'Preprints'],[correct.length,'Verified matches'],[pool.length-ok.length,'For review'],[pct(correct.length/pool.length),'Recall'],[ok.length-correct.length,'Wrong links']]){
+  let li=add(s,'li','');add(li,'strong',v);li.append(name)
+ }
+ const rows=pool.filter(r=>(scope==='all'||scope==='review'&&r.decision==='review'||scope==='many'&&r.reverse.length>1||scope==='gap'&&!r.reciprocal)&&[r.preprint,r.left,r.right,r.candidate||''].join(' ').toLowerCase().includes(q));
+ $('count').textContent=rows.length+' results';
+ for(let r of rows){
+  let btn=add(l,'button','','item');btn.dataset.doi=r.preprint;
+  let state=r.decision==='review'?'Review':r.reverse.length>1?'Linked · '+r.reverse.length+' versions':'Linked';
+  add(btn,'small',state,'tag'+(r.decision==='review'?' hold':''));add(btn,'span',r.left);btn.onclick=()=>inspect(r);
+ }
+ l.scrollTop=0;
+ if(rows.length)inspect(rows.find(r=>r.preprint===selected)||rows[0]);else add(d,'p','No matching records. Clear the search or change the filter.','empty')
+}
+$('query').oninput=()=>render();$('cohort').onchange=()=>{$('scope').value='all';$('query').value='';render()};$('scope').onchange=()=>render();render();
+</script></html>

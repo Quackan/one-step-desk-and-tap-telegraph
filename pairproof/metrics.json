@@ -1,0 +1,217 @@
+{
+ "development": {
+  "all": {
+   "correct": 573,
+   "linked": 573,
+   "n": 588,
+   "precision": 1.0,
+   "recall": 0.97449,
+   "review": 15,
+   "wrong": 0
+  },
+  "changedTitle": {
+   "correct": 94,
+   "linked": 94,
+   "n": 109,
+   "precision": 1.0,
+   "recall": 0.86239,
+   "review": 15,
+   "wrong": 0
+  },
+  "exactTwinCases": 588,
+  "exactTwinLinks": 0,
+  "falseLinksWithPartnerRemoved": [],
+  "missingReverse": {
+   "correct": 38,
+   "linked": 38,
+   "n": 38,
+   "precision": 1.0,
+   "recall": 1.0,
+   "review": 0,
+   "wrong": 0
+  },
+  "multiPreprintArticles": 99,
+  "orderAndDoiInvariant": true,
+  "reasons": {
+   "changed technical terms": 1,
+   "clear match": 573,
+   "insufficient agreement": 14
+  },
+  "removedPartnerCases": 588,
+  "split": {
+   "10.1364": {
+    "correct": 198,
+    "linked": 198,
+    "n": 200,
+    "precision": 1.0,
+    "recall": 0.99,
+    "review": 2,
+    "wrong": 0
+   },
+   "10.36227": {
+    "correct": 188,
+    "linked": 188,
+    "n": 188,
+    "precision": 1.0,
+    "recall": 1.0,
+    "review": 0,
+    "wrong": 0
+   },
+   "10.5194": {
+    "correct": 187,
+    "linked": 187,
+    "n": 200,
+    "precision": 1.0,
+    "recall": 0.935,
+    "review": 13,
+    "wrong": 0
+   }
+  },
+  "uniqueArticlesLinked": 465,
+  "wrongDOIs": []
+ },
+ "original": {
+  "all": {
+   "correct": 574,
+   "linked": 574,
+   "n": 588,
+   "precision": 1.0,
+   "recall": 0.97619,
+   "review": 14,
+   "wrong": 0
+  },
+  "changedTitle": {
+   "correct": 95,
+   "linked": 95,
+   "n": 109,
+   "precision": 1.0,
+   "recall": 0.87156,
+   "review": 14,
+   "wrong": 0
+  },
+  "exactTwinCases": 588,
+  "exactTwinLinks": 0,
+  "falseLinksWithPartnerRemoved": [
+   "10.36227/techrxiv.177220801.13492815/v1",
+   "10.36227/techrxiv.177220801.10851684/v1"
+  ],
+  "missingReverse": {
+   "correct": 38,
+   "linked": 38,
+   "n": 38,
+   "precision": 1.0,
+   "recall": 1.0,
+   "review": 0,
+   "wrong": 0
+  },
+  "multiPreprintArticles": 99,
+  "orderAndDoiInvariant": true,
+  "reasons": {
+   "clear match": 574,
+   "insufficient agreement": 14
+  },
+  "removedPartnerCases": 588,
+  "split": {
+   "10.1364": {
+    "correct": 198,
+    "linked": 198,
+    "n": 200,
+    "precision": 1.0,
+    "recall": 0.99,
+    "review": 2,
+    "wrong": 0
+   },
+   "10.36227": {
+    "correct": 188,
+    "linked": 188,
+    "n": 188,
+    "precision": 1.0,
+    "recall": 1.0,
+    "review": 0,
+    "wrong": 0
+   },
+   "10.5194": {
+    "correct": 188,
+    "linked": 188,
+    "n": 200,
+    "precision": 1.0,
+    "recall": 0.94,
+    "review": 12,
+    "wrong": 0
+   }
+  },
+  "uniqueArticlesLinked": 466,
+  "wrongDOIs": []
+ },
+ "validation": {
+  "all": {
+   "correct": 279,
+   "linked": 279,
+   "n": 286,
+   "precision": 1.0,
+   "recall": 0.97552,
+   "review": 7,
+   "wrong": 0
+  },
+  "changedTitle": {
+   "correct": 50,
+   "linked": 50,
+   "n": 56,
+   "precision": 1.0,
+   "recall": 0.89286,
+   "review": 6,
+   "wrong": 0
+  },
+  "exactTwinCases": 286,
+  "exactTwinLinks": 0,
+  "falseLinksWithPartnerRemoved": [],
+  "missingReverse": {
+   "correct": 6,
+   "linked": 6,
+   "n": 7,
+   "precision": 1.0,
+   "recall": 0.85714,
+   "review": 1,
+   "wrong": 0
+  },
+  "multiPreprintArticles": 39,
+  "orderAndDoiInvariant": true,
+  "reasons": {
+   "clear match": 279,
+   "insufficient agreement": 6,
+   "no author and date candidate": 1
+  },
+  "removedPartnerCases": 286,
+  "split": {
+   "10.1364": {
+    "correct": 97,
+    "linked": 97,
+    "n": 98,
+    "precision": 1.0,
+    "recall": 0.9898,
+    "review": 1,
+    "wrong": 0
+   },
+   "10.36227": {
+    "correct": 85,
+    "linked": 85,
+    "n": 88,
+    "precision": 1.0,
+    "recall": 0.96591,
+    "review": 3,
+    "wrong": 0
+   },
+   "10.5194": {
+    "correct": 97,
+    "linked": 97,
+    "n": 100,
+    "precision": 1.0,
+    "recall": 0.97,
+    "review": 3,
+    "wrong": 0
+   }
+  },
+  "uniqueArticlesLinked": 238,
+  "wrongDOIs": []
+ }
+}

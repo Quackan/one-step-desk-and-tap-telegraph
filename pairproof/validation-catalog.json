@@ -1,0 +1,6823 @@
+{
+ "articles": [
+  {
+   "doi": "10.1007/s11277-026-12195-x",
+   "families": [
+    "7d15d996a880f48b",
+    "7c9a6cbb43274e2b",
+    "d8a472048419306d"
+   ],
+   "title": "Geospatial Contextual Learning in AI-Driven Ensemble Framework for Wireless Systems",
+   "year": 2026
+  },
+  {
+   "doi": "10.1007/s11831-026-10738-w",
+   "families": [
+    "4704a208af597253",
+    "b703ef337f3bddbd",
+    "ec7b4283dfe65787",
+    "3e8c34535e466dc4",
+    "fa7aa2ec12d43c41",
+    "86e68363a3da0c8a",
+    "0d10e2029036bc8a"
+   ],
+   "title": "A Comprehensive Review Tracing the Evolution of Volumetric Medical Imaging Analysis from Classic CNNs to Emerging AI-Agents",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.apor.2026.105018",
+   "families": [
+    "414a78b56be7c004",
+    "9c49f6a37b82ce1c",
+    "0df2b318462f5a52"
+   ],
+   "title": "A state-of-the-art survey and benchmarking of Adaptive Modulation and Coding for Underwater Acoustic Communications",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.chbr.2026.100975",
+   "families": [
+    "26ae784d194a5760"
+   ],
+   "title": "Interrupting resonant amplification: A mechanistic and design framework for human–AI interaction",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.datak.2026.102611",
+   "families": [
+    "5065dac81d9d03df",
+    "7f28c36e81730ee1"
+   ],
+   "title": "Dynamic knowledge graph evaluation: Semantic and syntactic metrics for evaluating changes",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.est.2026.121542",
+   "families": [
+    "c6e560ba0816517d",
+    "03fa5e7090f6cc48",
+    "c541221ec5f5a9f4",
+    "1c1bc2e38d7f86ed",
+    "f4d25158ccdd82c2",
+    "71ceb1f6b8907b97",
+    "e0217002be87d9d1"
+   ],
+   "title": "4D printing for energy storage systems: A transformative manufacturing paradigm",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.ijpt.2026.101967",
+   "families": [
+    "c6f2e5429da19464",
+    "528c10d3727f285b",
+    "0c81ce866412d9da",
+    "81404dbd9d85ba83",
+    "76d093721f9eaa03",
+    "b15d02a167c43314",
+    "16c14228710bbd9b"
+   ],
+   "title": "Differentiable Autoplanning Algorithm for Proton Therapy Based on Deep Learning: A Proof-of-Concept",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.inffus.2026.104154",
+   "families": [
+    "ef0c9930fdbe9651",
+    "9c2f138690fca489",
+    "d39d350b3835c7dd",
+    "ef0c9930fdbe9651",
+    "79b08f317051d4af",
+    "5109f6dc636d7068"
+   ],
+   "title": "Federated learning in oncology: Bridging artificial intelligence innovation and privacy protection",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.nexres.2025.100856",
+   "families": [
+    "6941ce7bf0dc5b77"
+   ],
+   "title": "Re-interpreting the properties of the fields of a uniformly moving hertzian dipole in the vacuum",
+   "year": 2025
+  },
+  {
+   "doi": "10.1016/j.nexres.2026.101836",
+   "families": [
+    "dcf32d7df3e5f67d",
+    "4d79c24b5cf2b0fc",
+    "5f01df89fb2f68ed",
+    "fe4719d735f0be55",
+    "ea483e4cb5b4cdb6"
+   ],
+   "title": "Impact of cyber-physical systems on enhancing gas metal arc welding operations: A critical review",
+   "year": 2026
+  },
+  {
+   "doi": "10.1016/j.oceaneng.2025.122525",
+   "families": [
+    "adec5f06f4290eca",
+    "27756f050e14a1cb",
+    "00a9e4255a5b6306",
+    "27756f050e14a1cb",
+    "7829dfe67fcf5431"
+   ],
+   "title": "An inter-layer multi-scale feature interconstruction network for small target detection in underwater sonar images",
+   "year": 2025
+  },
+  {
+   "doi": "10.1021/acssensors.6c00796",
+   "families": [
+    "a82f4f29db0de795",
+    "1320431303877ea8",
+    "2ac8129957801379",
+    "340b1ff7372469e7",
+    "d2d553b12634be4c"
+   ],
+   "title": "Emerging Electronic Nose Design for Breath-Based Cancer Diagnostics: Advances in Machine Learning Approaches and Sensor Architecture Design",
+   "year": 2026
+  },
+  {
+   "doi": "10.1088/1741-2552/ae2804",
+   "families": [
+    "11859a6c08c74e0a",
+    "196ca6a8460090e5"
+   ],
+   "title": "High-level locomotion intent estimation from electromyography and body posture",
+   "year": 2025
+  },
+  {
+   "doi": "10.1088/2515-7647/ae15cf",
+   "families": [
+    "f4d25158ccdd82c2",
+    "858fe19abc31b44b",
+    "ffd3d21b48469c85",
+    "1fdbc74ccfd68d07",
+    "54dae031b94c8650",
+    "bf6e8d076f2f090d"
+   ],
+   "title": "Low-cost luminescence lifetime system for medical diagnostics",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/access.2025.3603546",
+   "families": [
+    "4eabc5c18f2a86c5"
+   ],
+   "title": "Field Interactions and Power Conservation at Lossy Interfaces Under Normal Incidence",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/access.2025.3638457",
+   "families": [
+    "3ea6c289bda855e4",
+    "b84206ec2a38cfbd",
+    "d3747c62a8ceb8c0"
+   ],
+   "title": "RE-Mark: An Identity-Recovery Watermarking Method for Undoing Deepfake Face-Swap",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/access.2025.3646610",
+   "families": [
+    "fa7aa2ec12d43c41",
+    "fa7aa2ec12d43c41"
+   ],
+   "title": "KHz to THz: Unified Trends in RF Frequency Scaling",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/access.2025.3646975",
+   "families": [
+    "b8bd79ccb42d0e2a",
+    "c97bb3d1fa22affd",
+    "9acde1a6f1111d8e",
+    "15300f4cbedb3b1e"
+   ],
+   "title": "A Bi-Objective Policy for Resilient and Sustainable SFC Management in Telco-Cloud Environments",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/access.2025.3648857",
+   "families": [
+    "6147f432403171b2",
+    "106335933da8218b",
+    "960280ef685f8197",
+    "f9cba595a364facc",
+    "4674f35ddeb078a3",
+    "08a1c0ad3b7e9cab"
+   ],
+   "title": "Real-World Gait Speed Estimation: An AI-Based Approach for Adaptive Wearable Devices Integration",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/access.2026.3681208",
+   "families": [
+    "f2e06753f692641e",
+    "e6e58c5e6a69d960",
+    "82a5c66348103661",
+    "e900bde6a34737d8"
+   ],
+   "title": "Blinded by the Beam: A Unified Real-Time Defense Against Laser-Based Attacks on Navigational Perception of Autonomous Vehicles",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/jestpe.2025.3640847",
+   "families": [
+    "411f17a3b3b2b636",
+    "9219172640ff83cb",
+    "f4d25158ccdd82c2"
+   ],
+   "title": "A Unified Bézier Curve-Based Flux-Linkage Model for Position Sensorless Model Predictive Current Control of SRMs",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/jiot.2025.3620864",
+   "families": [
+    "52e2e6c73f94a547",
+    "6440ffe3880cb3d6"
+   ],
+   "title": "Gesture Recognition With mmWave FMCW Radar Using a Trajectory-Aware Graph Encoder",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/jiot.2026.3689945",
+   "families": [
+    "1a141b428d793f4c",
+    "20281600b421e918",
+    "44f205c828243e8d",
+    "2e612058a8cc55a0"
+   ],
+   "title": "Real-Time Tracking in a Pull-Based Status Update System With Unreliable Command Channel",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/jiot.2026.3735237",
+   "families": [
+    "62b7166b496787eb"
+   ],
+   "title": "Wireless Energy and Information Networks and the Paradigm of Avatars in Queuing Network Modeling",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/joe.2026.3686725",
+   "families": [
+    "4acdcea5a2f291fd",
+    "bce4931c6e7e9ad9",
+    "39688041d275d614",
+    "938ee9bbf57d1660"
+   ],
+   "title": "Physics-Informed Ensemble Learning for Detection of Malfunctioning Ocean Bottom Pressure Gauges: A Case Study on the S-Net Network",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/jphot.2025.3628525",
+   "families": [
+    "e18c09a67a158add",
+    "00a9e4255a5b6306",
+    "6e3ec63ccd55baae",
+    "0c436f942f94caf2",
+    "f14ffc9ae73cd525",
+    "6fef3d5d62326b2b"
+   ],
+   "title": "Goniometric Investigation of Spectral Scattering From Insect Wings in Near Infrared",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/jphotov.2025.3645781",
+   "families": [
+    "c1d35cc3471fe509",
+    "c87f42bd454c031b",
+    "2bc5ec0ae141fa98"
+   ],
+   "title": "A Linear Programming Approach to Backtracking for Single-Axis Trackers on Rolling Terrain",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/jsen.2025.3624206",
+   "families": [
+    "b884bbdb6134fddf",
+    "6a36ede0950b7b5c",
+    "f12471fc5139cec6",
+    "4c282b0c59220dda",
+    "342ad6381c69c78e",
+    "d8c3448c70cfba40",
+    "608ff176f524582d",
+    "fe0c17e93fc28af5"
+   ],
+   "title": "Gain Response and Ion Beam-Induced Donor Removal in nLGAD Detector: Global Gain Quenching",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/jsen.2025.3628683",
+   "families": [
+    "f4d25158ccdd82c2",
+    "132090837a90c803",
+    "2d2aaf2a08db0842",
+    "c568f12240b33c3a",
+    "ebe475f8e6050882"
+   ],
+   "title": "Decoding Cognitive Load Changes Induced by Mantra Meditation From Physiological Signals Using Deep Neural Networks",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/jstars.2026.3688939",
+   "families": [
+    "2ac8129957801379",
+    "27756f050e14a1cb",
+    "c10688a28512e155",
+    "87cc52411bddeaa8"
+   ],
+   "title": "RSCLIP for Training-Free Open-Vocabulary Remote Sensing Image Semantic Segmentation",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/jstars.2026.3700030",
+   "families": [
+    "2ac8129957801379",
+    "00a9e4255a5b6306",
+    "14bbfb46cb710ab5",
+    "0f31618ba0cf91b5",
+    "5109f6dc636d7068",
+    "27756f050e14a1cb",
+    "2ac8129957801379"
+   ],
+   "title": "VFM-CAKD: Category-Aware Knowledge Distillation From Visual Foundation Model for Aerial Imagery Semantic Segmentation",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/jstqe.2026.3653717",
+   "families": [
+    "e3566cbb1e464032",
+    "8df3f78d03d2e7a4",
+    "e96e02d8e47f2a7c",
+    "397fe068bca282ee",
+    "397fe068bca282ee",
+    "c459fa6dceb30d7b",
+    "648c2048a6b9c5a5",
+    "281aca1a80b52620",
+    "0a7cb27e52927eac"
+   ],
+   "title": "CMOS Compatible Low-loss Optical Tunnel Vias for 3D Photonic Integration",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/jsyst.2026.3728035",
+   "families": [
+    "b825d7019d825226",
+    "0e92d69f9b951b18",
+    "7837b0277c547e94",
+    "4e4b5c7c3e6e9dc8",
+    "b780e734883a83f7"
+   ],
+   "title": "Socially Concave Game Design for Orchestration Among Power Distribution System Applications",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/jxcdc.2025.3619908",
+   "families": [
+    "ed7a8bae8f19de82",
+    "a36c2b0ff71007c1",
+    "77c214cfeff650d8",
+    "e9db0ee382178b35",
+    "c48b1f773456fde1",
+    "4db03a277cfb9ef4",
+    "21fa971fa7ba57a1"
+   ],
+   "title": "Understanding Reliability Trade-Offs in 1T-nC and 2T-nC FeRAM Designs",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/lra.2025.3621967",
+   "families": [
+    "cbbbb8aaf96271f5",
+    "9e10cd90500e2a6a",
+    "5fe44e24face6b06"
+   ],
+   "title": "Emerging Locomotion Behavior by Maximizing Entropy-Based Information Metrics",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/ojcoms.2026.3729196",
+   "families": [
+    "ca3efaec000f6fa6",
+    "5943f8fcca8e6d2a",
+    "6627835f988e2c5e",
+    "3dac2672d71c1a13",
+    "4da2b62aa10a70c5"
+   ],
+   "title": "Super Wideband MIMO Systems: Channel Modeling and Performance Analysis",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/ojvt.2026.3705145",
+   "families": [
+    "c671bf36723a2b22",
+    "cf00e0a56c08cfe8"
+   ],
+   "title": "Hybrid-Index Modulation in Fading Channels With Integrated Sensing and Communication",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/ojvt.2026.3746498",
+   "families": [
+    "3a41b79bae4fe09c",
+    "00a9e4255a5b6306",
+    "e706d02e7365e535",
+    "00a9e4255a5b6306",
+    "976b403667da827e",
+    "14bbfb46cb710ab5",
+    "b1e4e35c5705235d"
+   ],
+   "title": "Multiband Characterization of Radio Propagation Into and Inside Vehicles",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tap.2026.3676109",
+   "families": [
+    "35f362b16b5853a6",
+    "ce86b4a401246f6c",
+    "b1e4e35c5705235d",
+    "976b403667da827e",
+    "44749f1735425c2a"
+   ],
+   "title": "On the Effectiveness of Radio Environmental Map Prediction Through Image-Based Deep Learning",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tap.2026.3683991",
+   "families": [
+    "976e761dab368049",
+    "ea67b3006afda619",
+    "5abe2bd7c85382ee",
+    "3f02f4023b85b7c5",
+    "7781113a99f17728",
+    "229e386398b5ad8b"
+   ],
+   "title": "An Experimental Characterization of Atmospheric Turbulence Effects on Millimeter-Wave Propagation in a Controlled Environment",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tasc.2025.3610252",
+   "families": [
+    "aa0f4e57113f5064",
+    "aa4e9a7a9a06e43c"
+   ],
+   "title": "Josephson Junction-Based Compact Notch Purcell Filters for Superconducting Qubit Readout",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/tase.2025.3609694",
+   "families": [
+    "0d0c7ec8163762fa",
+    "f90a36a037dcd432",
+    "d1eb249efe489eec",
+    "7ec9f2b97d7824ca",
+    "ba4644260b68599a",
+    "debe088ad67437ae",
+    "f5e87f726097ddcf"
+   ],
+   "title": "Decentralized Control of Crop Growth Conditions in Vertical Farms Under Dynamic Energy Markets",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/tase.2026.3740938",
+   "families": [
+    "3c44c3e1b8b78447",
+    "309d20864f274b09"
+   ],
+   "title": "DACC: A Performance-Guaranteed Alternative to CACC Under Communication Imperfections",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tbcas.2025.3615121",
+   "families": [
+    "85ad6ec997fa1bb2",
+    "5494556cdda661ce",
+    "812c778dcdd4fd0e",
+    "ba574db85131cd58",
+    "2162c7dd385aabb1",
+    "c21a2dd112b6352e",
+    "229e386398b5ad8b"
+   ],
+   "title": "A 192-Channel 1D CNN-Based Neural Feature Extractor in 65nm CMOS for Brain-Machine Interfaces",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tbme.2025.3618080",
+   "families": [
+    "ef72e8cef6e3cbf2",
+    "b718bc6355d2d085",
+    "5d3b53ccb8be17eb",
+    "fc66f021c67d064c",
+    "6f021f0268d5dd0d",
+    "a6d11e126c613085",
+    "cfa2fe7c349b7586",
+    "909d0217161f65ce",
+    "545f5aaa374f2dfc",
+    "1b56d09c8d7dbe1b"
+   ],
+   "title": "External Validation Complexities: A Comparative Study of Late-Onset Sepsis Prediction Models Across Multiple Clinical Environments",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tbme.2026.3656904",
+   "families": [
+    "b0fd55d8163dbf41",
+    "cb4c82a1106a8b46",
+    "919e680ee460849a",
+    "663ea1bfffe5038f",
+    "693d90df76b3ad02",
+    "31f66288343ee505",
+    "6d7c97e84bda829a",
+    "869722c6fd625fbe",
+    "4d6c113b25e90215",
+    "ff951958f9e6a927",
+    "adacc8a05baffa2f"
+   ],
+   "title": "Domain Knowledge Is Power: Leveraging Physiological Priors for Self-Supervised Representation Learning in Electrocardiography",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tbme.2026.3713812",
+   "families": [
+    "eadafa36e8e75558",
+    "3d944cdf3966eb72",
+    "d5b8bd748fba7afc",
+    "2d67c47b92d49f5c",
+    "548c95b8ba57345a",
+    "0c1bbaebec2920ff",
+    "d5fae3c7373221f9",
+    "699f5fc0ce8c0238"
+   ],
+   "title": "A Novel Lead Construct to Reduce MRI-Induced RF Heating: Construction, In Vitro Validation, and In Vivo Predictions",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tcomm.2026.3663287",
+   "families": [
+    "eb9e5c2a708dd6c4",
+    "19460256aaf553c7",
+    "3e0aebb4e3040fde"
+   ],
+   "title": "Throughput Optimization of Receiver-Limited Optical Wireless Communication System",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tcpmt.2026.3693543",
+   "families": [
+    "1ed6572c98a5275a",
+    "cf04119a706e2c45",
+    "9c2364ba04c712fb",
+    "5847cc4e0aed0921",
+    "4d3971de62245c94",
+    "1508b697895abf03",
+    "f2020da8c012dab4"
+   ],
+   "title": "Signal Integrity and Thermo-mechanical Reliability of Diagonally Dispersed Thin Ground TSVs",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tcsi.2026.3660818",
+   "families": [
+    "bea90ab668f94dda",
+    "f0d2e8f974af0bef",
+    "9f23c149fdaaab38",
+    "8b0db45cf72c1724",
+    "822d65ae84d836e2",
+    "a59b1da0739609cf",
+    "44085855b7dc3c1b",
+    "d2e191d405e2c58c"
+   ],
+   "title": "An Ultra-Compact and Fully Integrated Tunable IR-UWB Transmitter in 28-nm CMOS for High-Density Neural Implants",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tcyb.2026.3750378",
+   "families": [
+    "dd4f3c18da0de241",
+    "f741046fdac8702d",
+    "3abd72ec6352d608",
+    "a7f0853abda5a0f2",
+    "e2813bdf6e981a34"
+   ],
+   "title": "GANT-GNN: Thermodynamic-Guided Graph Anomaly Detection With Synthetic Feature Injection for Imbalanced Node Classification",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tetci.2026.3692556",
+   "families": [
+    "7711ba6e39ff567a",
+    "f4d25158ccdd82c2",
+    "b02e06485c54bb8d"
+   ],
+   "title": "SleepXNet: DeepSeek-Guided Hybrid Transformer Model for Clinically Interpretable EEG-Based Sleep Stage Classification",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tg.2025.3607753",
+   "families": [
+    "f91005e5900f26ad",
+    "d47e4a6472822afd"
+   ],
+   "title": "On the Communication Problems of Virtual Reality: Responsiveness, Timeliness, and Effectiveness",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tgcn.2025.3633457",
+   "families": [
+    "27756f050e14a1cb",
+    "f06636bcd3738467",
+    "23b14b9324f7b18c",
+    "8ace97de9073f600",
+    "fc7ba9daf95d371c",
+    "6b4597f8eca2dccd",
+    "2cf83514e0e2cee3",
+    "e9b71991b7f947a3",
+    "46a1e4e45a0ce8b0",
+    "04d63c116d50c7a9"
+   ],
+   "title": "Energy-Efficient Virtualized gNBs for Cloud-Native O-RAN: A Testbed-Based Study of CPU Resource Management in 5G/6G Networks",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tgcn.2026.3660816",
+   "families": [
+    "c347ecf4f0aaded7",
+    "d0aa84240a293748",
+    "bc13b3dc6e5fd06b",
+    "ca700c8aa0b8566b",
+    "d6df22db15642266",
+    "9af2921d3fd57fe8",
+    "6d1d1e50a285d061"
+   ],
+   "title": "Investigating the Potential of Kepler Toward Power Observability for Sustainable Cloud Computing",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tgrs.2025.3607146",
+   "families": [
+    "19e0f50bcf2f6457",
+    "ad505b0be8a49b89",
+    "aa604991fb0e8ff1",
+    "363a537c08abc82a",
+    "e7970402060b2f48",
+    "ea8a9b83e071c30a",
+    "ebf9c19beb7e540b",
+    "cbf67a1a8ed54121",
+    "98d9d59a907519c8"
+   ],
+   "title": "A Modern VLF Radio Receiver Designed for the Array for VLF Imaging of the D-Region (AVID)",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/tie.2026.3654793",
+   "families": [
+    "f43c8699ba8ec281",
+    "addb964bc9904929",
+    "52045d261fea035d"
+   ],
+   "title": "Independent Output Port Control of Multiport Resonant Converters Using A Novel Switch-Assisted Rectifier",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tifs.2025.3602233",
+   "families": [
+    "97b7424a64baf9c1",
+    "1f7d8737f70b022f"
+   ],
+   "title": "Foundation Models and Biometrics: A Survey and Outlook",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/tip.2026.3695412",
+   "families": [
+    "eb9e5c2a708dd6c4",
+    "00a9e4255a5b6306",
+    "00a9e4255a5b6306"
+   ],
+   "title": "Bi-Temporal Benefits: Progressive Spectral–Spatial–Temporal Feature Extraction for Hyperspectral Image Classification",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tits.2026.3740283",
+   "families": [
+    "be7274c40df4ca7c",
+    "ebe475f8e6050882",
+    "03f38ba59a2200bb",
+    "effb1a929f50fe6c",
+    "6629f0f7bd9f15cd",
+    "2f48b881ea7073f1",
+    "a57d374337978ca7",
+    "3698f9d347d0e2b2",
+    "80ea0a60d671356d"
+   ],
+   "title": "Security of Deep Reinforcement Learning for Autonomous Driving: A Survey",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tmag.2025.3614063",
+   "families": [
+    "e049073318df2891",
+    "7fc117da90345d45",
+    "663838f10566ebc0",
+    "a90ce4c6bb88e889",
+    "bd3dae5fb91f88a4"
+   ],
+   "title": "Physics-Informed Neural Anhysteresis Surrogate for Magneto-Elastic Vector Hysteresis in Device Simulations",
+   "year": 2025
+  },
+  {
+   "doi": "10.1109/tmbmc.2026.3688087",
+   "families": [
+    "73e65022843f9529",
+    "b1582163d4f8b0bf",
+    "c1f35ffd9e5268de",
+    "da6bb9aaddcbb781"
+   ],
+   "title": "A Distributed Scheduling Algorithm for TDMA in Diffusion-Based Molecular Communications: Concept and Practical Consideration",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tmlcn.2026.3752394",
+   "families": [
+    "64ddc0d65ea0d01c",
+    "5434f2ac30f7c0d5",
+    "c4b23acba4b6b79b",
+    "a0d68072a5367fcd"
+   ],
+   "title": "Model-Free Neural Decoding for Bit-Interleaved Coded Modulations",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tnsm.2026.3672157",
+   "families": [
+    "cb37790a8586667f",
+    "cbbb2b6494987144",
+    "2ac8129957801379",
+    "3abd72ec6352d608",
+    "87cc52411bddeaa8"
+   ],
+   "title": "A Key Node Set Analysis Method for Regional Service Denial in Mega-Constellation Networks",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tnsm.2026.3684880",
+   "families": [
+    "b039a0b28e19f91d",
+    "ef9fc2a14dd87840",
+    "7848b3d0b23ede4e",
+    "db5db25602abb349",
+    "8b1c448d3492cd0f",
+    "1046fcc0f6107688",
+    "593661ee2cc32fc8"
+   ],
+   "title": "AI-Native O-RAN Architectures for 6G: Toward Real-Time Adaptation, Conflict Resolution, and Efficient Resource Management",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tnsre.2026.3671348",
+   "families": [
+    "9788af6ce52bdf5a",
+    "c5ff177a86e82441",
+    "0c4655b5e5bccdf4",
+    "41c6e514a728b0b3",
+    "db4615b8c9a9a05e"
+   ],
+   "title": "Simulation-Driven Exoskeleton Control: Predicting Soft Pneumatic Gel Muscle Actuator Assistance to Reduce Metabolic Cost at Different Walking Speeds",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tnsre.2026.3675477",
+   "families": [
+    "ce4e149f7e786b22",
+    "72b672427a922abe",
+    "26ae784d194a5760",
+    "72b672427a922abe",
+    "6eab499716dcfcf2",
+    "4d0af2adc4ed9543"
+   ],
+   "title": "Effects of Belt Accelerations During Push-Off on Propulsion Mechanics in Individuals Post-Stroke",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tpami.2025.3604385",
+   "families": [
+    "7497bb1117d7206c",
+    "13567d8321863708",
+    "d8252e5d78f9b929",
+    "078298e4f48ba1fe",
+    "27a81b6e3a7ae646",
+    "0d90951d55d44746"
+   ],
+   "title": "Centroiding Point-Objects With Event Cameras",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/trpms.2026.3653954",
+   "families": [
+    "5c625117b5389ff3",
+    "17057013652043f0",
+    "db1a748b23cf9333",
+    "14bbfb46cb710ab5",
+    "2ac8129957801379",
+    "3abd72ec6352d608",
+    "01380046d1d8e216",
+    "5ac14a0fe6eb7f49",
+    "2ac8129957801379",
+    "61067a1f3a73ef18",
+    "00a9e4255a5b6306",
+    "281aca1a80b52620"
+   ],
+   "title": "ODE-Driven Deterministic Diffusion Posterior Sampling for Sparse-View CT Image Reconstruction",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/trpms.2026.3734275",
+   "families": [
+    "4704a208af597253",
+    "c5584fae4936e7db",
+    "16771578794e4450",
+    "3728a121efabad8d",
+    "a3f6d3692bca6ea6",
+    "0d10e2029036bc8a"
+   ],
+   "title": "CT-Insight VLM: Multimodel Vision-Language Framework for Accurate, Explainable, and Label-Efficient Lung CT Analysis",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/trpms.2026.3739141",
+   "families": [
+    "11f4eb428409e55a",
+    "a6080ac9b4e30779",
+    "e12939bd88034e42",
+    "aa71b99a135a9906"
+   ],
+   "title": "A Multimodal Interpretable Approach to Lung Nodule Diagnosis from CT with Radiology and Anatomy-Aware Text",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tsp.2024.3394660",
+   "families": [
+    "accb7fc4d0144dca",
+    "63331ed16f626450",
+    "20f19721935372e5"
+   ],
+   "title": "Measuring Strength of Joint Causal Effects",
+   "year": 2024
+  },
+  {
+   "doi": "10.1109/tste.2025.3596773",
+   "families": [
+    "eb9e5c2a708dd6c4",
+    "95648b4276a5433d",
+    "8dc6b9afdb1ceb0a",
+    "b65423b362091992",
+    "87cc52411bddeaa8"
+   ],
+   "title": "Power Capacity Allocation Among Multiple Renewable Power Plants: A Perspective From System Strength",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tste.2025.3641374",
+   "families": [
+    "8ac4ab93eaaea941",
+    "03530a33844cbb36"
+   ],
+   "title": "Active Structural Load Mitigation in Wind Turbines Using Linear Unique Model Predictive Control",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tte.2026.3743509",
+   "families": [
+    "00a9e4255a5b6306",
+    "4e766f099e980c1e",
+    "4ba739741e69e5d4",
+    "3c44c3e1b8b78447",
+    "00a9e4255a5b6306",
+    "3fee73bd2891862f",
+    "2ac8129957801379"
+   ],
+   "title": "Grid-Forming Four-Quadrant Converter for Railway Traction Application: A Proposal Considering Specific Operational Scenario in Railway",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tvt.2025.3609207",
+   "families": [
+    "9e6df5283d2d4660",
+    "6b4946359c908919",
+    "4a9a3dfd314775df",
+    "40f3681d61dff2bc"
+   ],
+   "title": "A Data-Driven Transfer Learning Method for Indoor Radio Map Estimation",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tvt.2025.3646562",
+   "families": [
+    "52d3fb324dc55f26",
+    "4ac757ac6a597706",
+    "6bf2f9505451ffc3",
+    "93b4779e30eca28e"
+   ],
+   "title": "5G-Enabled Robots: Differentiated Connectivity for Varying Mission Requirements Through Dynamic QoS",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/tvt.2026.3735289",
+   "families": [
+    "c96f684e900d60fd",
+    "8d70867377ae9b4a"
+   ],
+   "title": "Quantum-Resistant Safety Message Authentication for NextG C-V2X: A Cross-Layer Approach",
+   "year": 2026
+  },
+  {
+   "doi": "10.1109/twc.2026.3673400",
+   "families": [
+    "56cc4b9994af7c41",
+    "c20db09c88278501",
+    "adfafb358d43dd0e"
+   ],
+   "title": "Downlink Sum-Rate Maximization of 5G Networks With Metasurface-Based Reconfigurable Antennas",
+   "year": 2026
+  },
+  {
+   "doi": "10.1121/10.0041887",
+   "families": [
+    "23fb0e3cf2244848",
+    "d76c064c67966fe9",
+    "c0a50fb0b496154f",
+    "eb1e515b65591a34",
+    "3c848b94bbd29455",
+    "8a4142c277320a53",
+    "77a5b469f790f565",
+    "c34f72e8aa0c94e4"
+   ],
+   "title": "Optical sound pressure measurement using Fabry-Pérot cavity for primary acoustic standards",
+   "year": 2025
+  },
+  {
+   "doi": "10.1145/3765899",
+   "families": [
+    "4a9a3dfd314775df",
+    "7e812cfbf740ccac",
+    "3245d783e02834a6",
+    "aa2a8d8b24e4ba2a",
+    "a36c2b0ff71007c1",
+    "d4d72d7ce3774a9a",
+    "f4d25158ccdd82c2",
+    "cbe6df26c90494dd",
+    "bed9ea61a936b55d",
+    "a2acbd2feaa32849",
+    "b507b6eb07a0166a"
+   ],
+   "title": "Analog and Temporary On-chip Memory for ANN Training and Inference",
+   "year": 2025
+  },
+  {
+   "doi": "10.1145/3785669",
+   "families": [
+    "1ed2b38c11c70aa0",
+    "79b7a03cf4ad6ffb",
+    "ded9c2181fd7ea46",
+    "87cc52411bddeaa8",
+    "ca46a3f7dabfcc47",
+    "7979ece98bdebccf",
+    "e05fd8488c84b935"
+   ],
+   "title": "AGI-Enabled Solutions for Service Explosion in IoX: A Cyber-Physical-Social-Thinking Perspective",
+   "year": 2026
+  },
+  {
+   "doi": "10.1145/3787470.3787478",
+   "families": [
+    "eb9e5c2a708dd6c4",
+    "bef9a0ab123c0575"
+   ],
+   "title": "Unifying Knowledge in Agentic LLMs: Concepts, Methods, and Recent Advancements",
+   "year": 2025
+  },
+  {
+   "doi": "10.1145/3842748",
+   "families": [
+    "ff086330f213f8dd",
+    "c97bb3d1fa22affd"
+   ],
+   "title": "Decentralised and Dynamic Reputation Management Model For Smart Mobility Using A Smart Contract",
+   "year": 2026
+  },
+  {
+   "doi": "10.1186/s13007-025-01450-0",
+   "families": [
+    "c5584fae4936e7db",
+    "16771578794e4450",
+    "4704a208af597253",
+    "0d10e2029036bc8a",
+    "f315d50efcd2a9ce",
+    "1264725264d3d9da",
+    "7a4e81c2646b6609"
+   ],
+   "title": "Recent advances in plant disease detection: challenges and opportunities",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/ao.566299",
+   "families": [
+    "1a48940a9383be19",
+    "4b599b14c789db60",
+    "9711bcc773b67df9",
+    "997bb7e0b7b7ced1",
+    "00d152144f1fe75c",
+    "a5e7c002443743c5",
+    "03ad6b333d445099",
+    "f6eb1b381a4aa0d9"
+   ],
+   "title": "Annual periodicity in ocean color observations across diverse oceanic regions",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/ao.574631",
+   "families": [
+    "61e460b23dc99955",
+    "c8698faadaa9adab"
+   ],
+   "title": "Stress-engineered optics: optomechanical design and performance",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/ao.577560",
+   "families": [
+    "596da6d0b70babbc",
+    "f713d04261e1b412",
+    "38884582b4aca159",
+    "ef7c6816302166e5",
+    "93603d87f8b1f88d"
+   ],
+   "title": "Ray tracing in gradient-index media: a comparative analysis of discretization-based methods",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/ao.577585",
+   "families": [
+    "a59b1da0739609cf",
+    "3582ea097a77e45f",
+    "2a520851c60de9ea",
+    "ff5780e9ff8e5029",
+    "0169028ba73f42b1",
+    "acab8b619067399c"
+   ],
+   "title": "Sample integrated laser for optical thickness measurement using single-shot interferometry",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/ao.578657",
+   "families": [
+    "81456c13b6b58451",
+    "1909898b603a4def",
+    "3698799cd6797e35",
+    "7df7e76a14366ddb",
+    "205f02a40aa4318b"
+   ],
+   "title": "Single-pixel hyperspectral photoluminescence tomography of optical materials",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/ao.578891",
+   "families": [
+    "4c75ea444d4c645a"
+   ],
+   "title": "Angle-to-retardance converter and a universal polarization-state synthesizer",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/ao.579948",
+   "families": [
+    "dae35151fe2b8dbe",
+    "2cf4c86a679b7b52"
+   ],
+   "title": "Tailored fractional vortex beams for incoherent imaging and deconvolution",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/josaa.566351",
+   "families": [
+    "f741046fdac8702d"
+   ],
+   "title": "Phase difference between the two complementary output interference signals of the Fourier-transform Mach–Zehnder interferometer",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/josaa.576439",
+   "families": [
+    "eb9e5c2a708dd6c4",
+    "7ea4713e0da79b3e",
+    "27756f050e14a1cb",
+    "e2813bdf6e981a34",
+    "27756f050e14a1cb",
+    "626cf6d4f7ea4f20",
+    "626cf6d4f7ea4f20",
+    "6eff9efbe9ec4716",
+    "eb9e5c2a708dd6c4"
+   ],
+   "title": "Ultra-low-loss hollow-core anti-resonant fiber",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/josaa.580696",
+   "families": [
+    "87dc2420d39637a8",
+    "c847afc45b20de01"
+   ],
+   "title": "Moiré effect without a multi-line grid preserving the phase of a physical image fragment containing a single line",
+   "year": 2026
+  },
+  {
+   "doi": "10.1364/josab.578050",
+   "families": [
+    "da93ca7cbb0b0ce1",
+    "9b7d69665e7b7ce3",
+    "e3686126c7934e4a",
+    "e78cd891ed816ded",
+    "b74a95fa12ec5c2c"
+   ],
+   "title": "Action-regularized reinforcement learning for adaptive optics in optical satellite communication",
+   "year": 2026
+  },
+  {
+   "doi": "10.1364/josab.579385",
+   "families": [
+    "f74a82b5a41d6986",
+    "ce2a6e39ed8d0333",
+    "0a7cb27e52927eac",
+    "c35d6aaf3b3885df"
+   ],
+   "title": "Coherent coupling of spinning light and NV centers in diamond",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/josab.579438",
+   "families": [
+    "17064b9abad3b893",
+    "a2f4bbfcaa66cfe9"
+   ],
+   "title": "Role of the angular slit number and angular slit width on the OAM spectrum",
+   "year": 2026
+  },
+  {
+   "doi": "10.1364/josab.579498",
+   "families": [
+    "c7fd27b290b8da25",
+    "2ae61effe7aa7014",
+    "8ca5503396560d4c",
+    "190150b9ca1e24b6",
+    "72d0166b5707d129",
+    "b002a8b0f6e73dc6"
+   ],
+   "title": "Scan-free KrF laser phase tuning of non-hydrogen-loaded planar lightwave circuit interferometers",
+   "year": 2026
+  },
+  {
+   "doi": "10.1364/josab.580046",
+   "families": [
+    "b60416ef877a6787",
+    "495ade83a6cf72a9",
+    "00211591ce366b87",
+    "48a8f8ccadc088a2",
+    "231f6523efb1f10c",
+    "0cc61c87918ff355"
+   ],
+   "title": "Analysis of the multiport beam splitter transfer matrix in photonic integrated devices",
+   "year": 2026
+  },
+  {
+   "doi": "10.1364/josab.580415",
+   "families": [
+    "dfddb3bb2fda34f4",
+    "485d6f1a7cc80fe6",
+    "d533e601a8b0bf33",
+    "a7819a303502d520",
+    "a4cde7cecd46cd77",
+    "4d3971de62245c94",
+    "c35d6aaf3b3885df"
+   ],
+   "title": "Poisson wavefront imaging in photon-starved scenarios",
+   "year": 2026
+  },
+  {
+   "doi": "10.1364/josab.580422",
+   "families": [
+    "c09cccc8d39082b4",
+    "1b1f3b5d263ea1e4",
+    "5d7dc2c501e28bbb",
+    "a1c2fb75a75ab8d8",
+    "31743ed591cd9e54"
+   ],
+   "title": "High-repetition rate, CEP-stable shortwave infrared source with two-cycle pulses for field-resolved spectroscopy",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/oe.571659",
+   "families": [
+    "2ac8129957801379",
+    "00a9e4255a5b6306",
+    "14bbfb46cb710ab5",
+    "6941ce7bf0dc5b77",
+    "2f48b881ea7073f1",
+    "1ff69c405a41cda9",
+    "87cc52411bddeaa8",
+    "95648b4276a5433d"
+   ],
+   "title": "Ultrafast laser direct welding of dissimilar materials: ZnS crystals and titanium alloys",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/oe.573881",
+   "families": [
+    "0874a56709aa706e",
+    "1f774929a9500a71",
+    "54488b99cd6cc713",
+    "8a4142c277320a53"
+   ],
+   "title": "Differential group delay estimation of bent two-core fibers using an approximate solution",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/oe.574001",
+   "families": [
+    "7f1c5781dceae1fd",
+    "559ffc9a5ed728c7",
+    "aeaa6cbfa32ef00e",
+    "d447cd6c1da70dfe",
+    "979cd47385607885",
+    "94a3e4a354cadad4",
+    "cdf3838c33124c0f",
+    "481b1c693a39dca9"
+   ],
+   "title": "Development of 490–1600 nm hyperspectral imaging system based on flexible fiberscope",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/oe.574202",
+   "families": [
+    "8a58fa29ba2f09b8",
+    "3abd72ec6352d608",
+    "d65250e2eb48803c",
+    "2ac8129957801379",
+    "00a9e4255a5b6306",
+    "4b2bb5736001eba2",
+    "0852de026b7efe21",
+    "00a9e4255a5b6306",
+    "4b2bb5736001eba2",
+    "8ece232ca0633327"
+   ],
+   "title": "Composite multi-frequency oscillation driving for enhanced dynamic grayscale stability in electrophoretic displays",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/oe.575965",
+   "families": [
+    "7d3681271b15cd69",
+    "0a7cb27e52927eac",
+    "d08b7846bbcdb450",
+    "ee1d63a0f99011f3"
+   ],
+   "title": "Opto-electronic simulation of silicon waveguide integrated single photon avalanche diodes",
+   "year": 2026
+  },
+  {
+   "doi": "10.1364/oe.576466",
+   "families": [
+    "e175f9541ebaf21f"
+   ],
+   "title": "Young’s double-slit experiment with twisted Gaussian Schell model beam",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/oe.576592",
+   "families": [
+    "4ba739741e69e5d4",
+    "2a99130aeeee5aa3",
+    "c10688a28512e155",
+    "4b2bb5736001eba2",
+    "14bbfb46cb710ab5",
+    "3c44c3e1b8b78447",
+    "e900bde6a34737d8",
+    "ef72e8cef6e3cbf2"
+   ],
+   "title": "Depth estimation from hyperspectral images based on chromatic aberration",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/oe.576743",
+   "families": [
+    "3fe40e0a63ece34f",
+    "e900bde6a34737d8",
+    "14bbfb46cb710ab5",
+    "d8a8d460fe5d0b96",
+    "aea4a19a786c64a3",
+    "2ac8129957801379",
+    "b3a05040b0cc694f",
+    "037759332a002f48"
+   ],
+   "title": "Fiber parametric chirp-matched amplification",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/oe.577064",
+   "families": [
+    "c2665ea3e12568c3",
+    "0b42376fdd72f80c",
+    "2ac8129957801379",
+    "afe487f70226859f",
+    "79b08f317051d4af",
+    "e375278654218b83"
+   ],
+   "title": "Silicon photonic DWDM micro-resonator link initialization under fabrication variation",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/oe.577449",
+   "families": [
+    "3b282a8b8e22e22c",
+    "d511ad8e572bae08",
+    "ab5d021d249c26c0"
+   ],
+   "title": "Enhanced second harmonic generation performance in PPLN crystal using integrated fiber microlenses",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/oe.577596",
+   "families": [
+    "00a9e4255a5b6306",
+    "3abd72ec6352d608",
+    "a082f17cf976fb34",
+    "cf4e39ae462a0f95",
+    "2ac8129957801379",
+    "adec5f06f4290eca",
+    "14bbfb46cb710ab5"
+   ],
+   "title": "Single quantum dot standard for confocal detection efficiency",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/oe.577925",
+   "families": [
+    "596da6d0b70babbc",
+    "f713d04261e1b412",
+    "38884582b4aca159",
+    "ef7c6816302166e5",
+    "93603d87f8b1f88d"
+   ],
+   "title": "Ray tracing method beyond idealized gradient-index lenses",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/oe.578292",
+   "families": [
+    "9595472bc5d03f4a",
+    "dcdb3845aa7dcb9f"
+   ],
+   "title": "I -, Q -, and I/Q -simultaneously bifurcated photonic Ising machines with Kerr nonlinearity",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/oe.578425",
+   "families": [
+    "bc673987b4f1d6d2",
+    "4171db44d79c0d46",
+    "8e1665ac57e222f3",
+    "9746b1467fd1625a",
+    "49d2ac5db23f0ef6",
+    "d5f78d9f266d6c47",
+    "9249a863d0e85d66"
+   ],
+   "title": "Design and modeling of asymmetric bow-tie VCSELs for 100 GHz and beyond",
+   "year": 2026
+  },
+  {
+   "doi": "10.1364/oe.578451",
+   "families": [
+    "14bbfb46cb710ab5",
+    "92e5df0ca2da12b9"
+   ],
+   "title": "Integrated high rejection ratio pump filter using an optimized waveguide Bragg grating",
+   "year": 2026
+  },
+  {
+   "doi": "10.1364/oe.578763",
+   "families": [
+    "63cf1eb27691c96e",
+    "0cae044ea14840d2",
+    "15154fb704e15e64"
+   ],
+   "title": "Low-complexity CV-QKD system with optical pilot-tone local oscillator synchronization",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/oe.579736",
+   "families": [
+    "a1b904a946519b8f",
+    "b9f5ab2849548774",
+    "4019e894731e7f48"
+   ],
+   "title": "Nonlinear refractive index measurements of solids and the impact of B-integral on the phase of generated high-order harmonics",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/oe.579969",
+   "families": [
+    "08c8d3924e6d42bd",
+    "bab3016dcd6a4fdf",
+    "db51c0ab6bc903e7",
+    "300b9c2d64625000"
+   ],
+   "title": "Multi-input signal phase stabilization in photonic processors with on-chip feedback control",
+   "year": 2026
+  },
+  {
+   "doi": "10.1364/oe.580173",
+   "families": [
+    "eb9e5c2a708dd6c4",
+    "db845ff07b5b969f",
+    "2ac8129957801379",
+    "515b720386d6f1fd",
+    "40e9ebcdde2c3528"
+   ],
+   "title": "Quenching attenuation and fluorescence augmentation using plasmonic gold nanourchin and dielectric photonic crystal hybrid interface for mercury sensing",
+   "year": 2026
+  },
+  {
+   "doi": "10.1364/oe.580262",
+   "families": [
+    "b26d28f46ceba151",
+    "abe859cd33aed94f",
+    "d5cb9e5791ce863c",
+    "4e7cca5a93667969",
+    "36637636a5d7c28a"
+   ],
+   "title": "Design of efficient high-order immersed metagratings using an evolutionary algorithm",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/oe.581724",
+   "families": [
+    "00a9e4255a5b6306",
+    "00a9e4255a5b6306",
+    "2ac8129957801379",
+    "63f3d008abb69681",
+    "db1a748b23cf9333",
+    "69467032773f893d"
+   ],
+   "title": "Inverse optimization design of terahertz topological waveguides towards on-chip communication",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/ol.561703",
+   "families": [
+    "bf635bd5ebe80f80",
+    "69b5bee155f252e2",
+    "bf74e4a280affafb",
+    "c95f691c3ccb0b04"
+   ],
+   "title": "Dynamic formation of arrays of interacting optical spatial solitons under light-sheet illumination",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/ol.576372",
+   "families": [
+    "f243e7b9a6755939",
+    "0dd8aa7e1e7b60a2",
+    "d0800f4bb5776552",
+    "0744975571749741",
+    "f7d923b5814db961"
+   ],
+   "title": "Fine-structure rotational coherent anti-Stokes Raman scattering in iron vapor",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/ol.576863",
+   "families": [
+    "9bc48bdcc22fb852",
+    "b3a48a9ea76722fe",
+    "b67e1829c461f7d9"
+   ],
+   "title": "Permanent dipole moments improve quantum coherence near plasmonic structures",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/ol.576954",
+   "families": [
+    "f9fdcd5fffde88c5",
+    "ce4e149f7e786b22"
+   ],
+   "title": "Randomized-illumination mixed-state single-shot diffractive imaging",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/ol.577545",
+   "families": [
+    "919e680ee460849a",
+    "6627835f988e2c5e",
+    "cf0fa94d45324732",
+    "002c16d9a88473bd"
+   ],
+   "title": "On-chip wave chaos for photonic extreme learning",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/ol.578449",
+   "families": [
+    "14bbfb46cb710ab5",
+    "f9beaabebdd8747a",
+    "5109f6dc636d7068",
+    "5bd0e5f87f51e2e9",
+    "92e5df0ca2da12b9"
+   ],
+   "title": "Over 100 million Q silicon nitride Fabry–Perot Bragg nanoresonators enabled by advanced tapered gratings",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/ol.578825",
+   "families": [
+    "f56b43839ded71ae",
+    "4cd0e21a9a0795a1",
+    "26ae784d194a5760",
+    "26ae784d194a5760",
+    "9e78b43ea00edcac",
+    "27c47b28fb5f4545",
+    "1508b697895abf03",
+    "30f50f7fa4fa466a"
+   ],
+   "title": "Photonic molecules via coupled thin-film lithium niobate Fabry–Pérot photonic crystal micro-resonators",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/ol.579040",
+   "families": [
+    "802c038af88b8686",
+    "514b7c070b765ab1",
+    "016ad5c3f5c9694a",
+    "dae35151fe2b8dbe",
+    "4c560c9f2d207644"
+   ],
+   "title": "Evaluating tartrazine as an optical clearing agent for fluorescence lifetime imaging",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/ol.579779",
+   "families": [
+    "3724596d2fb96846"
+   ],
+   "title": "The Janus state: a universal lower bound for second-order coherence",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/ol.582624",
+   "families": [
+    "5304029bf0a8d4d0",
+    "38f4b0788294de61",
+    "9275cd8e342a97e4",
+    "26ea8c48b4064cb9",
+    "fd1766ca935fb3ae",
+    "2a520851c60de9ea",
+    "315b1d34d2e0ad5f",
+    "7a0809732548b9d4",
+    "38f4b0788294de61",
+    "b3381eb8093734a6"
+   ],
+   "title": "Spectral phase interferometry for direct electric-field reconstruction of chirped wavepackets generated from a tapered undulator",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/ol.584773",
+   "families": [
+    "dbfdaba08fa15060",
+    "3678c508faaab0a0"
+   ],
+   "title": "Wide-field polarization-assisted anisotropic mapping for edge enhancement using linear Mueller matrix holography",
+   "year": 2026
+  },
+  {
+   "doi": "10.1364/ol.589788",
+   "families": [
+    "e15289f2628264a2",
+    "a250e756ec331a48",
+    "0b33585432fe6c34",
+    "61fbd0ff685384af",
+    "b3d98e6503c51c98"
+   ],
+   "title": "Probing beam coherence via terahertz metasurface",
+   "year": 2026
+  },
+  {
+   "doi": "10.1364/ome.571516",
+   "families": [
+    "14bbfb46cb710ab5",
+    "cf4e39ae462a0f95",
+    "8ece232ca0633327",
+    "00a9e4255a5b6306",
+    "ef72e8cef6e3cbf2",
+    "976e761dab368049",
+    "80c0fcbbfa9d03d8",
+    "372f7e2fd2d01ce2",
+    "14bbfb46cb710ab5"
+   ],
+   "title": "Dual-frequency broadband metasurface for independently generating multiple vortex beams based on spin decoupling",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/optcon.576225",
+   "families": [
+    "32e83e92d45d71f6",
+    "e28b2895f6b3dc27",
+    "14bbfb46cb710ab5",
+    "5bd0e5f87f51e2e9",
+    "92e5df0ca2da12b9"
+   ],
+   "title": "Polarization-insensitive arrayed waveguide grating based on a half-etched polarization beam rotator/splitter",
+   "year": 2026
+  },
+  {
+   "doi": "10.1364/optica.572768",
+   "families": [
+    "19d6bf860d7f9d33",
+    "c38b49d0cabd1f30",
+    "e900bde6a34737d8",
+    "6a85e38aeef3e0c1",
+    "00f0afb0b7b72408",
+    "51cb0f27510cadbe",
+    "c1124f179180e38b",
+    "5d862c762ae0b54a",
+    "7a40ec88bab02c87",
+    "7947dd2c28f6952e",
+    "4d9cb7a511c6f91c",
+    "72557059a60471cf",
+    "f3d8f6ef539025ac",
+    "a9e57291f974c03b",
+    "1e84855630913c01"
+   ],
+   "title": "Spatially dependent group delay dispersion from a diffraction grating and its application to the single-shot d-scan technique",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/optica.577791",
+   "families": [
+    "45d045847e3fdfef",
+    "2ac8129957801379",
+    "3c05ee429205f374",
+    "27f02509724fa8a6",
+    "7829dfe67fcf5431",
+    "969fd9cbfa6778f8",
+    "fbd8dafe1f79f473",
+    "c9561ea9ac17200e",
+    "5654179bcb95d30b"
+   ],
+   "title": "Integrated magneto-optic-based magnetometer: classical and quantum limits",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/optica.580067",
+   "families": [
+    "ce4e2b5818e5bd6b",
+    "51a1d373c5bd44c8",
+    "308b1e65ef1b38e4",
+    "0959157782abafdd",
+    "cee73c8fd62a8973",
+    "7ea6226a67d31ddd",
+    "5bbd0d2102dab5f8",
+    "3eb7ce402745e470",
+    "3cb8cdeab765a712",
+    "e26ef3b9bb024424",
+    "27a0f645e20497a6",
+    "190ccae968aa9eb8",
+    "14bbfb46cb710ab5",
+    "402ce92af75066da",
+    "e0f9d055d07c9a39",
+    "fae7afd61ce67378",
+    "e2d0dafd01cb9182"
+   ],
+   "title": "Coherent terahertz Smith–Purcell radiation from laser-wakefield-accelerated electron bunches",
+   "year": 2026
+  },
+  {
+   "doi": "10.22214/ijraset.2025.74427",
+   "families": [
+    "3fc4e04501f277a9"
+   ],
+   "title": "Review of Kinetic Energy Harvesting via Adaptive Suspension Resonance",
+   "year": 2025
+  },
+  {
+   "doi": "10.3390/ani16081244",
+   "families": [
+    "6386713deb27b609",
+    "cdecd207f0fe5031",
+    "4f675942f2eecbd4",
+    "c82c136c39223f41",
+    "ec9612a3c9347bae"
+   ],
+   "title": "Modernizing Livestock Operations: Smart Feedlot Technologies and Their Impact",
+   "year": 2026
+  },
+  {
+   "doi": "10.3390/s26227282",
+   "families": [
+    "8787a86e51b1556b",
+    "988c008002cf4db8",
+    "d8424c1ec00c5ace",
+    "5033837a11174eeb"
+   ],
+   "title": "POSNNET: Positioning Neural Network Estimation Tool",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/acp-25-18571-2025",
+   "families": [
+    "0ecca35df7fca8f2",
+    "1e43598854c9a83e"
+   ],
+   "title": "On the Weather Impact of Contrails: New Insights from Coupled ICON–CoCiP Simulations",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/acp-26-13959-2026",
+   "families": [
+    "b824872d196b9cec",
+    "5b92408a0fd2f977",
+    "9f3a83b9cd19c4b5"
+   ],
+   "title": "Driving mechanisms for subsiding shells in simulations of deep moist convection",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/acp-26-2041-2026",
+   "families": [
+    "b0564d3ef8a628b4",
+    "5d1c38eceddf6cd9",
+    "5ed127cacb33b42d",
+    "ebf5a34336b4a3ec",
+    "ce887ad3376643f9",
+    "dfd83c1271763433"
+   ],
+   "title": "European summer precipitation",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/acp-26-2769-2026",
+   "families": [
+    "63f75c890b05405e",
+    "14bbfb46cb710ab5",
+    "5c625117b5389ff3",
+    "3c44c3e1b8b78447",
+    "337baea974b4d8c0",
+    "4ba739741e69e5d4"
+   ],
+   "title": "Process-level simulation of chemical composition, size distribution and cloud condensation nuclei of secondary organic aerosol from α -pinene ozonolysis",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/acp-26-3107-2026",
+   "families": [
+    "f6b640e738a5715f",
+    "ce4e149f7e786b22",
+    "2ac8129957801379",
+    "dbfdaba08fa15060",
+    "eb9e5c2a708dd6c4",
+    "00a9e4255a5b6306",
+    "d65250e2eb48803c"
+   ],
+   "title": "In-tandem multi-waveband particulate absorption and size observations yield substantial changes in radiative forcing over industrial Central China",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/acp-26-3277-2026",
+   "families": [
+    "b6304d288b6eee8a",
+    "a1362d1620ccc3f1",
+    "8b946ab6b62e3a3c",
+    "67e720807780d0ff"
+   ],
+   "title": "Snow microphysical processes in orographic turbulence revealed by cloud radar and in situ snowfall camera observations",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/acp-26-3299-2026",
+   "families": [
+    "ef72e8cef6e3cbf2",
+    "ffd3d21b48469c85",
+    "32e83e92d45d71f6",
+    "00a9e4255a5b6306",
+    "ffd3d21b48469c85",
+    "a7c871b8af591760",
+    "4ba739741e69e5d4"
+   ],
+   "title": "Aerosol-driven precipitation modification: spatiotemporal heterogeneity in precipitation microphysics and vertical profiles over China's megacity clusters",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/acp-26-3439-2026",
+   "families": [
+    "44e5bcd1ed01b944",
+    "b2fdb5e0a29f9eab",
+    "3510d46616b9eb08",
+    "4126b92613496834",
+    "a84385af06ae9f12",
+    "a4e8654e3635955a",
+    "6ebe15e4d6b1409d",
+    "e96e35a376f8bb39",
+    "f111ab2388259a28"
+   ],
+   "title": "Characterization of the annual cycle of atmospheric aerosol over Mindelo, Cabo Verde, by means of continuous multiwavelength lidar observations",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/acp-26-3467-2026",
+   "families": [
+    "e900bde6a34737d8",
+    "281aca1a80b52620",
+    "00a9e4255a5b6306",
+    "68fcdd78afb0c7b3",
+    "14bbfb46cb710ab5",
+    "8ece232ca0633327",
+    "01380046d1d8e216",
+    "0f31618ba0cf91b5",
+    "3abd72ec6352d608",
+    "3c44c3e1b8b78447",
+    "6a216ab8d85977e1",
+    "2f48b881ea7073f1",
+    "9756c838f33fd5f7",
+    "e29a7f31cac05abc",
+    "01380046d1d8e216",
+    "63331ed16f626450",
+    "2ac8129957801379",
+    "14bbfb46cb710ab5",
+    "0f31618ba0cf91b5",
+    "4ba739741e69e5d4",
+    "19f2c3a81600d097",
+    "eb9e5c2a708dd6c4"
+   ],
+   "title": "Measurement report: Three-year characteristics of sulfuric acid in urban Beijing and derivation of daytime sulfuric acid proxies applicable to inland sites",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/acp-26-3669-2026",
+   "families": [
+    "00a9e4255a5b6306",
+    "14bbfb46cb710ab5",
+    "3abd72ec6352d608",
+    "3abd72ec6352d608",
+    "ea325d761f98c6b7",
+    "2ac8129957801379",
+    "cf4e39ae462a0f95"
+   ],
+   "title": "Historical and future changes of surface ozone over China from CMIP6 models, including an assessment of present-day uncertainties in model prediction",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/acp-26-4885-2026",
+   "families": [
+    "284e78d00d8f491a",
+    "93722a04fa35a4da",
+    "3cd3df2f035ce1fb",
+    "af1dd0ad7e7aaf61",
+    "f4a062147da192c4",
+    "2b8df31ac3e8d630",
+    "0dfa3fc08ed4be02",
+    "2c3827a002d7a48c",
+    "cd2ebef05f891e96",
+    "8b67bd7363d7de89",
+    "52610e3505010dec",
+    "905537c642509ecd",
+    "86854595704d89e1"
+   ],
+   "title": "Quiet New Particle Formation is a significant aerosol source in the Amazon boundary layer",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/acp-26-5213-2026",
+   "families": [
+    "b737ca7ee563ae80",
+    "febf7599a01d0e9d",
+    "26ae784d194a5760",
+    "26ae784d194a5760",
+    "809c2fb94fff223e"
+   ],
+   "title": "Lagrangian particle–based simulation of aerosol-dependent vertical variation of cloud microphysics in a laboratory convection cloud chamber",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/acp-26-5497-2026",
+   "families": [
+    "3abd72ec6352d608",
+    "2ac8129957801379",
+    "1508b697895abf03",
+    "211c963a9272a140",
+    "2ac8129957801379"
+   ],
+   "title": "PAMS-constrained top-down calibration of VOC-speciated CMAQ simulations",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/acp-26-6703-2026",
+   "families": [
+    "69c47e3573ab2c61",
+    "71542ad64f811627",
+    "a2f6279e15a9f1d3",
+    "fa881abf4b4d8eb1",
+    "1ca080a338cb7db4",
+    "cd85a4fcef1a98c0",
+    "5c625117b5389ff3",
+    "c7de13d2bdd1dcc9",
+    "7e50c855da9c9de5",
+    "57b605323b39690f"
+   ],
+   "title": "Strong springtime increase of ice-nucleating particle concentration in the Rocky Mountains",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/acp-26-6929-2026",
+   "families": [
+    "0a4a2670f6bc728a",
+    "8dd44c92eec93e6d",
+    "b026bccaaff344ac",
+    "5f841bfb2b45656b",
+    "b507b6eb07a0166a",
+    "3dfb617dccd221d8",
+    "44e74ab159a8727a",
+    "5be8e8cf285ba816",
+    "d06a2778eb76767e"
+   ],
+   "title": "Measurement report: Insights into the high temporal variability of atmospheric carbon dioxide (CO 2 ) at a suburban station in the Indo-Gangetic Plain",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/acp-26-9221-2026",
+   "families": [
+    "cbbb2b6494987144",
+    "11d8b484939ee21e",
+    "f27585c0348b460b",
+    "b89a79000927b1cb",
+    "76a796208b71779c",
+    "cfae1e8baa71958f"
+   ],
+   "title": "The impact of aerosol mixing state on immersion freezing: insights from classical nucleation theory and particle-resolved simulations",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/acp-26-983-2026",
+   "families": [
+    "555dd6bfa3cb151a",
+    "aa8329a595beffb7",
+    "8d8d347398baccbc",
+    "ba482c6507785d7b",
+    "411eb57dd4655ee7",
+    "b52084818af8234b",
+    "1720b5bf165cebe2",
+    "0f9c00b3f38f964e",
+    "5d6d8c97b5d097c0",
+    "211c963a9272a140",
+    "50c0152c2952082a",
+    "59a0838c05543ca7",
+    "e61799194522fe78",
+    "34e19fceda7f034c",
+    "ec47860233d36cad",
+    "59a0838c05543ca7",
+    "394d5644f5067c87",
+    "1720b5bf165cebe2",
+    "fc7d0ab22e32a5df",
+    "4b594e4946346f7c",
+    "e1eaf451ed83afd4",
+    "2ac8129957801379",
+    "3a0376ecbf52163c",
+    "540cb2d1a1eaef2c",
+    "af1dd0ad7e7aaf61",
+    "91990c76d5ba3962",
+    "777addbc9f618b13"
+   ],
+   "title": "Transported African Dust in the Lower Marine Atmospheric Boundary Layer is Internally Mixed with Sea Salt Contributing to Increased Hygroscopicity and a Lower Lidar Depolarization Ratio",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/amt-18-7221-2025",
+   "families": [
+    "eaef53d9b579688e",
+    "89db7d62c249fd87",
+    "36d03f4778c9a509",
+    "084f1cadd37c14b4",
+    "f3f1b40a06b700b4",
+    "2ce2c277148ffa4b"
+   ],
+   "title": "High-purity nitrous acid (HONO) generation and quantification using broadband cavity-enhanced absorption spectroscopy (BBCEAS)",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/amt-18-7581-2025",
+   "families": [
+    "42258bfc34d01f00",
+    "606cb56678b6668a",
+    "8b920d1dea9a481a",
+    "a45770a403972d2e"
+   ],
+   "title": "Retrieval of cloud thermodynamic phase partitioning from multi-angle polarimetric imaging of Arctic mixed-phase clouds",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/amt-19-2245-2026",
+   "families": [
+    "994d3b485388339d",
+    "6ebe15e4d6b1409d",
+    "897d90d136bcb141",
+    "0d58b31998267f61",
+    "0393548b5f866d4d",
+    "9a39213666437b79",
+    "38779eefde2c01f9",
+    "e8b4e6393aadb69b",
+    "a4e8654e3635955a",
+    "1e43598854c9a83e"
+   ],
+   "title": "Contribution of the 2DVD to the investigation of cloud microphysics during the MOSAiC and Cloudlab/PolarCAP campaigns",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/amt-19-2633-2026",
+   "families": [
+    "dd4566bb1ac02a30",
+    "a8b1fc83cb92ad90",
+    "2a971953cb93a5c8",
+    "7d8b9cb728dd8eec",
+    "93c97885a8202ae1",
+    "0ad081759c63452e",
+    "6c1ff09db3a73dc4",
+    "92aad48e487f3b94",
+    "3766edcd3dd39cc0",
+    "f30fc0e061eba665",
+    "c1f5eb41c6d9a740",
+    "20fe165fc822b525",
+    "c8711d542164f690",
+    "50928938830ae591"
+   ],
+   "title": "Towards routine shipborne measurements of columnar CO 2 , CH 4 , CO, and NO 2 : a case study for tracking regional-scale emission patterns",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/amt-19-2657-2026",
+   "families": [
+    "0a64ce10853f25cb",
+    "d587914e2e167dd9",
+    "80c0fcbbfa9d03d8",
+    "802c038af88b8686",
+    "cf4e39ae462a0f95",
+    "1ed2b38c11c70aa0",
+    "2ac8129957801379",
+    "372f7e2fd2d01ce2",
+    "7e7ffc2a485f881e",
+    "8c13c3e88316efdb",
+    "00a9e4255a5b6306"
+   ],
+   "title": "Study on the life cycle of an ice cloud system over the Taklamakan desert using multi-source data",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/amt-19-2737-2026",
+   "families": [
+    "3abd72ec6352d608",
+    "542f099b0f7f92f5",
+    "ca46a3f7dabfcc47",
+    "cc0b798af77983e0",
+    "65ad28ffa140fbf8",
+    "bb8a91c22f6be07a"
+   ],
+   "title": "Super-resolution localization and quantification of SO 2 emissions over India using TROPOMI observations",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/amt-19-359-2026",
+   "families": [
+    "f63026843b80b1ba",
+    "31f6410360d73372",
+    "24e714d3444cfdc5",
+    "d0a0f0ecd41218d5"
+   ],
+   "title": "Improved method for temporally interpolating radiosonde profiles in the convective boundary layer",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/angeo-43-835-2025",
+   "families": [
+    "d48e29053f13265c",
+    "c174a43658f84b0a",
+    "f78b392c1fa13148",
+    "975ca8a6e1db0996",
+    "f2e8098de1f9b8aa"
+   ],
+   "title": "Parameterization of the subsolar standoff distance of Earth's magnetopause based on results from machine learning",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/ar-4-1-2026",
+   "families": [
+    "12c8a0c3239d705c",
+    "f8d522eb45365e37",
+    "cf4e39ae462a0f95",
+    "08a49ea512787b96",
+    "af9b6fe9bdaa154b",
+    "94d837b716a591b1"
+   ],
+   "title": "Thermodynamic benchmarking of hydrated atmospheric clusters in early particle formation",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/ar-4-103-2026",
+   "families": [
+    "12a303c224c250d0",
+    "c88af1b793063696",
+    "9cbbdd6cbd5335f5",
+    "136c67657614311f",
+    "9fdd214866bef947"
+   ],
+   "title": "Development of the SiMPLE-PAS: a low-cost, three-wavelength photoacoustic spectrometer for aerosol absorption",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/ar-4-133-2026",
+   "families": [
+    "deab4d5fc01d5c3c",
+    "cd0380f48601f58d",
+    "d9484572311e9847",
+    "7a7b2d2d071681ef",
+    "2466fcafe0531db0",
+    "14bbfb46cb710ab5",
+    "c2c1c7f79cb2ffb3",
+    "51f2c69ea4e25a73",
+    "6544dddce3ba17bd",
+    "4715dbc6f6d6b4d6",
+    "f53ccc54a4c62cca",
+    "9458859d1d492149",
+    "b335d2daa479bb8c",
+    "3c42a6b668ced9e6",
+    "a4a8be71965d8216",
+    "7280719fc6c133df",
+    "fa2c92bc1e5782d6"
+   ],
+   "title": "Results and insights from the first ACTRIS intercomparison workshop on sub-10 nm aerosol sizing instrumentation",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/ar-4-37-2026",
+   "families": [
+    "5d38021ded25639b",
+    "cd0380f48601f58d",
+    "6a216ab8d85977e1",
+    "eb9e5c2a708dd6c4",
+    "eb9e5c2a708dd6c4",
+    "19f2c3a81600d097",
+    "a284e2076fb04721"
+   ],
+   "title": "Investigating small ion number size distributions: insight into cluster formation and growth",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/bg-23-1477-2026",
+   "families": [
+    "5c937ae695b5a990",
+    "afc52589fed165f0",
+    "31c1b17c732fdbe7",
+    "8cfdf60e91977cc8",
+    "ac437976a230ad4d",
+    "e22633b9c529b6e0",
+    "e6253cf99419d03a",
+    "094a367b026246fb",
+    "2afc435680a07417",
+    "92aad48e487f3b94",
+    "5105ab770c6582ea",
+    "0759d0bae30793da",
+    "eda15ce4834ac303",
+    "4b4d9dd7ba3065fb",
+    "376dca858a7512ef"
+   ],
+   "title": "Annual growth rates of column-averaged CO 2 inferred from Total Carbon Column Observing Network (TCCON)",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/bg-23-2909-2026",
+   "families": [
+    "89e1a2056ce2be19",
+    "172d6c8eab12bbb3",
+    "ca573f1dbacbd9a7",
+    "8996d2fb2a1ad0ae",
+    "1aa42de957aa4c52",
+    "98874443d23f1191",
+    "d251835de0d6c81c"
+   ],
+   "title": "Imprint of eutrophication on methane-cycling microbes in freshwater sediment",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/bg-23-3499-2026",
+   "families": [
+    "582be6ba4fa2700d",
+    "26ae784d194a5760",
+    "def9d67fadf016aa",
+    "1508b697895abf03",
+    "afe487f70226859f",
+    "c10688a28512e155",
+    "98e5e98f1146d4df",
+    "26ae784d194a5760",
+    "19469c4947325225"
+   ],
+   "title": "Heavy precipitation-induced Yangtze River runoff greatly regulates heterotrophic prokaryotes production and induces P-limited growth in the northern East China Sea",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/bg-23-3541-2026",
+   "families": [
+    "a9450d6defa83ca2",
+    "089d820778a568ea",
+    "eb213cd6c3dcd1c7",
+    "8fa319f9b487d6ae",
+    "c424c24901b55eda",
+    "2be4e33aa3e21f6f",
+    "547da975cbcea755",
+    "e901914e0841b288",
+    "6f0d4623cc1c4e5e",
+    "04bae27dc0260916",
+    "1c06dbd27c4b7210",
+    "534baf31dcb2a512",
+    "5e7811b1e5a2b727"
+   ],
+   "title": "Using different radiative transfer schemes for solar-induced chlorophyll fluorescence (SIF) in evergreen coniferous forests with a terrestrial biosphere model",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/bg-23-4967-2026",
+   "families": [
+    "f88801b5b1c58b54",
+    "a40fc5955326d100",
+    "73846a7adc6a4902",
+    "6ec8b1f0169607e8",
+    "4a11ccd7e45788ac",
+    "28a516f0a6737f6b",
+    "564d8e0fdfccafe7",
+    "1f00b979b4228d94",
+    "f19f9c1804003525",
+    "5ddb4fe2f4c18d60"
+   ],
+   "title": "High-dimensional parameter optimization of a biogeochemical model: a multi-variable BGC-Argo data assimilation approach",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/bg-23-565-2026",
+   "families": [
+    "2722f17ec0351f00",
+    "d93cd9887fae4110",
+    "d93cd9887fae4110",
+    "99627e5d994254f9"
+   ],
+   "title": "Multi-scale dynamics of carbon dioxide flux and its environmental drivers in the Pantanal wetland",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/bg-23-7067-2026",
+   "families": [
+    "2ac8129957801379",
+    "09d66e5d36c1bb4b",
+    "14bbfb46cb710ab5"
+   ],
+   "title": "Technical note: How well do evapotranspiration partitioning approaches perform in moss-covered wetlands?",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/bg-23-8867-2026",
+   "families": [
+    "dc4711f2b0c6a602",
+    "81b726f880cce963",
+    "d9f2b52f9db59a18",
+    "1a9a4d795047fd0f"
+   ],
+   "title": "Evaluating ocean alkalinity enhancement for carbon dioxide removal: evidence from a one-year saltmarsh field experiment",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/cp-22-427-2026",
+   "families": [
+    "23876188e2ee0733",
+    "f2fdd58856e77152",
+    "ae8b2e8c3ad997ae"
+   ],
+   "title": "Drivers of the δ 18 O changes in Indian Summer Monsoon precipitation between the Last Glacial Maximum and pre-industrial period",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/cp-22-585-2026",
+   "families": [
+    "6f07c3efc8e70ce9",
+    "da1b4f00a396a564",
+    "ec81007f8a9941a1",
+    "a48fdf8507eb98e7"
+   ],
+   "title": "New isoprenoid GDGT index as a water mass and temperature proxy in the Southern Ocean",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/cp-22-879-2026",
+   "families": [
+    "14bbfb46cb710ab5",
+    "1ed2b38c11c70aa0",
+    "00a9e4255a5b6306",
+    "4de6bb4e4a6c2058",
+    "01380046d1d8e216",
+    "01a063c0525a8492",
+    "7f28c36e81730ee1",
+    "ded9c2181fd7ea46",
+    "14bbfb46cb710ab5"
+   ],
+   "title": "Weakened Miocene temperature response to orbital forcing compared to the modern-day",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/esd-17-1299-2026",
+   "families": [
+    "d6dcaeadc1cc332b",
+    "0206f2eadec063e5",
+    "99d703d85a8806f3",
+    "d6270decb41236b9"
+   ],
+   "title": "Reduction of uncertainty in near-term climate forecast by combining observations and decadal predictions",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/esd-17-1315-2026",
+   "families": [
+    "b695221c72eec91b",
+    "1715e41e0fc21918",
+    "1f61cb405e1d04c0"
+   ],
+   "title": "Ocean dynamics amplify remote warming effects of reforestation",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/esd-17-1949-2026",
+   "families": [
+    "2993f8453f06da87",
+    "694c93f4b358c50f",
+    "d8ec043a40a08a82",
+    "a1f1207af2477260",
+    "7580e753d473bdc0",
+    "022cd473a1ed1922",
+    "d52f144702e0468c",
+    "51e1adaeb828366a",
+    "cbcbfb522b0601a5",
+    "96d9632f363564cc",
+    "a8b1fc83cb92ad90",
+    "874888184fdfeaed",
+    "7ed79633cb2ba702"
+   ],
+   "title": "From farm to planet: coevolution of farmer decision-making and biophysical dynamics in the InSEEDS World–Earth model",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/esd-17-475-2026",
+   "families": [
+    "6627835f988e2c5e",
+    "bbfd6555ccc277cc",
+    "a2b0ff206611fb12",
+    "8b9b28baf5f711d6",
+    "f3e32f8eebe7816f",
+    "5cf7d7ec1cb5c221",
+    "718e1c2281e06d33",
+    "53a0d1559646fec3",
+    "66dea1fec6c6e3fa",
+    "527cc3a50a62c973",
+    "8c37f133db418627",
+    "de12636072f3f791",
+    "b62d74401ccd4cba",
+    "bb0624fd0973eb87",
+    "0a9602f1bd7787d7",
+    "533d3035e0a21c4f",
+    "8e924025a26c584a",
+    "a1a34636362a0a04",
+    "9706987d633e05a0"
+   ],
+   "title": "Response of ice sheets, sea-ice and sea level in climate stabilisation and reversibility simulations using a state-of-the-art Earth System Model",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/essd-18-1683-2026",
+   "families": [
+    "14bbfb46cb710ab5",
+    "eb9e5c2a708dd6c4",
+    "3c44c3e1b8b78447",
+    "00a9e4255a5b6306",
+    "9c2f138690fca489",
+    "14bbfb46cb710ab5",
+    "1f6fa6f69d185e60",
+    "225ed6562f6887b1",
+    "00a9e4255a5b6306",
+    "00a9e4255a5b6306"
+   ],
+   "title": "A 1 km hourly high-resolution 3D wind field dataset over the Yangtze River Delta incorporating dynamical downscaling, observational assimilation, and land use updates",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/essd-18-1943-2026",
+   "families": [
+    "1299adb45549d44c",
+    "55e910d3b94bf159",
+    "2e64269047dc73bd",
+    "1ab6d0b39399e6a2",
+    "30976a5ccddf88fa",
+    "913593001dc5e13e",
+    "246691824640ecf8",
+    "deaeece9aa27c9d6"
+   ],
+   "title": "A new magnetic anomaly map for Greenland based on a combination of equivalent source modeling and spherical harmonic expansion",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/essd-18-267-2026",
+   "families": [
+    "eb9e5c2a708dd6c4",
+    "8ece232ca0633327",
+    "14bbfb46cb710ab5",
+    "433a3edcb8a0cd65"
+   ],
+   "title": "The first road surface type dataset for 50 African countries and regions",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/esurf-14-247-2026",
+   "families": [
+    "e032840671be0bad",
+    "e90c2dd0c974a8ca"
+   ],
+   "title": "Limited influence of bedrock strength on river profiles: the dominant role of sediment dynamics",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/gc-9-261-2026",
+   "families": [
+    "f47b08e798101d4a",
+    "f4561cc1d41b5682",
+    "c5f14fef39160eb5",
+    "d8e0241a6ffb31ba",
+    "714fbf7b74c5fcd0",
+    "283a66a4dfe84428",
+    "39178df5bcc1a8ff",
+    "4ee3679892e6ac5a",
+    "1534cf2af76ecd84",
+    "11769fc13bb7f48c",
+    "5635e9dfb789485a",
+    "dd8b912ad49e3dda"
+   ],
+   "title": "Make the invisible visible: reveal the magnetic field and air pollution to foster engagement in a community-based participatory research project",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/gc-9-415-2026",
+   "families": [
+    "8434782c9503bf52",
+    "9862492632e9eb9c",
+    "ccf54874c87e3cfc",
+    "8587ec71c18413d0",
+    "fb86d1128a27b240",
+    "fc11d4ae1259e219",
+    "7faabe854be71def"
+   ],
+   "title": "The state of diversity, equity, and inclusion in the cloud physics community",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/gmd-19-1-2026",
+   "families": [
+    "9c2f138690fca489",
+    "9577919a69c7caac",
+    "8d6142e68d223e5c",
+    "75c2a3e56878dc04",
+    "3252db87602f2765",
+    "611f9708e31c66b0",
+    "e2c6dae9fc0d133a"
+   ],
+   "title": "Representing dynamic grassland density in the land surface model ORCHIDEE r9010",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/gmd-19-1281-2026",
+   "families": [
+    "fbbbe9b27dfc4b4e",
+    "2c58b83b1c66829f",
+    "f27585c0348b460b",
+    "730a0b06ed57a3cf",
+    "c106de62b802d1e3",
+    "b26d28f46ceba151",
+    "466a7067305c8c24",
+    "76a796208b71779c",
+    "cfae1e8baa71958f"
+   ],
+   "title": "TChem-atm (v2.0.0): scalable performance-portable multiphase atmospheric chemistry",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/gmd-19-1387-2026",
+   "families": [
+    "3b5fb9102e68deec",
+    "8d1040fd2cf83e1b",
+    "20ba0365ed5fc894",
+    "66683ceffae995e7"
+   ],
+   "title": "ConcentrationTracker: Landlab components for tracking material concentrations in sediment",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/gmd-19-1749-2026",
+   "families": [
+    "c0d2856b74d0df05",
+    "101f0771a4b0e328",
+    "2ac8129957801379",
+    "49f686e1dfc0f684",
+    "e48115aaa0a686f3"
+   ],
+   "title": "Improved bathymetry estimates beneath Amundsen Sea ice shelves using a Markov Chain Monte Carlo gravity inversion (GravMCMC, version 1)",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/gmd-19-1849-2026",
+   "families": [
+    "95648b4276a5433d",
+    "27756f050e14a1cb",
+    "14bbfb46cb710ab5",
+    "4de6bb4e4a6c2058",
+    "7a38dd047ef0c3a8",
+    "cf407fe3eab1561e"
+   ],
+   "title": "20 years of trials and insights: bridging legacy and next generation in ParFlow and Land Surface Model Coupling",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/gmd-19-2479-2026",
+   "families": [
+    "2ac8129957801379",
+    "b6f8d434a847fb0f",
+    "976aa60b6856f29e",
+    "00a9e4255a5b6306",
+    "996e002f095f6ae0",
+    "7829dfe67fcf5431",
+    "cbbb2b6494987144",
+    "dfddb3bb2fda34f4",
+    "d3eaf627fd1028f9",
+    "2ac8129957801379",
+    "eb9e5c2a708dd6c4",
+    "1508b697895abf03"
+   ],
+   "title": "PM 2.5 assimilation within JEDI for NOAA's regional Air Quality Model (AQMv7): application to the September 2020 Western US wildfires",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/gmd-19-4797-2026",
+   "families": [
+    "225cf4b209c54569",
+    "0656a251247443c1",
+    "0c3c1f6968de1370"
+   ],
+   "title": "Ammonia bidirectional flux model tailored for satellite retrieval parameter inversions",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/gmd-19-505-2026",
+   "families": [
+    "14bbfb46cb710ab5",
+    "3abd72ec6352d608",
+    "e900bde6a34737d8",
+    "cf4e39ae462a0f95",
+    "68fcdd78afb0c7b3",
+    "281aca1a80b52620"
+   ],
+   "title": "Retrieving atmospheric thermodynamic and hydrometeor profiles using a thermodynamic-constrained Kalman filter 1D-Var framework based on ground-based microwave radiometer",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/gmd-19-5881-2026",
+   "families": [
+    "81f1b89df0a749fa",
+    "81c9d6128b5fcd7b",
+    "698bcfff9e49991b",
+    "997db8dcdaac85e0",
+    "4ff92ce58b0e2dd1",
+    "7eff0a443b1e9743",
+    "f52160b30de2b143",
+    "189188b10716f1f2",
+    "b1124d971b000114",
+    "76a796208b71779c",
+    "a503694f5b216f54",
+    "5b267efa62322f10",
+    "d8c311a12c7a2c65",
+    "d17108747e922613",
+    "ded9c2181fd7ea46",
+    "78c72a574fe5f121",
+    "07fcad1aea41f181",
+    "9d3e7fca74c07666",
+    "14bbfb46cb710ab5",
+    "951b63d90e49871a",
+    "01380046d1d8e216",
+    "0f31618ba0cf91b5",
+    "fdb57b29094a8d11",
+    "e900bde6a34737d8",
+    "14bbfb46cb710ab5",
+    "1b1f3b5d263ea1e4",
+    "011df15476cdd7ca",
+    "dd0250c20a61f961",
+    "38d0b5369671ab01",
+    "82c74ecd82b7df02",
+    "4ba739741e69e5d4"
+   ],
+   "title": "A sea ice free Arctic: CMIP7 Assessment Fast Track abrupt-127k experimental protocol and motivation",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/gmd-19-8367-2026",
+   "families": [
+    "1ed2b38c11c70aa0",
+    "976aa60b6856f29e",
+    "8693873cd8f8a2d9",
+    "127b41a9b79d7623",
+    "d0c72fa36b36d47f",
+    "d39d350b3835c7dd",
+    "80c0fcbbfa9d03d8"
+   ],
+   "title": "Leveraging JEDI for atmospheric composition: a unified framework for evaluating observations and model forecasts",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/hess-30-1891-2026",
+   "families": [
+    "bddf2d2528c7bbf5",
+    "1825499a043be3a8",
+    "2ac8129957801379"
+   ],
+   "title": "Reframing gullies as recharge zones in dryland landscapes of the Loess Plateau, China",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/hess-30-2107-2026",
+   "families": [
+    "b20a7d254bdab4ee",
+    "2ac8129957801379",
+    "14bbfb46cb710ab5",
+    "06dec4024a1c9b78",
+    "eb9e5c2a708dd6c4"
+   ],
+   "title": "Nonlinear hydro-climatic controls on an arid-region lake: evidence from 40 years of remote sensing",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/hess-30-2183-2026",
+   "families": [
+    "304528b7f627f4d5",
+    "d65ad3cb146e2e81",
+    "b6a03a04b878deca",
+    "9ac741d36dc53540"
+   ],
+   "title": "Community-scale urban flood monitoring through fusion of time-lapse imagery, terrestrial lidar, and remote sensing data",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/hess-30-2207-2026",
+   "families": [
+    "c10688a28512e155",
+    "30f50f7fa4fa466a",
+    "b6f7717127962d0f"
+   ],
+   "title": "Adjusting diurnal error in dielectric-based in situ soil moisture measurements via Fourier time-filtering using land surface model datasets",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/hess-30-2817-2026",
+   "families": [
+    "5907919554b63764",
+    "5878199439fd644f",
+    "61fbd0ff685384af",
+    "6d955759a150a393",
+    "1c4408abe8dcc47f"
+   ],
+   "title": "Reconstructed soil moisture droughts in Belgium reveal 2011–2020 was the driest decade since 1970",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/hess-30-3121-2026",
+   "families": [
+    "0d69b3df67349355",
+    "aeaa6cbfa32ef00e"
+   ],
+   "title": "Hydrogeological characterization of alpine karst using the transient analysis of flow and transport",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/hess-30-3263-2026",
+   "families": [
+    "5a69ff6f3e8faf89",
+    "81b90ada1988a642",
+    "6996f809c495e05a",
+    "0a0cd328736904d2",
+    "efb926348fda0628"
+   ],
+   "title": "A simplified model to investigate the hydrological regimes of temporary wetlands: the case study of Doñana marshland (Spain)",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/hess-30-3497-2026",
+   "families": [
+    "79b2a2e98c98f41e",
+    "6c98d3166fb67251",
+    "c1807974b9e14015",
+    "132d734dbad57f67",
+    "a5425b808d6c1a74"
+   ],
+   "title": "Testing discharge assimilation strategies to enhance short-range AI-based operational rainfall–runoff forecasts",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/hess-30-5593-2026",
+   "families": [
+    "828660dcccb424d1",
+    "ba97881310fe0c14",
+    "779c3877766feb02",
+    "8da47f1ab3641bc3",
+    "25b27e434fc46792",
+    "6c3cc9b22380e832",
+    "193706d89759bb76"
+   ],
+   "title": "Towards a global actual evapotranspiration product for the Copernicus Land Monitoring Service",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/nhess-26-1119-2026",
+   "families": [
+    "4b1d9c2dffb7e62e",
+    "442a1e1a81111842",
+    "4abb9fa0222beb8d",
+    "b204e28b8e4d61fb"
+   ],
+   "title": "The 15 September 2022 floods in northern Marche (Central Italy): disaster analysis, case studies and mitigation strategies for hydro-geomorphological hazard",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/nhess-26-1561-2026",
+   "families": [
+    "cf4e39ae462a0f95",
+    "e900bde6a34737d8",
+    "e2813bdf6e981a34",
+    "601b2c2473811afe",
+    "372f7e2fd2d01ce2",
+    "00a9e4255a5b6306",
+    "4e766f099e980c1e",
+    "4b2bb5736001eba2"
+   ],
+   "title": "Analysis on Multi-Factor Synergistic Hazards Mechanism of Wet Micro-Downburst: a Multi-Source Data Fusion Analysis Based on Passenger Vessel Capsizing Accident in Qianxi, Guizhou on 4 May 2025",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/nhess-26-1975-2026",
+   "families": [
+    "2b6662fe5b119197",
+    "bc2ecdfe62b3f939",
+    "971ac9b4962bdbf2",
+    "42962a4e46d9b573",
+    "e0ba4af5a5d1e562"
+   ],
+   "title": "Detection and characterization of precipitation extremes and geohydrological hazards over a transboundary Alpine area based on different methods and climate datasets",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/nhess-26-2505-2026",
+   "families": [
+    "ac76f497ff82b79b",
+    "316bee053cdd0116",
+    "f535c194638883a5",
+    "829f03a1ff27a3ee"
+   ],
+   "title": "Spatiotemporal assessment of landslide risk over large areas: a case study of the Valencian Community (1950–2021)",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/nhess-26-3505-2026",
+   "families": [
+    "17ac38a02b35a72d",
+    "eca64271e78e0916",
+    "5dd574a68e7c69c9",
+    "6fd150e04d833386",
+    "c4ed9a5c3798260e"
+   ],
+   "title": "Use of nonlinear principal components of CHIRPS precipitation data and ocean–atmospheric variables for streamflow forecasting in an area of scarce data – case study: Tocaría river basin – Orinoquia Colombiana",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/nhess-26-367-2026",
+   "families": [
+    "d59d151bde68db89",
+    "1ef393f2c0772064",
+    "00a9e4255a5b6306",
+    "4a6b818707236ebc",
+    "7829dfe67fcf5431",
+    "3abd72ec6352d608"
+   ],
+   "title": "Predicting the amplitude and runup of the water waves induced by rotational cliff collapse, considering fragmentation",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/npg-33-267-2026",
+   "families": [
+    "ed44677583d8b910",
+    "b115ed489ac91c95",
+    "78e1b15e2f4c30e2"
+   ],
+   "title": "Structural joint modeling of magnetotelluric data and Rayleigh wave dispersion curves using Pareto-based particle swarm optimization: an example to delineate the crustal structure of the southeastern part of the Biga Peninsula in western Anatolia",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/os-22-1261-2026",
+   "families": [
+    "7a765f7898b39cee",
+    "c4ed9a5c3798260e"
+   ],
+   "title": "Seasonal impact of submesoscale eddies on the ocean heat budget near the sea ice edge",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/os-22-1745-2026",
+   "families": [
+    "45e9861cc3ff9d13",
+    "21886536a1ad8da4",
+    "1ecd289f903a32a0",
+    "251cebdc48e3f842",
+    "21cfbb3d62286794",
+    "cfa0a895c95b44e9"
+   ],
+   "title": "Intraseasonal modulation of sea surface temperatures in the Tropical North Atlantic by African Easterly Waves",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/os-22-923-2026",
+   "families": [
+    "406c1882dedf0424"
+   ],
+   "title": "Thermodynamic concepts used in physical oceanography",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/se-17-179-2026",
+   "families": [
+    "9de5e3c1b9695c7e",
+    "73ebe3aa41893ad0",
+    "1825499a043be3a8",
+    "b3d5a520c56a0e15",
+    "4003778668c4c536",
+    "61a259d387fd4480",
+    "964b4b1e75b77b7e",
+    "b66abc0628eaab96"
+   ],
+   "title": "Spatial influence of fault-related stress perturbations in northern Switzerland",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/se-17-465-2026",
+   "families": [
+    "d2d26c738030e124",
+    "9d815562de59fcb9",
+    "53a899c084f11182",
+    "cc5c3649d8a50234",
+    "5fee5a0cc4fa5983",
+    "369d9080faa804a3",
+    "22c6db50ffa73ac3"
+   ],
+   "title": "Constraining the wavefield of volcano-seismic events on Mt. Etna, Italy through a rotational sensor and seismic array observations",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/se-17-537-2026",
+   "families": [
+    "dbca78f93508d115",
+    "1a815988fcdad6b8",
+    "f54523b98ed36f1d",
+    "27aa42f86a2d46c3",
+    "264d348d87736c8a"
+   ],
+   "title": "Impact of differential stress on fracture due to volume increasing hydration",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/se-17-789-2026",
+   "families": [
+    "211c963a9272a140",
+    "85b84b1d3651476f",
+    "2e5311933467c02e",
+    "75d980f3888658d1",
+    "09bcc5a75751f2ed"
+   ],
+   "title": "Basic Earth Parameters from VLBI observations using Bayesian inversions in the time domain: updated insights of the Earth's interior",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/soil-12-835-2026",
+   "families": [
+    "2355ccc022a2ce6e",
+    "db699a98f4d6267b"
+   ],
+   "title": "Soil health-based business models: perspectives and policy implications",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/sp-7-osr10-11-2026",
+   "families": [
+    "11b5ce6cb6f9ecb7",
+    "4dca67bfb1b90d7f",
+    "f562d47db8330e7f",
+    "dacab4d2b548dd6e",
+    "2902f1d41f80b941",
+    "21d8edc0fc770de9"
+   ],
+   "title": "Long term trends and variability of the mixed layer depth in the Baltic Sea",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/sp-7-osr10-13-2026",
+   "families": [
+    "39ceb7adafb04754",
+    "c74010bb1be25d37",
+    "59e32c40c6c5f969",
+    "e4d4dc9534b89a0a",
+    "4249d3d6fb91f4a3",
+    "6b23787f46eed544",
+    "c58a59c814a61ac5"
+   ],
+   "title": "Decadal variability in the Eastern and Western Mediterranean sea level trends",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/sp-7-osr10-14-2026",
+   "families": [
+    "11b5ce6cb6f9ecb7",
+    "f562d47db8330e7f",
+    "91e48865387da881",
+    "dacab4d2b548dd6e",
+    "d9b928313f612717",
+    "7e11784e95054d1e",
+    "37a680133bd09342",
+    "21d8edc0fc770de9",
+    "b4f1e8697305cf28",
+    "d00834dcd115ef34",
+    "9af72a916d03c627"
+   ],
+   "title": "Metocean study for the planning of the FSRU terminal: a case study at the Estonian coast of the Gulf of Finland",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/sp-7-osr10-5-2026",
+   "families": [
+    "00211591ce366b87",
+    "e4a17a221cedec85",
+    "ab4cc331cbebc071",
+    "bbb73e0d982089de",
+    "65fa568dbbc05b13",
+    "e0bc886e7d1ea156",
+    "8376820642ffe725",
+    "4c617e204d9c1bf3",
+    "39142efdd1c1f5e3",
+    "ed6e901d48664f0d",
+    "6b23787f46eed544"
+   ],
+   "title": "Establishing a monitoring approach for marine heatwaves in the Black and Mediterranean Seas",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/sp-7-osr10-6-2026",
+   "families": [
+    "2c3827a002d7a48c",
+    "c6c01cee2272c625",
+    "7d647bd5381f4ab7",
+    "0ec8b6945bd00509",
+    "c3200d4f765b3507",
+    "f5cb507eb4a23093"
+   ],
+   "title": "Freshening of the Barents Sea during the recent decade and its impact on the outflow of dense waters",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/tc-20-1047-2026",
+   "families": [
+    "68f7319fe611dbdb",
+    "845e0ccd8fca5e70",
+    "20a5070c36b7d16e"
+   ],
+   "title": "Stabilizing feedbacks allow for multiple states of the Greenland Ice Sheet in a fully coupled Earth System – Ice Sheet Model",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/tc-20-3345-2026",
+   "families": [
+    "27756f050e14a1cb",
+    "85d94527bb9ded67"
+   ],
+   "title": "Assessing the impact of meteorological forcing and its uncertainty on snow modeling and reanalysis",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/tc-20-3405-2026",
+   "families": [
+    "83b06543f3694e85",
+    "f6c544f14cf432eb",
+    "0eccfe263668d171",
+    "1ef393f2c0772064",
+    "919e680ee460849a",
+    "9b02968ce4a80125"
+   ],
+   "title": "Brief communication: Hypergravity testing of thawing rates in frozen sand",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/tc-20-3847-2026",
+   "families": [
+    "6fa161ec52605e14",
+    "859a33de810f2546",
+    "715e3c605094db8a",
+    "c464eda0148ed74c"
+   ],
+   "title": "Evidence and interpretation of non-linear recession behaviour in a periglacial cliff at Port Foster, Deception Island (South Shetlands, Antarctica)",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/tc-20-4747-2026",
+   "families": [
+    "0e46cf45fbdc6aa8",
+    "2ef0b096ddd63d2f",
+    "fe9e6d2b6286b99f",
+    "d9cec2c9be67fddd",
+    "9b59887278ac6f72",
+    "3448b703bb4c5c5d"
+   ],
+   "title": "On the non-linear response of Antarctic ice shelf surface melt to warming",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/tc-20-5115-2026",
+   "families": [
+    "f894e2aef608cf56",
+    "aebf2ee3bd7f46b3",
+    "45963b23ef5f1904",
+    "411195755a2354f9",
+    "95b048a8eca0fe74"
+   ],
+   "title": "Projecting the evolution of the Northern Patagonian Icefield until the year 2200",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/wes-10-3045-2025",
+   "families": [
+    "64bbcc8fe0b439eb",
+    "14eb256fea469041",
+    "f6cddac08931f577",
+    "34d2a310885595d8"
+   ],
+   "title": "Analyzing the impact of aeroelastic model fidelity on control co-design optimization of floating offshore wind turbines",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/wes-11-2103-2026",
+   "families": [
+    "9fb146c542ab8a5e",
+    "0b9ff13580ff61a3",
+    "f371863057c72c95",
+    "3f8d40ad6a1d0038",
+    "00a9e4255a5b6306",
+    "dd6b079f455bea52",
+    "b1ed6d99814162a3",
+    "7c8045a66fcb89d3",
+    "ab485355d3a217f7",
+    "976e761dab368049",
+    "e900bde6a34737d8",
+    "1ad41d898ec8ea26",
+    "7f314df9ac6502db",
+    "3c26b9df5670a784",
+    "f6a4f6b859ff76db",
+    "789bdc2ff39ecd43",
+    "bb7aa507ee307613",
+    "8c45bd40e13a820c",
+    "8c981f6306a145c8",
+    "bd8fa67ee09bcc6e",
+    "97db33dde4508189",
+    "ccf54874c87e3cfc",
+    "f7694c1b786a6fa6",
+    "63891ae740856864",
+    "40cf72f12c5f5ef2"
+   ],
+   "title": "Condition monitoring of wind turbine drivetrains: state-of-the-art technologies, recent trends, and future outlook",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/wes-11-2257-2026",
+   "families": [
+    "c6d6c0b4e927e626",
+    "ca69699882a2f526",
+    "04db248bd13040d5",
+    "3abd72ec6352d608",
+    "a1b1374b3ba4a785",
+    "eb9e5c2a708dd6c4",
+    "05ad62a22ae8bdfa",
+    "404d5840440d5daa",
+    "6027937741c38b5c",
+    "1a3e669a811dd0d5",
+    "8c827276508c2197",
+    "b3c4842d95a961ba",
+    "aaa5eae5d8980cda"
+   ],
+   "title": "Performance of reanalysis and mesoscale models off the coast of Hawai'i",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/wes-11-443-2026",
+   "families": [
+    "98b60d181c19ade4",
+    "aefc8e8ddc71e74f",
+    "94f890d46fa1198e",
+    "b7b23ad6a05be572"
+   ],
+   "title": "A machine-learning-based approach for better prediction of fatigue life of offshore wind turbine foundations using smaller data sizes",
+   "year": 2026
+  },
+  {
+   "doi": "10.5194/wes-11-51-2026",
+   "families": [
+    "6fa3d5da614cd5b6",
+    "b391de72d9ed1b73",
+    "12479742db9a1808",
+    "cc2ed1c0beb71242",
+    "5e45c8f7e35dbedf"
+   ],
+   "title": "Model sensitivity across scales: a case study of simulating an offshore low-level jet",
+   "year": 2026
+  },
+  {
+   "doi": "10.59720/25-267",
+   "families": [
+    "66b2f9d8b3089c8a",
+    "4c0f45352abfba37"
+   ],
+   "title": "Optimizing website performance: A comprehensive Google Lighthouse study on desktop and mobile modes",
+   "year": 2026
+  },
+  {
+   "doi": "10.63412/kb44xf51",
+   "families": [
+    "750b5814b3cc8b23"
+   ],
+   "title": "A Framework for Autonomous, Cross-Cloud Threat Mitigation Using Multi-Agent Reinforcement Learning",
+   "year": 2025
+  }
+ ],
+ "preprints": [
+  {
+   "doi": "10.1364/opticaopen.25516960",
+   "families": [
+    "f741046fdac8702d"
+   ],
+   "title": "Phase difference between the two complementary output interference signals of Fourier transform Mach-Zehnder interferometer",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.25516960.v2",
+   "families": [
+    "f741046fdac8702d"
+   ],
+   "title": "Phase difference between the two complementary output interference signals of Fourier transform Mach-Zehnder interferometer",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.28199651",
+   "families": [
+    "f4d25158ccdd82c2",
+    "858fe19abc31b44b",
+    "ffd3d21b48469c85",
+    "1fdbc74ccfd68d07",
+    "5884e24c9c274ecd",
+    "c20d77a59fc6abfa"
+   ],
+   "title": "Low-Cost Luminescence Lifetime System for Medical Diagnostics",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.28199651.v2",
+   "families": [
+    "f4d25158ccdd82c2",
+    "858fe19abc31b44b",
+    "ffd3d21b48469c85",
+    "1fdbc74ccfd68d07",
+    "5884e24c9c274ecd",
+    "c20d77a59fc6abfa"
+   ],
+   "title": "Low-Cost Luminescence Lifetime System for Medical Diagnostics",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.28332308",
+   "families": [
+    "f9fdcd5fffde88c5",
+    "ce4e149f7e786b22"
+   ],
+   "title": "Randomized-illumination mixed-state single-shot diffractive imaging",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.28332308.v4",
+   "families": [
+    "f9fdcd5fffde88c5",
+    "ce4e149f7e786b22"
+   ],
+   "title": "Randomized-illumination mixed-state single-shot diffractive imaging",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.28553453",
+   "families": [
+    "bf635bd5ebe80f80",
+    "69b5bee155f252e2",
+    "bf74e4a280affafb",
+    "c95f691c3ccb0b04"
+   ],
+   "title": "Dynamic formation of arrays of interacting optical spatial solitons under light-sheet illumination",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.28553453.v3",
+   "families": [
+    "bf635bd5ebe80f80",
+    "69b5bee155f252e2",
+    "bf74e4a280affafb",
+    "c95f691c3ccb0b04"
+   ],
+   "title": "Dynamic formation of arrays of interacting optical spatial solitons under light-sheet illumination",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.28553453.v4",
+   "families": [
+    "bf635bd5ebe80f80",
+    "69b5bee155f252e2",
+    "bf74e4a280affafb",
+    "c95f691c3ccb0b04"
+   ],
+   "title": "Dynamic formation of arrays of interacting optical spatial solitons under light-sheet illumination",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.28734833",
+   "families": [
+    "c09cccc8d39082b4",
+    "1b1f3b5d263ea1e4",
+    "5d7dc2c501e28bbb",
+    "a1c2fb75a75ab8d8",
+    "31743ed591cd9e54"
+   ],
+   "title": "High-Repetition Rate, CEP-stable Shortwave Infrared Source with Two-Cycle Pulses for Field-Resolved Spectroscopy",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.28734833.v3",
+   "families": [
+    "c09cccc8d39082b4",
+    "1b1f3b5d263ea1e4",
+    "5d7dc2c501e28bbb",
+    "a1c2fb75a75ab8d8",
+    "31743ed591cd9e54"
+   ],
+   "title": "High-Repetition Rate, CEP-stable Shortwave Infrared Source with Two-Cycle Pulses for Field-Resolved Spectroscopy",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.28907291",
+   "families": [
+    "1a48940a9383be19",
+    "4b599b14c789db60",
+    "9711bcc773b67df9",
+    "997bb7e0b7b7ced1",
+    "00d152144f1fe75c",
+    "a5e7c002443743c5",
+    "03ad6b333d445099",
+    "f6eb1b381a4aa0d9"
+   ],
+   "title": "Annual Periodicity in Ocean Color Observations Across Diverse Oceanic Regions",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.28907291.v2",
+   "families": [
+    "1a48940a9383be19",
+    "4b599b14c789db60",
+    "9711bcc773b67df9",
+    "997bb7e0b7b7ced1",
+    "00d152144f1fe75c",
+    "a5e7c002443743c5",
+    "03ad6b333d445099",
+    "f6eb1b381a4aa0d9"
+   ],
+   "title": "Annual Periodicity in Ocean Color Observations Across Diverse Oceanic Regions",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29389775",
+   "families": [
+    "2ac8129957801379",
+    "00a9e4255a5b6306",
+    "14bbfb46cb710ab5",
+    "6941ce7bf0dc5b77",
+    "2f48b881ea7073f1",
+    "1ff69c405a41cda9",
+    "87cc52411bddeaa8",
+    "95648b4276a5433d"
+   ],
+   "title": "Ultrafast Laser Direct Welding of Dissimilar Materials: ZnS Crystals and Titanium Alloys",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29389775.v2",
+   "families": [
+    "2ac8129957801379",
+    "00a9e4255a5b6306",
+    "14bbfb46cb710ab5",
+    "6941ce7bf0dc5b77",
+    "2f48b881ea7073f1",
+    "1ff69c405a41cda9",
+    "87cc52411bddeaa8",
+    "95648b4276a5433d"
+   ],
+   "title": "Ultrafast Laser Direct Welding of Dissimilar Materials: ZnS Crystals and Titanium Alloys",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29400671",
+   "families": [
+    "14bbfb46cb710ab5",
+    "cf4e39ae462a0f95",
+    "8ece232ca0633327",
+    "00a9e4255a5b6306",
+    "ef72e8cef6e3cbf2",
+    "976e761dab368049",
+    "80c0fcbbfa9d03d8",
+    "372f7e2fd2d01ce2",
+    "14bbfb46cb710ab5"
+   ],
+   "title": "Dual-frequency broadband metasurface for independently generating multiple vortex beams based on spin decoupling",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29400671.v2",
+   "families": [
+    "14bbfb46cb710ab5",
+    "cf4e39ae462a0f95",
+    "8ece232ca0633327",
+    "00a9e4255a5b6306",
+    "ef72e8cef6e3cbf2",
+    "976e761dab368049",
+    "80c0fcbbfa9d03d8",
+    "372f7e2fd2d01ce2",
+    "14bbfb46cb710ab5"
+   ],
+   "title": "Dual-frequency broadband metasurface for independently generating multiple vortex beams based on spin decoupling",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29587982",
+   "families": [
+    "0874a56709aa706e",
+    "1f774929a9500a71",
+    "54488b99cd6cc713",
+    "8a4142c277320a53"
+   ],
+   "title": "Differential Group Delay Estimation of Bent 2-Core Fibers Using An Approximate Solution",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29587982.v2",
+   "families": [
+    "0874a56709aa706e",
+    "1f774929a9500a71",
+    "54488b99cd6cc713",
+    "8a4142c277320a53"
+   ],
+   "title": "Differential Group Delay Estimation of Bent 2-Core Fibers Using An Approximate Solution",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29610740",
+   "families": [
+    "8a58fa29ba2f09b8",
+    "3abd72ec6352d608",
+    "d65250e2eb48803c",
+    "2ac8129957801379",
+    "00a9e4255a5b6306",
+    "4b2bb5736001eba2",
+    "0852de026b7efe21",
+    "00a9e4255a5b6306",
+    "4b2bb5736001eba2",
+    "8ece232ca0633327"
+   ],
+   "title": "Composite Multi-Frequency Oscillation Driving for Enhanced Dynamic Grayscale Stability in Electrophoretic Displays",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29610740.v2",
+   "families": [
+    "8a58fa29ba2f09b8",
+    "3abd72ec6352d608",
+    "d65250e2eb48803c",
+    "2ac8129957801379",
+    "00a9e4255a5b6306",
+    "4b2bb5736001eba2",
+    "0852de026b7efe21",
+    "00a9e4255a5b6306",
+    "4b2bb5736001eba2",
+    "8ece232ca0633327"
+   ],
+   "title": "Composite Multi-Frequency Oscillation Driving for Enhanced Dynamic Grayscale Stability in Electrophoretic Displays",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29616719",
+   "families": [
+    "7f1c5781dceae1fd",
+    "559ffc9a5ed728c7",
+    "aeaa6cbfa32ef00e",
+    "d447cd6c1da70dfe",
+    "979cd47385607885",
+    "cdf3838c33124c0f",
+    "94a3e4a354cadad4",
+    "481b1c693a39dca9"
+   ],
+   "title": "Development of 490 -1600 nm hyperspectral imaging system based on flexible fiberscope",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29616719.v2",
+   "families": [
+    "7f1c5781dceae1fd",
+    "559ffc9a5ed728c7",
+    "aeaa6cbfa32ef00e",
+    "d447cd6c1da70dfe",
+    "979cd47385607885",
+    "cdf3838c33124c0f",
+    "94a3e4a354cadad4",
+    "481b1c693a39dca9"
+   ],
+   "title": "Development of 490 -1600 nm hyperspectral imaging system based on flexible fiberscope",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29640998",
+   "families": [
+    "61e460b23dc99955",
+    "c8698faadaa9adab"
+   ],
+   "title": "Stress Engineered Optics: Optomechanical Design and Performance",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29640998.v1",
+   "families": [
+    "61e460b23dc99955",
+    "c8698faadaa9adab"
+   ],
+   "title": "Stress Engineered Optics: Optomechanical Design and Performance",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29873534",
+   "families": [
+    "7d3681271b15cd69",
+    "0a7cb27e52927eac",
+    "d08b7846bbcdb450",
+    "ee1d63a0f99011f3"
+   ],
+   "title": "Opto-Electronic Simulation of Silicon Waveguide Integrated Single Photon Avalanche Diodes",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29873534.v1",
+   "families": [
+    "7d3681271b15cd69",
+    "0a7cb27e52927eac",
+    "d08b7846bbcdb450",
+    "ee1d63a0f99011f3"
+   ],
+   "title": "Opto-Electronic Simulation of Silicon Waveguide Integrated Single Photon Avalanche Diodes",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29904086",
+   "families": [
+    "92e5df0ca2da12b9",
+    "32e83e92d45d71f6",
+    "e28b2895f6b3dc27",
+    "14bbfb46cb710ab5",
+    "5bd0e5f87f51e2e9"
+   ],
+   "title": "Polarization independent arrayed waveguide grating based on a half-etched polarization beam rotator/splitter",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29908004",
+   "families": [
+    "eb9e5c2a708dd6c4",
+    "7ea4713e0da79b3e",
+    "27756f050e14a1cb",
+    "e2813bdf6e981a34",
+    "27756f050e14a1cb",
+    "626cf6d4f7ea4f20",
+    "626cf6d4f7ea4f20",
+    "6eff9efbe9ec4716",
+    "eb9e5c2a708dd6c4"
+   ],
+   "title": "Study on ultra-low loss hollow-core anti-resonant fiber",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29908004.v1",
+   "families": [
+    "eb9e5c2a708dd6c4",
+    "7ea4713e0da79b3e",
+    "27756f050e14a1cb",
+    "e2813bdf6e981a34",
+    "27756f050e14a1cb",
+    "626cf6d4f7ea4f20",
+    "626cf6d4f7ea4f20",
+    "6eff9efbe9ec4716",
+    "eb9e5c2a708dd6c4"
+   ],
+   "title": "Study on ultra-low loss hollow-core anti-resonant fiber",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29909693",
+   "families": [
+    "dbfdaba08fa15060",
+    "3678c508faaab0a0"
+   ],
+   "title": "Wide-field polarization-assisted anisotropic mapping for edge enhancement using real-time linear Mueller matrix holography",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29909693.v1",
+   "families": [
+    "dbfdaba08fa15060",
+    "3678c508faaab0a0"
+   ],
+   "title": "Wide-field polarization-assisted anisotropic mapping for edge enhancement using real-time linear Mueller matrix holography",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29912153",
+   "families": [
+    "f243e7b9a6755939",
+    "0dd8aa7e1e7b60a2",
+    "d0800f4bb5776552",
+    "0744975571749741",
+    "f7d923b5814db961"
+   ],
+   "title": "Fine-structure rotational coherent anti-Stokes Raman scattering in iron vapor",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29912153.v1",
+   "families": [
+    "f243e7b9a6755939",
+    "0dd8aa7e1e7b60a2",
+    "d0800f4bb5776552",
+    "0744975571749741",
+    "f7d923b5814db961"
+   ],
+   "title": "Fine-structure rotational coherent anti-Stokes Raman scattering in iron vapor",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29917571",
+   "families": [
+    "e175f9541ebaf21f"
+   ],
+   "title": "Young's double-slit experiment with twisted Gaussian Schell model beam",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29917571.v1",
+   "families": [
+    "e175f9541ebaf21f"
+   ],
+   "title": "Young's double-slit experiment with twisted Gaussian Schell model beam",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29919626",
+   "families": [
+    "23b14b9324f7b18c",
+    "c38b49d0cabd1f30",
+    "e900bde6a34737d8",
+    "68bb843cf5afd211",
+    "00f0afb0b7b72408",
+    "51cb0f27510cadbe",
+    "c1124f179180e38b",
+    "5d862c762ae0b54a",
+    "7a40ec88bab02c87",
+    "7947dd2c28f6952e",
+    "4d9cb7a511c6f91c",
+    "72557059a60471cf",
+    "f3d8f6ef539025ac",
+    "a9e57291f974c03b",
+    "1e84855630913c01"
+   ],
+   "title": "Spatially-dependent group delay dispersion from a diffraction grating and its application to the single-shot d-scan technique",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29924084",
+   "families": [
+    "4ba739741e69e5d4",
+    "2a99130aeeee5aa3",
+    "c10688a28512e155",
+    "4b2bb5736001eba2",
+    "14bbfb46cb710ab5",
+    "ef72e8cef6e3cbf2"
+   ],
+   "title": "Depth Estimation from Hyperspectral Images Based on Chromatic Aberration",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29924084.v1",
+   "families": [
+    "4ba739741e69e5d4",
+    "2a99130aeeee5aa3",
+    "c10688a28512e155",
+    "4b2bb5736001eba2",
+    "14bbfb46cb710ab5",
+    "ef72e8cef6e3cbf2"
+   ],
+   "title": "Depth Estimation from Hyperspectral Images Based on Chromatic Aberration",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29958914",
+   "families": [
+    "9bc48bdcc22fb852",
+    "10b7d203aa23a9c8",
+    "86c5670069fa6480"
+   ],
+   "title": "Permanent dipole moments improve quantum coherence near plasmonic structures",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29958914.v1",
+   "families": [
+    "9bc48bdcc22fb852",
+    "10b7d203aa23a9c8",
+    "86c5670069fa6480"
+   ],
+   "title": "Permanent dipole moments improve quantum coherence near plasmonic structures",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29963318",
+   "families": [
+    "c2665ea3e12568c3",
+    "0b42376fdd72f80c",
+    "2ac8129957801379",
+    "afe487f70226859f",
+    "79b08f317051d4af",
+    "e375278654218b83"
+   ],
+   "title": "Silicon Photonic DWDM Micro-Resonator Link Initialization Under Fabrication Variation",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29963318.v1",
+   "families": [
+    "c2665ea3e12568c3",
+    "0b42376fdd72f80c",
+    "2ac8129957801379",
+    "afe487f70226859f",
+    "79b08f317051d4af",
+    "e375278654218b83"
+   ],
+   "title": "Silicon Photonic DWDM Micro-Resonator Link Initialization Under Fabrication Variation",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29963318.v2",
+   "families": [
+    "c2665ea3e12568c3",
+    "0b42376fdd72f80c",
+    "2ac8129957801379",
+    "afe487f70226859f",
+    "79b08f317051d4af",
+    "e375278654218b83"
+   ],
+   "title": "Silicon Photonic DWDM Micro-Resonator Link Initialization Under Fabrication Variation",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29963579",
+   "families": [
+    "b60416ef877a6787",
+    "495ade83a6cf72a9",
+    "00211591ce366b87",
+    "48a8f8ccadc088a2",
+    "231f6523efb1f10c",
+    "e976a93698996c1a"
+   ],
+   "title": "Analysis of the multiport beam splitter transfer matrix in photonic integrated devices",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29963579.v1",
+   "families": [
+    "b60416ef877a6787",
+    "495ade83a6cf72a9",
+    "00211591ce366b87",
+    "48a8f8ccadc088a2",
+    "231f6523efb1f10c",
+    "e976a93698996c1a"
+   ],
+   "title": "Analysis of the multiport beam splitter transfer matrix in photonic integrated devices",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29964194",
+   "families": [
+    "00a9e4255a5b6306",
+    "00a9e4255a5b6306",
+    "2ac8129957801379",
+    "63f3d008abb69681",
+    "db1a748b23cf9333",
+    "69467032773f893d"
+   ],
+   "title": "Inverse optimization design of terahertz topological waveguides towards on-chip communication",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29964194.v1",
+   "families": [
+    "00a9e4255a5b6306",
+    "00a9e4255a5b6306",
+    "2ac8129957801379",
+    "63f3d008abb69681",
+    "db1a748b23cf9333",
+    "69467032773f893d"
+   ],
+   "title": "Inverse optimization design of terahertz topological waveguides towards on-chip communication",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29978332.v1",
+   "families": [
+    "e15289f2628264a2",
+    "a250e756ec331a48",
+    "0b33585432fe6c34",
+    "61fbd0ff685384af",
+    "b3d98e6503c51c98"
+   ],
+   "title": "Probing Beam Coherence via Terahertz Metasurface",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29988874",
+   "families": [
+    "ab5d021d249c26c0",
+    "3b282a8b8e22e22c",
+    "d511ad8e572bae08"
+   ],
+   "title": "Enhanced second harmonic generation performance in PPLN crystal using integrated fiber microlenses",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29996359",
+   "families": [
+    "919e680ee460849a",
+    "6627835f988e2c5e",
+    "cf0fa94d45324732",
+    "002c16d9a88473bd"
+   ],
+   "title": "On-chip wave chaos for photonic extreme learning",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29996359.v1",
+   "families": [
+    "919e680ee460849a",
+    "6627835f988e2c5e",
+    "cf0fa94d45324732",
+    "002c16d9a88473bd"
+   ],
+   "title": "On-chip wave chaos for photonic extreme learning",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.29999398",
+   "families": [
+    "acab8b619067399c",
+    "a59b1da0739609cf",
+    "3582ea097a77e45f",
+    "2a520851c60de9ea",
+    "ff5780e9ff8e5029",
+    "0169028ba73f42b1"
+   ],
+   "title": "Sample integrated laser for optical thickness measurement using single-shot interferometry",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30000511",
+   "families": [
+    "00a9e4255a5b6306",
+    "3abd72ec6352d608",
+    "a082f17cf976fb34",
+    "cf4e39ae462a0f95",
+    "2ac8129957801379",
+    "adec5f06f4290eca",
+    "14bbfb46cb710ab5"
+   ],
+   "title": "Single Quantum Dot Standard for Confocal Detection Efficiency",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30000511.v1",
+   "families": [
+    "00a9e4255a5b6306",
+    "3abd72ec6352d608",
+    "a082f17cf976fb34",
+    "cf4e39ae462a0f95",
+    "2ac8129957801379",
+    "adec5f06f4290eca",
+    "14bbfb46cb710ab5"
+   ],
+   "title": "Single Quantum Dot Standard for Confocal Detection Efficiency",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30018256",
+   "families": [
+    "3fe40e0a63ece34f",
+    "e900bde6a34737d8",
+    "14bbfb46cb710ab5",
+    "d8a8d460fe5d0b96",
+    "aea4a19a786c64a3",
+    "2ac8129957801379",
+    "b3a05040b0cc694f",
+    "037759332a002f48"
+   ],
+   "title": "Fiber Parametric Chirp-Matched Amplification",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30018256.v1",
+   "families": [
+    "3fe40e0a63ece34f",
+    "e900bde6a34737d8",
+    "14bbfb46cb710ab5",
+    "d8a8d460fe5d0b96",
+    "aea4a19a786c64a3",
+    "2ac8129957801379",
+    "b3a05040b0cc694f",
+    "037759332a002f48"
+   ],
+   "title": "Fiber Parametric Chirp-Matched Amplification",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30043543",
+   "families": [
+    "da93ca7cbb0b0ce1",
+    "9b7d69665e7b7ce3",
+    "e3686126c7934e4a",
+    "e78cd891ed816ded",
+    "b74a95fa12ec5c2c"
+   ],
+   "title": "Action-Regularized Reinforcement Learning for Adaptive Optics in Optical Satellite Communication",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30043543.v2",
+   "families": [
+    "da93ca7cbb0b0ce1",
+    "9b7d69665e7b7ce3",
+    "e3686126c7934e4a",
+    "e78cd891ed816ded",
+    "b74a95fa12ec5c2c"
+   ],
+   "title": "Action-Regularized Reinforcement Learning for Adaptive Optics in Optical Satellite Communication",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30051601",
+   "families": [
+    "9595472bc5d03f4a",
+    "dcdb3845aa7dcb9f"
+   ],
+   "title": "I-, Q-, and I/Q-simultaneously-bifurcated photonic Ising machines with Kerr nonlinearity",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30051601.v1",
+   "families": [
+    "9595472bc5d03f4a",
+    "dcdb3845aa7dcb9f"
+   ],
+   "title": "I-, Q-, and I/Q-simultaneously-bifurcated photonic Ising machines with Kerr nonlinearity",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30058387",
+   "families": [
+    "07933750a1c79918",
+    "46a1e4e45a0ce8b0",
+    "38884582b4aca159",
+    "ef7c6816302166e5",
+    "93603d87f8b1f88d"
+   ],
+   "title": "Ray tracing method beyond idealized gradient-index lenses",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30067129",
+   "families": [
+    "92e5df0ca2da12b9",
+    "14bbfb46cb710ab5",
+    "146cfdce5cc87edd",
+    "5109f6dc636d7068",
+    "5bd0e5f87f51e2e9"
+   ],
+   "title": "Over 100 Million Q Silicon Nitride Fabry-Perot Bragg Nanoresonators Enabled by Advanced Tapered Gratings",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30067174",
+   "families": [
+    "92e5df0ca2da12b9",
+    "14bbfb46cb710ab5"
+   ],
+   "title": "Integrated High Rejection Ratio Pump Filter Using a Simple Waveguide Bragg Grating",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30067198",
+   "families": [
+    "93603d87f8b1f88d",
+    "07933750a1c79918",
+    "46a1e4e45a0ce8b0",
+    "38884582b4aca159",
+    "ef7c6816302166e5"
+   ],
+   "title": "Ray tracing in gradient-index media: a comparative analysis of discretization-based methods",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30067774",
+   "families": [
+    "45d045847e3fdfef",
+    "2ac8129957801379",
+    "3c05ee429205f374",
+    "27f02509724fa8a6",
+    "7829dfe67fcf5431",
+    "969fd9cbfa6778f8",
+    "fbd8dafe1f79f473",
+    "c9561ea9ac17200e",
+    "5654179bcb95d30b"
+   ],
+   "title": "Integrated magneto-optic based magnetometer: classical and quantum limits",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30067774.v1",
+   "families": [
+    "45d045847e3fdfef",
+    "2ac8129957801379",
+    "3c05ee429205f374",
+    "27f02509724fa8a6",
+    "7829dfe67fcf5431",
+    "969fd9cbfa6778f8",
+    "fbd8dafe1f79f473",
+    "c9561ea9ac17200e",
+    "5654179bcb95d30b"
+   ],
+   "title": "Integrated magneto-optic based magnetometer: classical and quantum limits",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30069238.v1",
+   "families": [
+    "5304029bf0a8d4d0",
+    "38f4b0788294de61",
+    "9275cd8e342a97e4",
+    "26ea8c48b4064cb9",
+    "fd1766ca935fb3ae",
+    "2a520851c60de9ea",
+    "315b1d34d2e0ad5f",
+    "7a0809732548b9d4",
+    "38f4b0788294de61",
+    "b3381eb8093734a6"
+   ],
+   "title": "Spectral phase interferometry for direct electric field reconstruction of chirped wavepackets generated from a tapered undulator",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30075991",
+   "families": [
+    "4171db44d79c0d46",
+    "8b555452b14c8d35",
+    "8e1665ac57e222f3",
+    "9746b1467fd1625a",
+    "49d2ac5db23f0ef6",
+    "d5f78d9f266d6c47",
+    "9249a863d0e85d66"
+   ],
+   "title": "Design and modelling of asymmetric bow-tie VCSELs for 100 GHz and beyond",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30086368",
+   "families": [
+    "78928d6ba3b51888",
+    "0cae044ea14840d2",
+    "15154fb704e15e64"
+   ],
+   "title": "Low-complexity CV-QKD system with optical pilot-tone local oscillator synchronization",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30089521",
+   "families": [
+    "205f02a40aa4318b",
+    "1909898b603a4def",
+    "3698799cd6797e35",
+    "7df7e76a14366ddb",
+    "81456c13b6b58451"
+   ],
+   "title": "Single-pixel hyperspectral photoluminescence tomography of optical materials",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30092986.v1",
+   "families": [
+    "23fb0e3cf2244848",
+    "d76c064c67966fe9",
+    "eb1e515b65591a34",
+    "c0a50fb0b496154f",
+    "3c848b94bbd29455",
+    "8a4142c277320a53",
+    "77a5b469f790f565",
+    "c34f72e8aa0c94e4"
+   ],
+   "title": "Optical sound pressure measurement using Fabry-pérot cavity for primary acoustic standards",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30092995",
+   "families": [
+    "30f50f7fa4fa466a",
+    "f56b43839ded71ae",
+    "4cd0e21a9a0795a1",
+    "26ae784d194a5760",
+    "26ae784d194a5760",
+    "9e78b43ea00edcac",
+    "27c47b28fb5f4545",
+    "1508b697895abf03"
+   ],
+   "title": "Photonic Molecules via Coupled Thin-Film Lithium Niobate Fabry-Pérot Photonic Crystal Micro-resonators",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30100210",
+   "families": [
+    "4c75ea444d4c645a"
+   ],
+   "title": "Angle-to-retardance converter and universal polarization-state synthesizer",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30100210.v1",
+   "families": [
+    "4c75ea444d4c645a"
+   ],
+   "title": "Angle-to-retardance converter and universal polarization-state synthesizer",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30117535",
+   "families": [
+    "802c038af88b8686",
+    "514b7c070b765ab1",
+    "016ad5c3f5c9694a",
+    "dae35151fe2b8dbe",
+    "4c560c9f2d207644"
+   ],
+   "title": "Evaluating Tartrazine as an Optical Clearing Agent for Fluorescence Lifetime Imaging",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30117535.v1",
+   "families": [
+    "802c038af88b8686",
+    "514b7c070b765ab1",
+    "016ad5c3f5c9694a",
+    "dae35151fe2b8dbe",
+    "4c560c9f2d207644"
+   ],
+   "title": "Evaluating Tartrazine as an Optical Clearing Agent for Fluorescence Lifetime Imaging",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30148438",
+   "families": [
+    "17064b9abad3b893",
+    "a2f4bbfcaa66cfe9"
+   ],
+   "title": "The role of angular slit number and angular slit width on the OAM spectrum",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30148438.v1",
+   "families": [
+    "17064b9abad3b893",
+    "a2f4bbfcaa66cfe9"
+   ],
+   "title": "The role of angular slit number and angular slit width on the OAM spectrum",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30149245",
+   "families": [
+    "f74a82b5a41d6986",
+    "ce2a6e39ed8d0333",
+    "0a7cb27e52927eac",
+    "c35d6aaf3b3885df"
+   ],
+   "title": "Coherent coupling of spinning light and NV centers in diamond",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30149245.v1",
+   "families": [
+    "f74a82b5a41d6986",
+    "ce2a6e39ed8d0333",
+    "0a7cb27e52927eac",
+    "c35d6aaf3b3885df"
+   ],
+   "title": "Coherent coupling of spinning light and NV centers in diamond",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30155434",
+   "families": [
+    "c7fd27b290b8da25",
+    "2ae61effe7aa7014",
+    "8ca5503396560d4c",
+    "190150b9ca1e24b6",
+    "72d0166b5707d129",
+    "b002a8b0f6e73dc6"
+   ],
+   "title": "Scan-Free KrF Laser Phase Tuning of Non-Hydrogen Loaded Planar Lightwave Circuit Interferometer Arrays",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30155434.v1",
+   "families": [
+    "c7fd27b290b8da25",
+    "2ae61effe7aa7014",
+    "8ca5503396560d4c",
+    "190150b9ca1e24b6",
+    "72d0166b5707d129",
+    "b002a8b0f6e73dc6"
+   ],
+   "title": "Scan-Free KrF Laser Phase Tuning of Non-Hydrogen Loaded Planar Lightwave Circuit Interferometer Arrays",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30172501",
+   "families": [
+    "a1b904a946519b8f",
+    "b9f5ab2849548774",
+    "4019e894731e7f48"
+   ],
+   "title": "Nonlinear refractive index measurements of solids and the impact of B-integral on the phase of generated high-order harmonics",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30172501.v1",
+   "families": [
+    "a1b904a946519b8f",
+    "b9f5ab2849548774",
+    "4019e894731e7f48"
+   ],
+   "title": "Nonlinear refractive index measurements of solids and the impact of B-integral on the phase of generated high-order harmonics",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30173944",
+   "families": [
+    "3724596d2fb96846"
+   ],
+   "title": "The Janus State: A Universal Lower Bound for Second-Order Coherence",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30173944.v1",
+   "families": [
+    "3724596d2fb96846"
+   ],
+   "title": "The Janus State: A Universal Lower Bound for Second-Order Coherence",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30186601",
+   "families": [
+    "08c8d3924e6d42bd",
+    "bab3016dcd6a4fdf",
+    "300b9c2d64625000",
+    "db51c0ab6bc903e7"
+   ],
+   "title": "Multi-Input Signal Phase Stabilization in Photonic Processors with On-Chip Feedback Control",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30186601.v1",
+   "families": [
+    "08c8d3924e6d42bd",
+    "bab3016dcd6a4fdf",
+    "300b9c2d64625000",
+    "db51c0ab6bc903e7"
+   ],
+   "title": "Multi-Input Signal Phase Stabilization in Photonic Processors with On-Chip Feedback Control",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30194629",
+   "families": [
+    "e2d0dafd01cb9182",
+    "ce4e2b5818e5bd6b",
+    "51a1d373c5bd44c8",
+    "308b1e65ef1b38e4",
+    "0959157782abafdd",
+    "cee73c8fd62a8973",
+    "7ea6226a67d31ddd",
+    "3eb7ce402745e470",
+    "3cb8cdeab765a712",
+    "e26ef3b9bb024424",
+    "402ce92af75066da",
+    "e0f9d055d07c9a39",
+    "fae7afd61ce67378"
+   ],
+   "title": "Coherent Terahertz Smith-Purcell radiation from laser-wakefield-accelerated electron bunches",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30197512",
+   "families": [
+    "dae35151fe2b8dbe",
+    "f4d25158ccdd82c2"
+   ],
+   "title": "Tailored Fractional Vortex Beams for Incoherent Imaging and Deconvolution",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30197512.v1",
+   "families": [
+    "dae35151fe2b8dbe",
+    "f4d25158ccdd82c2"
+   ],
+   "title": "Tailored Fractional Vortex Beams for Incoherent Imaging and Deconvolution",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30200092",
+   "families": [
+    "eb9e5c2a708dd6c4",
+    "db845ff07b5b969f",
+    "2ac8129957801379",
+    "515b720386d6f1fd",
+    "40e9ebcdde2c3528"
+   ],
+   "title": "Quenching Attenuation and Fluorescence Augmentation using Plasmonic Gold Nanourchin and Dielectric Photonic Crystal Hybrid Interface for Mercury Sensing",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30200092.v1",
+   "families": [
+    "eb9e5c2a708dd6c4",
+    "db845ff07b5b969f",
+    "2ac8129957801379",
+    "515b720386d6f1fd",
+    "40e9ebcdde2c3528"
+   ],
+   "title": "Quenching Attenuation and Fluorescence Augmentation using Plasmonic Gold Nanourchin and Dielectric Photonic Crystal Hybrid Interface for Mercury Sensing",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30208573",
+   "families": [
+    "36637636a5d7c28a",
+    "b26d28f46ceba151",
+    "4e7cca5a93667969",
+    "abe859cd33aed94f",
+    "d5cb9e5791ce863c"
+   ],
+   "title": "Design of efficient high-order immersed metagratings using an evolutionary algorithm",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30223318",
+   "families": [
+    "dfddb3bb2fda34f4",
+    "485d6f1a7cc80fe6",
+    "d533e601a8b0bf33",
+    "a7819a303502d520",
+    "a4cde7cecd46cd77",
+    "4d3971de62245c94",
+    "c35d6aaf3b3885df"
+   ],
+   "title": "Poisson wavefront imaging in photon-starved scenarios",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30223318.v1",
+   "families": [
+    "dfddb3bb2fda34f4",
+    "485d6f1a7cc80fe6",
+    "d533e601a8b0bf33",
+    "a7819a303502d520",
+    "a4cde7cecd46cd77",
+    "4d3971de62245c94",
+    "c35d6aaf3b3885df"
+   ],
+   "title": "Poisson wavefront imaging in photon-starved scenarios",
+   "year": 2025
+  },
+  {
+   "doi": "10.1364/opticaopen.30244003",
+   "families": [
+    "87dc2420d39637a8",
+    "c847afc45b20de01"
+   ],
+   "title": "Moiré effect without grid",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.171177363.35800155/v4",
+   "families": [
+    "6941ce7bf0dc5b77"
+   ],
+   "title": "Electromagnetic Fields of Moving Point Sources in the Vacuum",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.171779320.04772689/v2",
+   "families": [
+    "5065dac81d9d03df",
+    "b117956b783c7b87"
+   ],
+   "title": "Dynamic Knowledge Graph Evaluation: Semantic and Syntactic Metrics for Evaluating Changes",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.173591609.92760690/v5",
+   "families": [
+    "4eabc5c18f2a86c5"
+   ],
+   "title": "Field Interactions and Power Conservation at Lossy Interfaces under Normal Incidence",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.174119169.94570936/v2",
+   "families": [
+    "9e1f713d9d0695b0",
+    "1f7d8737f70b022f"
+   ],
+   "title": "Foundation Models and Biometrics: A Survey and Outlook",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.174123565.53083000/v2",
+   "families": [
+    "11859a6c08c74e0a",
+    "196ca6a8460090e5"
+   ],
+   "title": "High-Level Locomotion Intent Estimation From Electromyography and Body Posture",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.174612846.67587473/v2",
+   "families": [
+    "4a9a3dfd314775df",
+    "3245d783e02834a6",
+    "7e812cfbf740ccac",
+    "aa2a8d8b24e4ba2a",
+    "d4d72d7ce3774a9a",
+    "f4d25158ccdd82c2",
+    "b7678f05517a32e3",
+    "bed9ea61a936b55d",
+    "a2acbd2feaa32849",
+    "b507b6eb07a0166a"
+   ],
+   "title": "Analog and Temporary On-chip Memory for ANN Training and Inference",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.174784532.21314005/v2",
+   "families": [
+    "cbbbb8aaf96271f5",
+    "9e10cd90500e2a6a",
+    "5fe44e24face6b06"
+   ],
+   "title": "Emerging locomotion behavior by maximizing entropy-based information metrics",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175037198.88233131/v2",
+   "families": [
+    "eb9e5c2a708dd6c4",
+    "95648b4276a5433d",
+    "8dc6b9afdb1ceb0a",
+    "b65423b362091992",
+    "87cc52411bddeaa8"
+   ],
+   "title": "Power Capacity Allocation Among Multiple Renewable Power Plants: A Perspective from System Strength",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175070120.00238676/v2",
+   "families": [
+    "73e65022843f9529",
+    "52518386cc33022d",
+    "c1f35ffd9e5268de",
+    "da6bb9aaddcbb781"
+   ],
+   "title": "A Distributed Scheduling Algorithm for TDMA in Diffusion-Based Molecular Communications: Concept and Practical Consideration",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175289447.77646909/v2",
+   "families": [
+    "8ac4ab93eaaea941",
+    "03530a33844cbb36"
+   ],
+   "title": "Active Structural Load Mitigation in Wind Turbines Using Linear Unique Model Predictive Control",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175296572.21164180/v2",
+   "families": [
+    "e049073318df2891",
+    "e049073318df2891",
+    "7fc117da90345d45",
+    "663838f10566ebc0",
+    "a90ce4c6bb88e889",
+    "bd3dae5fb91f88a4"
+   ],
+   "title": "Physics-Informed Neural Anhysteresis Surrogate for Magneto-Elastic Vector Hysteresis in Device Simulations",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175339514.48100656/v2",
+   "families": [
+    "27756f050e14a1cb",
+    "f06636bcd3738467",
+    "23b14b9324f7b18c",
+    "3abd72ec6352d608",
+    "f7601497dcd79b20",
+    "6b4597f8eca2dccd",
+    "2cf83514e0e2cee3",
+    "e9b71991b7f947a3",
+    "46a1e4e45a0ce8b0",
+    "04d63c116d50c7a9"
+   ],
+   "title": "Energy-Efficient Virtualized gNBs for Cloud-Native O-RAN: A Testbed-Based Study of CPU Resource Management in 5G/6G Networks",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175691586.66038128/v1",
+   "families": [
+    "3ea6c289bda855e4",
+    "b84206ec2a38cfbd",
+    "d3747c62a8ceb8c0"
+   ],
+   "title": "RE-Mark: An Identity-Recovery Watermarking Method for Undoing Deepfake Face-Swap",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175693142.21092610/v1",
+   "families": [
+    "85ad6ec997fa1bb2",
+    "5494556cdda661ce",
+    "812c778dcdd4fd0e",
+    "ba574db85131cd58",
+    "2162c7dd385aabb1",
+    "c21a2dd112b6352e",
+    "229e386398b5ad8b"
+   ],
+   "title": "A 192-Channel 1D CNN-Based Neural Feature Extractor in 65nm CMOS for Brain Machine Interfaces",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175693269.96703740/v1",
+   "families": [
+    "dcf32d7df3e5f67d",
+    "4d79c24b5cf2b0fc",
+    "5f01df89fb2f68ed"
+   ],
+   "title": "Impact of Cyber-Physical Systems on Enhancing Gas Metal Arc Welding Operations: A Critical Review",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175695551.16717982/v1",
+   "families": [
+    "750b5814b3cc8b23"
+   ],
+   "title": "A Framework for Autonomous, Cross-Cloud Threat Mitigation Using Multi-Agent Reinforcement Learning",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175695589.99959342/v1",
+   "families": [
+    "dd4f3c18da0de241",
+    "f741046fdac8702d",
+    "3abd72ec6352d608",
+    "a7f0853abda5a0f2",
+    "e2813bdf6e981a34",
+    "b8c91c0258c1f424"
+   ],
+   "title": "GANT-GNN: Thermodynamic-Guided Graph Anomaly Detection with Synthetic Feature Injection for Imbalanced Node Classification",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175695591.16050962/v1",
+   "families": [
+    "11f4eb428409e55a",
+    "a6080ac9b4e30779",
+    "e12939bd88034e42",
+    "aa71b99a135a9906"
+   ],
+   "title": "A Multimodal Interpretable Approach to Lung Nodule Diagnosis from CT with Radiology and Anatomy-Aware Text",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175695595.50195203/v1",
+   "families": [
+    "eb9e5c2a708dd6c4",
+    "00a9e4255a5b6306",
+    "00a9e4255a5b6306"
+   ],
+   "title": "Bi-Temporal Benefits: Progressive Spectral-Spatial-Temporal Feature Extraction for Hyperspectral Image Classification",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175695597.71218003/v1",
+   "families": [
+    "3a41b79bae4fe09c",
+    "00a9e4255a5b6306",
+    "e706d02e7365e535",
+    "00a9e4255a5b6306",
+    "976b403667da827e",
+    "14bbfb46cb710ab5",
+    "b1e4e35c5705235d"
+   ],
+   "title": "Multiband Characterization of Radio Propagation Into and Inside Vehicles",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175695790.09295525/v1",
+   "families": [
+    "b8bd79ccb42d0e2a",
+    "c97bb3d1fa22affd",
+    "9acde1a6f1111d8e",
+    "15300f4cbedb3b1e"
+   ],
+   "title": "A Bi-Objective Policy for Resilient and Sustainable SFC Management in Telco-Cloud Environments",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175695796.66948849/v1",
+   "families": [
+    "7497bb1117d7206c",
+    "13567d8321863708",
+    "d8252e5d78f9b929",
+    "078298e4f48ba1fe",
+    "27a81b6e3a7ae646",
+    "0d90951d55d44746"
+   ],
+   "title": "Centroiding Point-Objects with Event Cameras",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175695829.90574627/v1",
+   "families": [
+    "8787a86e51b1556b",
+    "988c008002cf4db8",
+    "d8424c1ec00c5ace"
+   ],
+   "title": "POSNNET: POSitioning Neural Network Estimation Tool",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175695852.24418319/v1",
+   "families": [
+    "ef72e8cef6e3cbf2",
+    "b718bc6355d2d085",
+    "5d3b53ccb8be17eb",
+    "fc66f021c67d064c",
+    "6f021f0268d5dd0d",
+    "a6d11e126c613085",
+    "cfa2fe7c349b7586",
+    "909d0217161f65ce",
+    "545f5aaa374f2dfc",
+    "78dcee41d3786bb9"
+   ],
+   "title": "External Validation Complexities: A Comparative Study of Late-onset Sepsis Prediction Models Across Multiple Clinical Environments",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175695867.79596978/v1",
+   "families": [
+    "c1d35cc3471fe509",
+    "c87f42bd454c031b",
+    "2bc5ec0ae141fa98"
+   ],
+   "title": "A linear programming approach to backtracking for single-axis trackers on rolling terrain",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175695872.28189869/v1",
+   "families": [
+    "52d3fb324dc55f26",
+    "4ac757ac6a597706",
+    "6bf2f9505451ffc3",
+    "93b4779e30eca28e"
+   ],
+   "title": "5G-enabled robots: Differentiated connectivity for varying mission requirements through dynamic QoS",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175699200.00819180/v1",
+   "families": [
+    "c671bf36723a2b22",
+    "cf00e0a56c08cfe8"
+   ],
+   "title": "Hybrid-Index Modulation in Fading Channels with Integrated Sensing and Communication",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175699226.69785529/v1",
+   "families": [
+    "ff624c65fb610735",
+    "5434f2ac30f7c0d5",
+    "c4b23acba4b6b79b",
+    "a0d68072a5367fcd"
+   ],
+   "title": "Model-free Neural Decoding for Bit-Interleaved Coded Modulations",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175699229.90145694/v1",
+   "families": [
+    "6147f432403171b2",
+    "106335933da8218b",
+    "960280ef685f8197",
+    "f9cba595a364facc",
+    "4674f35ddeb078a3",
+    "08a1c0ad3b7e9cab"
+   ],
+   "title": "Real-World Gait Speed Estimation: an AI-based Approach for Adaptive Wearable Devices Integration",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175699271.14100083/v1",
+   "families": [
+    "b8695d69af665645"
+   ],
+   "title": "Optimizing Website Performance: A Comprehensive Google Lighthouse Study on Desktop and Mobile Modes",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175699286.65728098/v1",
+   "families": [
+    "b825d7019d825226",
+    "0e92d69f9b951b18",
+    "7837b0277c547e94",
+    "4e4b5c7c3e6e9dc8",
+    "b780e734883a83f7"
+   ],
+   "title": "Socially Concave Game Design for Orchestration among Power Distribution System Applications",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175699353.35561134/v1",
+   "families": [
+    "c6e560ba0816517d",
+    "03fa5e7090f6cc48",
+    "c541221ec5f5a9f4",
+    "1c1bc2e38d7f86ed",
+    "f4d25158ccdd82c2",
+    "71ceb1f6b8907b97",
+    "e0217002be87d9d1"
+   ],
+   "title": "4D Printing for Energy Storage Systems: A Transformative Manufacturing Paradigm",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175699542.28031525/v1",
+   "families": [
+    "b884bbdb6134fddf",
+    "6a36ede0950b7b5c",
+    "f12471fc5139cec6",
+    "4c282b0c59220dda",
+    "342ad6381c69c78e",
+    "d8c3448c70cfba40",
+    "608ff176f524582d",
+    "fe0c17e93fc28af5"
+   ],
+   "title": "Gain Response and Ion Beam-Induced Donor Removal in nLGAD Detector: Global Gain Quenching",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175700427.73573063/v1",
+   "families": [
+    "56cc4b9994af7c41",
+    "c20db09c88278501",
+    "adfafb358d43dd0e"
+   ],
+   "title": "Downlink Sum-Rate Maximization of 5G Networks With Metasurface-Based Reconfigurable Antennas",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175735359.98575725/v1",
+   "families": [
+    "7d15d996a880f48b",
+    "7c9a6cbb43274e2b",
+    "d8a472048419306d"
+   ],
+   "title": "Geospatial Contextual Learning in AI-Driven Ensemble Framework for Wireless Systems",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175735652.26249425/v1",
+   "families": [
+    "e3566cbb1e464032",
+    "8df3f78d03d2e7a4",
+    "e96e02d8e47f2a7c",
+    "397fe068bca282ee",
+    "397fe068bca282ee",
+    "c459fa6dceb30d7b",
+    "648c2048a6b9c5a5",
+    "281aca1a80b52620",
+    "0a7cb27e52927eac"
+   ],
+   "title": "CMOS Compatible Low-loss Optical Tunnel Vias for 3D Photonic Integration",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175735881.15879772/v1",
+   "families": [
+    "00a9e4255a5b6306",
+    "4e766f099e980c1e",
+    "4ba739741e69e5d4",
+    "3c44c3e1b8b78447",
+    "00a9e4255a5b6306",
+    "3fee73bd2891862f",
+    "2ac8129957801379"
+   ],
+   "title": "Grid-forming Four-quadrant Converter for Railway Traction Application: A Proposal Considering Specific Operational Scenario in Railway",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175742802.22002479/v1",
+   "families": [
+    "adec5f06f4290eca",
+    "27756f050e14a1cb",
+    "27756f050e14a1cb",
+    "00a9e4255a5b6306",
+    "7829dfe67fcf5431"
+   ],
+   "title": "An Inter-layer Multi-scale Feature Interconstruction Network for Small Target Detection in Underwater Sonar Images",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175742832.22913564/v1",
+   "families": [
+    "aa0f4e57113f5064",
+    "aa4e9a7a9a06e43c"
+   ],
+   "title": "Josephson junction based compact notch Purcell filters for superconducting qubit readout",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175744022.25576026/v1",
+   "families": [
+    "5c625117b5389ff3",
+    "61067a1f3a73ef18",
+    "14bbfb46cb710ab5",
+    "db1a748b23cf9333",
+    "2ac8129957801379",
+    "3abd72ec6352d608",
+    "17057013652043f0",
+    "01380046d1d8e216",
+    "5ac14a0fe6eb7f49",
+    "00a9e4255a5b6306",
+    "281aca1a80b52620"
+   ],
+   "title": "ODE-Driven Deterministic Diffusion Posterior Sampling for Sparse-View CT Image Reconstruction",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175744026.67296737/v1",
+   "families": [
+    "f2e06753f692641e",
+    "e6e58c5e6a69d960",
+    "e900bde6a34737d8",
+    "82a5c66348103661"
+   ],
+   "title": "Blinded by the Beam: A Unified Real-Time Defense Against Laser-Based Attacks on Navigational Perception of Autonomous Vehicles",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175744041.17574669/v1",
+   "families": [
+    "26ae784d194a5760"
+   ],
+   "title": "Interrupting Resonant Amplification: A Mechanistic and Design Framework for Human-AI Interaction",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175744074.46601865/v1",
+   "families": [
+    "ff086330f213f8dd",
+    "c97bb3d1fa22affd"
+   ],
+   "title": "Decentralised and Dynamic Reputation Management Model For Smart Mobility Using A Smart Contract Approach",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175744965.55389689/v1",
+   "families": [
+    "ef0c9930fdbe9651",
+    "ef0c9930fdbe9651",
+    "9c2f138690fca489",
+    "d39d350b3835c7dd",
+    "79b08f317051d4af",
+    "5109f6dc636d7068"
+   ],
+   "title": "Federated learning in oncology: bridging artificial intelligence innovation and privacy protection",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175745208.89990789/v1",
+   "families": [
+    "6386713deb27b609",
+    "db254bae03dc43a9",
+    "4f675942f2eecbd4",
+    "c82c136c39223f41",
+    "7970bc391f3b58b8",
+    "ec9612a3c9347bae"
+   ],
+   "title": "Modernizing Livestock Operations: Review of Smart Feedlot Technologies and Their Impact",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175751116.69851314/v1",
+   "families": [
+    "52e2e6c73f94a547",
+    "6440ffe3880cb3d6"
+   ],
+   "title": "Gesture Recognition with mmWave FMCW Radar Using a Trajectory-Aware Graph Encoder",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175751126.65098248/v1",
+   "families": [
+    "411f17a3b3b2b636",
+    "9219172640ff83cb",
+    "f4d25158ccdd82c2"
+   ],
+   "title": "A Unified Bézier Curve-Based Flux-Linkage Model for Position Sensorless Model Predictive Current Control of SRMs",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175751139.90775586/v1",
+   "families": [
+    "fa7aa2ec12d43c41",
+    "fa7aa2ec12d43c41"
+   ],
+   "title": "KHz to THz: Unified Trends in RF Frequency Scaling",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175751166.63483586/v1",
+   "families": [
+    "c6f2e5429da19464",
+    "528c10d3727f285b",
+    "0c81ce866412d9da",
+    "8ed26eb260bfae2b",
+    "76d093721f9eaa03",
+    "b15d02a167c43314",
+    "16c14228710bbd9b"
+   ],
+   "title": "Differentiable Autoplanning Algorithm for Proton Therapy Based on Deep Learning: A Proof-of-Concept",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175751183.39334587/v1",
+   "families": [
+    "19e0f50bcf2f6457",
+    "ad505b0be8a49b89",
+    "aa604991fb0e8ff1",
+    "363a537c08abc82a",
+    "fcf1b493872b7c12",
+    "ea8a9b83e071c30a",
+    "ebf9c19beb7e540b",
+    "cbf67a1a8ed54121",
+    "98d9d59a907519c8"
+   ],
+   "title": "A Modern VLF Radio Receiver designed for the Array for VLF Imaging of the D-region (AVID)",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175751197.77663474/v1",
+   "families": [
+    "c96f684e900d60fd",
+    "8d70867377ae9b4a"
+   ],
+   "title": "Quantum-Resistant Safety Message Authentication for NextG C-V2X: A Cross-Layer Approach",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175751201.10537231/v1",
+   "families": [
+    "4704a208af597253",
+    "c5584fae4936e7db",
+    "16771578794e4450",
+    "3728a121efabad8d",
+    "a3f6d3692bca6ea6",
+    "0d10e2029036bc8a"
+   ],
+   "title": "CT-Insight VLM: Multimodal Vision-Language Framework for Accurate, Explainable, and Label-Efficient Lung CT Analysis",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175751207.79352464/v1",
+   "families": [
+    "62b7166b496787eb"
+   ],
+   "title": "Wireless Energy and Information Networks and the Paradigm of Avatars in Queuing Network Modeling",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175751411.15143896/v1",
+   "families": [
+    "4704a208af597253",
+    "b703ef337f3bddbd",
+    "44bc6a887f10eb03",
+    "3e8c34535e466dc4",
+    "fa7aa2ec12d43c41",
+    "86e68363a3da0c8a",
+    "0d10e2029036bc8a"
+   ],
+   "title": "A Comprehensive Review Tracing the Evolution of Volumetric Medical Imaging Analysis from Classic CNNs to Emerging AI-Agents",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175751810.08897633/v1",
+   "families": [
+    "f4d25158ccdd82c2",
+    "132090837a90c803",
+    "2d2aaf2a08db0842",
+    "597ecf4a952caf46",
+    "ebe475f8e6050882"
+   ],
+   "title": "Decoding Cognitive Load Changes Induced by Mantra Meditation From Physiological Signals Using Deep Neural Networks",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175751829.97264014/v1",
+   "families": [
+    "be7274c40df4ca7c",
+    "03f38ba59a2200bb",
+    "ebe475f8e6050882",
+    "effb1a929f50fe6c",
+    "6629f0f7bd9f15cd",
+    "2f48b881ea7073f1",
+    "a57d374337978ca7",
+    "3698f9d347d0e2b2",
+    "80ea0a60d671356d"
+   ],
+   "title": "Security of Deep Reinforcement Learning for Autonomous Driving: A Survey",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175751946.68180608/v1",
+   "families": [
+    "e18c09a67a158add",
+    "00a9e4255a5b6306",
+    "6e3ec63ccd55baae",
+    "0c436f942f94caf2",
+    "f14ffc9ae73cd525",
+    "6fef3d5d62326b2b"
+   ],
+   "title": "Goniometric Investigation of Spectral Scattering from Insect Wings in Near Infrared",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175752918.84901285/v1",
+   "families": [
+    "eadafa36e8e75558",
+    "3d944cdf3966eb72",
+    "d5b8bd748fba7afc",
+    "2d67c47b92d49f5c",
+    "548c95b8ba57345a",
+    "0c1bbaebec2920ff",
+    "d5fae3c7373221f9",
+    "699f5fc0ce8c0238"
+   ],
+   "title": "A Novel Lead Construct to Reduce MRI-Induced RF Heating: Construction, In Vitro Validation, and In Vivo Predictions",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175753663.34777511/v1",
+   "families": [
+    "f43c8699ba8ec281",
+    "addb964bc9904929",
+    "52045d261fea035d"
+   ],
+   "title": "Independent Output Port Control of Multiport Resonant Converters Using A Novel Switch-Assisted Rectifier",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175753806.67073563/v1",
+   "families": [
+    "bea90ab668f94dda",
+    "f0d2e8f974af0bef",
+    "9f23c149fdaaab38",
+    "8b0db45cf72c1724",
+    "a59b1da0739609cf",
+    "44085855b7dc3c1b",
+    "822d65ae84d836e2",
+    "d2e191d405e2c58c"
+   ],
+   "title": "An Ultra Compact and Fully-Integrated Tunable IR-UWB Transmitter in 28 nm CMOS for High-Density Neural Implants",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175756259.90233945/v1",
+   "families": [
+    "cb37790a8586667f",
+    "cbbb2b6494987144",
+    "2ac8129957801379",
+    "3abd72ec6352d608",
+    "87cc52411bddeaa8"
+   ],
+   "title": "A Key Node Set Analysis Method For Regional Service Denial In Mega-Constellation Networks",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175756312.20818887/v1",
+   "families": [
+    "7711ba6e39ff567a",
+    "f4d25158ccdd82c2",
+    "b02e06485c54bb8d"
+   ],
+   "title": "SleepXNet: DeepSeek-Guided Hybrid Transformer Model for Clinically Interpretable EEG-Based Sleep Stage Classification",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175756509.99386897/v1",
+   "families": [
+    "35f362b16b5853a6",
+    "ce86b4a401246f6c",
+    "b1e4e35c5705235d",
+    "976b403667da827e",
+    "44749f1735425c2a"
+   ],
+   "title": "On the Effectiveness of Radio Environmental Map Prediction Through Image-Based Deep Learning",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175756574.47449772/v1",
+   "families": [
+    "727d4d5480d8d1b5",
+    "1320431303877ea8",
+    "2ac8129957801379",
+    "340b1ff7372469e7",
+    "d2d553b12634be4c"
+   ],
+   "title": "Metal Oxide-Based Electronic Noses for Breath-Based Cancer Diagnosis: Advances in Sensor Materials and Machine Learning",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175756679.96515147/v1",
+   "families": [
+    "eb9e5c2a708dd6c4",
+    "bef9a0ab123c0575"
+   ],
+   "title": "Unifying Knowledge in Agentic LLMs: Concepts, Methods, and Recent Advancements",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175760290.00742839/v1",
+   "families": [
+    "b0fd55d8163dbf41",
+    "cb4c82a1106a8b46",
+    "919e680ee460849a",
+    "663ea1bfffe5038f",
+    "693d90df76b3ad02",
+    "31f66288343ee505",
+    "6d7c97e84bda829a",
+    "4d6c113b25e90215",
+    "ff951958f9e6a927",
+    "adacc8a05baffa2f"
+   ],
+   "title": "Domain Knowledge is Power: Leveraging Physiological Priors for Self-Supervised Representation Learning in Electrocardiography",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175760290.02800265/v1",
+   "families": [
+    "f91005e5900f26ad",
+    "d47e4a6472822afd"
+   ],
+   "title": "On the Communication Problems of Virtual Reality: Responsiveness, Timeliness, and Effectiveness",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175760496.63805610/v1",
+   "families": [
+    "c5584fae4936e7db",
+    "16771578794e4450",
+    "4704a208af597253",
+    "0d10e2029036bc8a",
+    "f315d50efcd2a9ce",
+    "1264725264d3d9da",
+    "7a4e81c2646b6609"
+   ],
+   "title": "Recent Advances in Plant Disease Detection: Challenges & Opportunities",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175760577.70793732/v1",
+   "families": [
+    "1ed2b38c11c70aa0",
+    "79b7a03cf4ad6ffb",
+    "ded9c2181fd7ea46",
+    "87cc52411bddeaa8",
+    "ca46a3f7dabfcc47",
+    "7979ece98bdebccf",
+    "e05fd8488c84b935"
+   ],
+   "title": "AGI-Enabled Solutions for Service Explosion in IoX: A Cyber-Physical-Social-Thinking Perspective",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175760806.60397691/v1",
+   "families": [
+    "ce4e149f7e786b22",
+    "72b672427a922abe",
+    "26ae784d194a5760",
+    "72b672427a922abe",
+    "6eab499716dcfcf2",
+    "4d0af2adc4ed9543"
+   ],
+   "title": "Effects of Belt Accelerations During Push-Off on Propulsion Mechanics in Individuals Post-Stroke",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175760880.04050372/v1",
+   "families": [
+    "976e761dab368049",
+    "ea67b3006afda619",
+    "5abe2bd7c85382ee",
+    "3f02f4023b85b7c5",
+    "7781113a99f17728",
+    "229e386398b5ad8b"
+   ],
+   "title": "An Experimental Characterization of Atmospheric Turbulence Effects on Millimeter Wave Propagation in a Controlled Environment",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175790397.75455233/v1",
+   "families": [
+    "1ed6572c98a5275a",
+    "cf04119a706e2c45",
+    "9c2364ba04c712fb",
+    "5847cc4e0aed0921",
+    "4d3971de62245c94",
+    "1508b697895abf03",
+    "f2020da8c012dab4"
+   ],
+   "title": "Signal Integrity and Thermo-mechanical Reliability of Diagonally Dispersed Thin Ground TSVs",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175790478.85901746/v1",
+   "families": [
+    "eb9e5c2a708dd6c4",
+    "19460256aaf553c7",
+    "3e0aebb4e3040fde"
+   ],
+   "title": "Throughput Optimization of Receiver-limited Optical Wireless Communication System",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175790774.46663130/v1",
+   "families": [
+    "ed7a8bae8f19de82",
+    "a36c2b0ff71007c1",
+    "77c214cfeff650d8",
+    "e9db0ee382178b35",
+    "c48b1f773456fde1",
+    "4db03a277cfb9ef4",
+    "21fa971fa7ba57a1"
+   ],
+   "title": "Understanding Reliability Trade-offs in 1T-nC and 2T-nC FeRAM Designs",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175790902.28615776/v1",
+   "families": [
+    "2ac8129957801379",
+    "c10688a28512e155",
+    "87cc52411bddeaa8"
+   ],
+   "title": "RSCLIP for Training-Free Open-Vocabulary Remote Sensing Image Semantic Segmentation",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175795484.47009251/v1",
+   "families": [
+    "accb7fc4d0144dca",
+    "63331ed16f626450",
+    "20f19721935372e5"
+   ],
+   "title": "Measuring Strength of Joint Causal Effects",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175825520.00413771/v1",
+   "families": [
+    "0d0c7ec8163762fa",
+    "f90a36a037dcd432",
+    "d1eb249efe489eec",
+    "7ec9f2b97d7824ca",
+    "ba4644260b68599a",
+    "debe088ad67437ae",
+    "f5e87f726097ddcf"
+   ],
+   "title": "Decentralized Control of Crop Growth Conditions in Vertical Farms under Dynamic Energy Markets",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175825547.74922399/v1",
+   "families": [
+    "b039a0b28e19f91d",
+    "ef9fc2a14dd87840",
+    "7848b3d0b23ede4e",
+    "db5db25602abb349",
+    "8b1c448d3492cd0f",
+    "1046fcc0f6107688",
+    "593661ee2cc32fc8"
+   ],
+   "title": "AI-Native O-RAN Architectures for 6G: Towards Real-Time Adaptation, Conflict Resolution, and Efficient Resource Management",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175825582.27562029/v1",
+   "families": [
+    "414a78b56be7c004",
+    "9c49f6a37b82ce1c",
+    "0df2b318462f5a52"
+   ],
+   "title": "A state-of-the-art survey and benchmarking of Adaptive Modulation and Coding for Underwater Acoustic Communications",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175825628.87416054/v1",
+   "families": [
+    "1a141b428d793f4c",
+    "20281600b421e918",
+    "44f205c828243e8d",
+    "2e612058a8cc55a0"
+   ],
+   "title": "Real-time Tracking in a Pull-based Status Update System with Unreliable Command Channel",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175825680.03395162/v1",
+   "families": [
+    "c347ecf4f0aaded7",
+    "d0aa84240a293748",
+    "bc13b3dc6e5fd06b",
+    "ca700c8aa0b8566b",
+    "04db248bd13040d5",
+    "9af2921d3fd57fe8",
+    "6d1d1e50a285d061"
+   ],
+   "title": "Investigating the Potential of Kepler Towards Power Observability for Sustainable Cloud Computing",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175825851.13594543/v1",
+   "families": [
+    "3c44c3e1b8b78447",
+    "309d20864f274b09"
+   ],
+   "title": "DACC: A Performance Guaranteed Alternative to CACC Under Communication Imperfections",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175825946.66764907/v1",
+   "families": [
+    "4acdcea5a2f291fd",
+    "bce4931c6e7e9ad9",
+    "39688041d275d614",
+    "938ee9bbf57d1660"
+   ],
+   "title": "Physics-Informed Ensemble Learning for Detection of Malfunctioning Ocean Bottom Pressure Gauges: a case study on the S-net Network",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175832490.02619360/v1",
+   "families": [
+    "ca3efaec000f6fa6",
+    "5943f8fcca8e6d2a",
+    "6627835f988e2c5e",
+    "3dac2672d71c1a13",
+    "4da2b62aa10a70c5"
+   ],
+   "title": "Super Wideband MIMO Systems: Channel Modelling and Performance Analysis",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175832495.54081600/v1",
+   "families": [
+    "2ac8129957801379",
+    "00a9e4255a5b6306",
+    "14bbfb46cb710ab5",
+    "0f31618ba0cf91b5",
+    "5109f6dc636d7068",
+    "27756f050e14a1cb",
+    "2ac8129957801379"
+   ],
+   "title": "VFM-CAKD: Category-Aware Knowledge Distillation from Visual Foundation Model for Aerial Imagery Semantic Segmentation",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175877755.58801477/v1",
+   "families": [
+    "3fc4e04501f277a9",
+    "24cba1263475f27e",
+    "9d6023c41df02446",
+    "0011c12f380a7ddf",
+    "b59f63c3faae50cd"
+   ],
+   "title": "Review of Kinetic Energy Harvesting via Adaptive Suspension Resonance",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.175877876.64797787/v1",
+   "families": [
+    "9788af6ce52bdf5a",
+    "c5ff177a86e82441",
+    "0c4655b5e5bccdf4",
+    "41c6e514a728b0b3",
+    "db4615b8c9a9a05e"
+   ],
+   "title": "Simulation-Driven Exoskeleton Control: Predicting Soft Pneumatic Gel Muscle Actuator Assistance to Reduce Metabolic Cost at Different Walking Speeds",
+   "year": 2025
+  },
+  {
+   "doi": "10.36227/techrxiv.23274263.v4",
+   "families": [
+    "9e6df5283d2d4660",
+    "6b4946359c908919",
+    "4a9a3dfd314775df",
+    "40f3681d61dff2bc"
+   ],
+   "title": "A Data-driven Transfer Learning Method for Indoor Radio Map Estimation",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/ar-2025-27",
+   "families": [
+    "deab4d5fc01d5c3c",
+    "cd0380f48601f58d",
+    "d9484572311e9847",
+    "7a7b2d2d071681ef",
+    "2466fcafe0531db0",
+    "14bbfb46cb710ab5",
+    "c2c1c7f79cb2ffb3",
+    "51f2c69ea4e25a73",
+    "6544dddce3ba17bd",
+    "4715dbc6f6d6b4d6",
+    "9458859d1d492149",
+    "b335d2daa479bb8c",
+    "3c42a6b668ced9e6",
+    "a4a8be71965d8216",
+    "7280719fc6c133df",
+    "fa2c92bc1e5782d6"
+   ],
+   "title": "Results and insights from the first ACTRIS intercomparison workshop on sub-10 nm aerosol sizing instrumentation",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/ar-2025-28",
+   "families": [
+    "5d38021ded25639b",
+    "cd0380f48601f58d",
+    "6a216ab8d85977e1",
+    "eb9e5c2a708dd6c4",
+    "eb9e5c2a708dd6c4",
+    "19f2c3a81600d097",
+    "a284e2076fb04721"
+   ],
+   "title": "Investigating small ion number size distributions: insight into cluster formation and growth",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/ar-2025-30",
+   "families": [
+    "12c8a0c3239d705c",
+    "f8d522eb45365e37",
+    "cf4e39ae462a0f95",
+    "08a49ea512787b96",
+    "af9b6fe9bdaa154b",
+    "94d837b716a591b1"
+   ],
+   "title": "Effect of humidity on the first steps of atmospheric new particles formation: Computational study of hydrated molecular clusters",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/ar-2025-31",
+   "families": [
+    "12a303c224c250d0",
+    "c88af1b793063696",
+    "9cbbdd6cbd5335f5",
+    "136c67657614311f",
+    "9fdd214866bef947"
+   ],
+   "title": "Development of the SiMPLE-PAS: A low-cost, 3-wavelength photoacoustic spectrometer for aerosol absorption",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-2101",
+   "families": [
+    "f63026843b80b1ba",
+    "31f6410360d73372",
+    "24e714d3444cfdc5",
+    "d0a0f0ecd41218d5"
+   ],
+   "title": "Improved method for temporally interpolating radiosonde profiles",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-2445",
+   "families": [
+    "3b5fb9102e68deec",
+    "8d1040fd2cf83e1b",
+    "20ba0365ed5fc894",
+    "66683ceffae995e7"
+   ],
+   "title": "ConcentrationTracker: Landlab components for tracking material concentrations in sediment",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-2680",
+   "families": [
+    "c0d2856b74d0df05",
+    "101f0771a4b0e328",
+    "2ac8129957801379",
+    "49f686e1dfc0f684",
+    "e48115aaa0a686f3"
+   ],
+   "title": "Improved Bathymetry Estimates Beneath Amundsen Sea Ice Shelves using a Markov Chain Monte Carlo Gravity Inversion (GravMCMC, version 1)",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-2931",
+   "families": [
+    "5a69ff6f3e8faf89",
+    "81b90ada1988a642",
+    "6996f809c495e05a",
+    "0a0cd328736904d2",
+    "efb926348fda0628"
+   ],
+   "title": "A simplified model to investigate the hydrological regimes of temporary wetlands: the case study of Doñana marshland (Spain)",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-2965",
+   "families": [
+    "83b06543f3694e85",
+    "f6c544f14cf432eb",
+    "0eccfe263668d171",
+    "1ef393f2c0772064",
+    "919e680ee460849a",
+    "9b02968ce4a80125"
+   ],
+   "title": "Brief Communication: Hypergravity Testing of Thawing Rates in Frozen Sand",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-3118",
+   "families": [
+    "f47b08e798101d4a",
+    "f4561cc1d41b5682",
+    "c5f14fef39160eb5",
+    "d8e0241a6ffb31ba",
+    "714fbf7b74c5fcd0",
+    "283a66a4dfe84428",
+    "39178df5bcc1a8ff",
+    "4ee3679892e6ac5a",
+    "1534cf2af76ecd84",
+    "11769fc13bb7f48c",
+    "5635e9dfb789485a",
+    "dd8b912ad49e3dda"
+   ],
+   "title": "Make the invisible visible: Reveal the Magnetic Field and Air Pollution to Foster Engagement in a Community-based Participatory Research Project",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-3229",
+   "families": [
+    "f6b640e738a5715f",
+    "ce4e149f7e786b22",
+    "2ac8129957801379",
+    "dbfdaba08fa15060",
+    "eb9e5c2a708dd6c4",
+    "d65250e2eb48803c"
+   ],
+   "title": "In-Tandem Multi-Waveband Particulate Absorption and Size Observations Yield Substantial Increase in Radiative Forcing over Industrial Central China",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-3269",
+   "families": [
+    "6fa161ec52605e14",
+    "859a33de810f2546",
+    "715e3c605094db8a",
+    "c464eda0148ed74c"
+   ],
+   "title": "Evidence and interpretation of non-linear recession behaviour in a periglacial cliff at Port Foster, Deception Island (South Shetlands, Antarctica)",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-3344",
+   "families": [
+    "44e5bcd1ed01b944",
+    "b2fdb5e0a29f9eab",
+    "3510d46616b9eb08",
+    "4126b92613496834",
+    "a84385af06ae9f12",
+    "a4e8654e3635955a",
+    "6ebe15e4d6b1409d",
+    "f111ab2388259a28"
+   ],
+   "title": "Characterization of the annual cycle of atmospheric aerosol over Mindelo, Cabo Verde, by means of continuous multiwavelength lidar observations",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-3382",
+   "families": [
+    "9c2f138690fca489",
+    "9577919a69c7caac",
+    "8d6142e68d223e5c",
+    "75c2a3e56878dc04",
+    "3252db87602f2765",
+    "611f9708e31c66b0",
+    "e2c6dae9fc0d133a"
+   ],
+   "title": "Representing dynamic grass density in the land surface model ORCHIDEE r9010",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-3450",
+   "families": [
+    "ef72e8cef6e3cbf2",
+    "ffd3d21b48469c85",
+    "32e83e92d45d71f6",
+    "00a9e4255a5b6306",
+    "ffd3d21b48469c85",
+    "a7c871b8af591760",
+    "4ba739741e69e5d4"
+   ],
+   "title": "Aerosol-Driven Precipitation Modification: Spatiotemporal Heterogeneity in Precipitation Microphysics and Vertical Structures over China's Megacity Clusters",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-3531",
+   "families": [
+    "81f1b89df0a749fa",
+    "81c9d6128b5fcd7b",
+    "698bcfff9e49991b",
+    "997db8dcdaac85e0",
+    "4ff92ce58b0e2dd1",
+    "7eff0a443b1e9743",
+    "189188b10716f1f2",
+    "b1124d971b000114",
+    "76a796208b71779c",
+    "a503694f5b216f54",
+    "5b267efa62322f10",
+    "d8c311a12c7a2c65",
+    "d17108747e922613",
+    "ded9c2181fd7ea46",
+    "78c72a574fe5f121",
+    "07fcad1aea41f181",
+    "9d3e7fca74c07666",
+    "14bbfb46cb710ab5",
+    "951b63d90e49871a",
+    "01380046d1d8e216",
+    "0f31618ba0cf91b5",
+    "fdb57b29094a8d11",
+    "e900bde6a34737d8",
+    "14bbfb46cb710ab5",
+    "1b1f3b5d263ea1e4",
+    "011df15476cdd7ca",
+    "dd0250c20a61f961",
+    "82c74ecd82b7df02",
+    "f52160b30de2b143",
+    "4ba739741e69e5d4"
+   ],
+   "title": "A sea ice free Arctic: Assessment Fast Track abrupt-127k experimental protocol and motivation",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-3538",
+   "families": [
+    "0a4a2670f6bc728a",
+    "8dd44c92eec93e6d",
+    "b026bccaaff344ac",
+    "5f841bfb2b45656b",
+    "b507b6eb07a0166a",
+    "3dfb617dccd221d8",
+    "5be8e8cf285ba816",
+    "d06a2778eb76767e"
+   ],
+   "title": "Insights into the high temporal variability of atmospheric carbon dioxide (CO 2 ) at a suburban station in the Indo-Gangetic Plain",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-3595",
+   "families": [
+    "42258bfc34d01f00",
+    "606cb56678b6668a",
+    "8b920d1dea9a481a",
+    "a45770a403972d2e"
+   ],
+   "title": "Retrieval of cloud thermodynamic phase partitioning from multi-angle polarimetric imaging of Arctic mixed-phase clouds",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-3686",
+   "families": [
+    "2b6662fe5b119197",
+    "bc2ecdfe62b3f939",
+    "971ac9b4962bdbf2",
+    "42962a4e46d9b573",
+    "e0ba4af5a5d1e562"
+   ],
+   "title": "Detection and characterization of precipitation extremes and geohydrological hazards over a transboundary Alpine area based on different methods and climate datasets",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-3694",
+   "families": [
+    "17ac38a02b35a72d",
+    "eca64271e78e0916",
+    "5dd574a68e7c69c9",
+    "6fd150e04d833386",
+    "c4ed9a5c3798260e"
+   ],
+   "title": "Use of nonlinear principal components of CHIRPS precipitation data and ocean-atmospheric variables for streamflow forecasting in an area of scarce data. Case study, Tocaría river basin – Orinoquia Colombiana",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-3767",
+   "families": [
+    "0d69b3df67349355",
+    "aeaa6cbfa32ef00e"
+   ],
+   "title": "Hydrogeological characterization of alpine karst using the transient analysis of flow and transport",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-3935",
+   "families": [
+    "95648b4276a5433d",
+    "27756f050e14a1cb",
+    "14bbfb46cb710ab5",
+    "4de6bb4e4a6c2058",
+    "7a38dd047ef0c3a8",
+    "cf407fe3eab1561e"
+   ],
+   "title": "Twenty Years of Trials and Insights: Bridging Legacy and Next Generation in ParFlow and Land Surface Model Coupling",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-3952",
+   "families": [
+    "b737ca7ee563ae80",
+    "febf7599a01d0e9d",
+    "26ae784d194a5760",
+    "26ae784d194a5760",
+    "809c2fb94fff223e"
+   ],
+   "title": "Lagrangian Particle–Based Simulation of Aerosol-Dependent Vertical Variation of Cloud Microphysics in a Laboratory Convection Cloud Chamber",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-3962",
+   "families": [
+    "304528b7f627f4d5",
+    "d65ad3cb146e2e81",
+    "b6a03a04b878deca",
+    "9ac741d36dc53540"
+   ],
+   "title": "Community-scale urban flood monitoring through fusion of time-lapse imagery, terrestrial lidar, and remote sensing data",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4000",
+   "families": [
+    "b695221c72eec91b",
+    "1715e41e0fc21918",
+    "1f61cb405e1d04c0"
+   ],
+   "title": "Ocean dynamics amplify remote warming effects of reforestation",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4034",
+   "families": [
+    "225cf4b209c54569",
+    "0656a251247443c1",
+    "0c3c1f6968de1370"
+   ],
+   "title": "Ammonia Bidirectional Flux Model Tailored for Satellite Retrieval Parameter Inversions",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4065",
+   "families": [
+    "bddf2d2528c7bbf5",
+    "1825499a043be3a8",
+    "2ac8129957801379"
+   ],
+   "title": "Reframing gullies as recharge zones in dryland landscapes of the Loess Plateau, China",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4072",
+   "families": [
+    "2355ccc022a2ce6e",
+    "db699a98f4d6267b"
+   ],
+   "title": "Soil health-based business models: perspectives and policy implications",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4079",
+   "families": [
+    "2993f8453f06da87",
+    "694c93f4b358c50f",
+    "d8ec043a40a08a82",
+    "a1f1207af2477260",
+    "7580e753d473bdc0",
+    "022cd473a1ed1922",
+    "d52f144702e0468c",
+    "51e1adaeb828366a",
+    "cbcbfb522b0601a5",
+    "96d9632f363564cc",
+    "a8b1fc83cb92ad90",
+    "874888184fdfeaed",
+    "7ed79633cb2ba702"
+   ],
+   "title": "From Farm to Planet: The InSEEDS World-Earth Model for Simulating Transitions to Regenerative Agriculture",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4080",
+   "families": [
+    "5c937ae695b5a990",
+    "afc52589fed165f0",
+    "31c1b17c732fdbe7",
+    "8cfdf60e91977cc8",
+    "ac437976a230ad4d",
+    "e22633b9c529b6e0",
+    "e6253cf99419d03a",
+    "094a367b026246fb",
+    "2afc435680a07417",
+    "92aad48e487f3b94",
+    "5105ab770c6582ea",
+    "0759d0bae30793da",
+    "eda15ce4834ac303",
+    "4b4d9dd7ba3065fb",
+    "376dca858a7512ef"
+   ],
+   "title": "Annual Growth Rates of Column-Averaged CO 2 Inferred from Total Carbon Column Observing Network (TCCON)",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4098",
+   "families": [
+    "2ac8129957801379",
+    "b6f8d434a847fb0f",
+    "976aa60b6856f29e",
+    "00a9e4255a5b6306",
+    "996e002f095f6ae0",
+    "7829dfe67fcf5431",
+    "cbbb2b6494987144",
+    "dfddb3bb2fda34f4",
+    "d3eaf627fd1028f9",
+    "2ac8129957801379",
+    "eb9e5c2a708dd6c4",
+    "1508b697895abf03"
+   ],
+   "title": "PM 2.5 Assimilation within JEDI for NOAA's Regional Air Quality Model (AQMv7): Application to the September 2020 Western U.S. Wildfires",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4102",
+   "families": [
+    "2722f17ec0351f00",
+    "d93cd9887fae4110",
+    "d93cd9887fae4110",
+    "99627e5d994254f9"
+   ],
+   "title": "Multi-scale dynamics of carbon dioxide flux and its environmental drivers in the Pantanal wetland",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4105",
+   "families": [
+    "994d3b485388339d",
+    "6ebe15e4d6b1409d",
+    "897d90d136bcb141",
+    "0d58b31998267f61",
+    "0393548b5f866d4d",
+    "9a39213666437b79",
+    "38779eefde2c01f9",
+    "e8b4e6393aadb69b",
+    "a4e8654e3635955a",
+    "1e43598854c9a83e"
+   ],
+   "title": "Contribution of the 2DVD to the investigation of cloud microphysics during the MOSAiC and Cloudlab/PolarCAP campaigns",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4163",
+   "families": [
+    "c10688a28512e155",
+    "30f50f7fa4fa466a",
+    "b6f7717127962d0f"
+   ],
+   "title": "Adjusting Diurnal Error in In-Situ Soil Moisture Measurements via Fourier Time-Filtering Using Land Surface Model Datasets",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4167",
+   "families": [
+    "f894e2aef608cf56",
+    "45963b23ef5f1904",
+    "aebf2ee3bd7f46b3",
+    "411195755a2354f9",
+    "95b048a8eca0fe74"
+   ],
+   "title": "Projecting the evolution of the Northern Patagonian Icefield until the year 2200",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4176",
+   "families": [
+    "0e46cf45fbdc6aa8",
+    "2ef0b096ddd63d2f",
+    "fe9e6d2b6286b99f",
+    "d9cec2c9be67fddd",
+    "9b59887278ac6f72",
+    "3448b703bb4c5c5d"
+   ],
+   "title": "On the non-linear response of Antarctic ice shelf surface melt to warming",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4183",
+   "families": [
+    "eaef53d9b579688e",
+    "89db7d62c249fd87",
+    "36d03f4778c9a509",
+    "084f1cadd37c14b4",
+    "f3f1b40a06b700b4",
+    "2ce2c277148ffa4b"
+   ],
+   "title": "High-purity nitrous acid (HONO) generation and quantification using broadband cavity-enhanced absorption spectroscopy (BBCEAS)",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4211",
+   "families": [
+    "582be6ba4fa2700d",
+    "26ae784d194a5760",
+    "def9d67fadf016aa",
+    "1508b697895abf03",
+    "afe487f70226859f",
+    "c10688a28512e155",
+    "98e5e98f1146d4df",
+    "26ae784d194a5760",
+    "19469c4947325225"
+   ],
+   "title": "Heavy precipitation-induced Yangtze River runoff greatly regulates heterotrophic prokaryotes production and induces P-limited growth in the northern East China Sea",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4244",
+   "families": [
+    "79b2a2e98c98f41e",
+    "6c98d3166fb67251",
+    "c1807974b9e14015",
+    "132d734dbad57f67",
+    "a5425b808d6c1a74"
+   ],
+   "title": "Testing data assimilation strategies to enhance short-range AI-based discharge forecasts",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4252",
+   "families": [
+    "2ac8129957801379",
+    "09d66e5d36c1bb4b",
+    "14bbfb46cb710ab5"
+   ],
+   "title": "Technical note: How well do evapotranspiration partitioning approaches perform in moss-covered wetlands?",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4281",
+   "families": [
+    "6f07c3efc8e70ce9",
+    "da1b4f00a396a564",
+    "ec81007f8a9941a1",
+    "a48fdf8507eb98e7"
+   ],
+   "title": "New isoprenoid GDGT index as a water mass and temperature proxy in the Southern Ocean",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4283",
+   "families": [
+    "e032840671be0bad",
+    "e90c2dd0c974a8ca"
+   ],
+   "title": "Limited influence of bedrock strength on river profiles: the dominant role of sediment dynamics",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4293",
+   "families": [
+    "cf4e39ae462a0f95",
+    "e900bde6a34737d8",
+    "e2813bdf6e981a34",
+    "601b2c2473811afe",
+    "372f7e2fd2d01ce2",
+    "00a9e4255a5b6306",
+    "4e766f099e980c1e",
+    "4b2bb5736001eba2"
+   ],
+   "title": "Analysis on Multi-Factor Synergistic Hazards Mechanism of Wet Micro-downburst: Multi-Source Data Fusion Analysis based on Passenger Ship Capsizing Accident in Qianxi Region, Guizhou on May 4 th , 2025",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4309",
+   "families": [
+    "e900bde6a34737d8",
+    "281aca1a80b52620",
+    "00a9e4255a5b6306",
+    "68fcdd78afb0c7b3",
+    "14bbfb46cb710ab5",
+    "8ece232ca0633327",
+    "01380046d1d8e216",
+    "0f31618ba0cf91b5",
+    "3abd72ec6352d608",
+    "3c44c3e1b8b78447",
+    "6a216ab8d85977e1",
+    "2f48b881ea7073f1",
+    "9756c838f33fd5f7",
+    "e29a7f31cac05abc",
+    "01380046d1d8e216",
+    "63331ed16f626450",
+    "2ac8129957801379",
+    "14bbfb46cb710ab5",
+    "0f31618ba0cf91b5",
+    "4ba739741e69e5d4",
+    "19f2c3a81600d097",
+    "eb9e5c2a708dd6c4"
+   ],
+   "title": "Measurement report: Three-year characteristics of sulfuric acid in urban Beijing and derivation of daytime sulfuric acid proxies applicable to various sites",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4326",
+   "families": [
+    "cbbb2b6494987144",
+    "11d8b484939ee21e",
+    "f27585c0348b460b",
+    "b89a79000927b1cb",
+    "76a796208b71779c",
+    "cfae1e8baa71958f"
+   ],
+   "title": "The impact of aerosol mixing state on immersion freezing: Insights from classical nucleation theory and particle-resolved simulations",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4342",
+   "families": [
+    "828660dcccb424d1",
+    "ba97881310fe0c14",
+    "779c3877766feb02",
+    "8da47f1ab3641bc3",
+    "25b27e434fc46792",
+    "6c3cc9b22380e832",
+    "193706d89759bb76"
+   ],
+   "title": "Towards a global actual evapotranspiration product for the Copernicus Land Monitoring Service",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4348",
+   "families": [
+    "00a9e4255a5b6306",
+    "14bbfb46cb710ab5",
+    "3abd72ec6352d608",
+    "3abd72ec6352d608",
+    "ea325d761f98c6b7",
+    "2ac8129957801379",
+    "cf4e39ae462a0f95"
+   ],
+   "title": "Historical and future changes and present-day uncertainties of ozone in China from CMIP6 models",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4356",
+   "families": [
+    "b20a7d254bdab4ee",
+    "2ac8129957801379",
+    "14bbfb46cb710ab5",
+    "06dec4024a1c9b78",
+    "eb9e5c2a708dd6c4"
+   ],
+   "title": "Nonlinear hydro-climatic controls on an arid-region lake: Evidence from 40 years of remote sensing",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4369",
+   "families": [
+    "f88801b5b1c58b54",
+    "a40fc5955326d100",
+    "73846a7adc6a4902",
+    "6ec8b1f0169607e8",
+    "4a11ccd7e45788ac",
+    "28a516f0a6737f6b",
+    "564d8e0fdfccafe7",
+    "1f00b979b4228d94",
+    "f19f9c1804003525",
+    "5ddb4fe2f4c18d60"
+   ],
+   "title": "Optimizing a large number of parameters in a Biogeochemical Model: A Multi-Variable BGC-Argo Data Assimilation Approach",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4376",
+   "families": [
+    "fbbbe9b27dfc4b4e",
+    "2c58b83b1c66829f",
+    "f27585c0348b460b",
+    "730a0b06ed57a3cf",
+    "c106de62b802d1e3",
+    "b26d28f46ceba151",
+    "466a7067305c8c24",
+    "76a796208b71779c",
+    "cfae1e8baa71958f"
+   ],
+   "title": "TChem-atm (v2.0.0): Scalable Performance-Portable Multiphase Atmospheric Chemistry",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4381",
+   "families": [
+    "14bbfb46cb710ab5",
+    "3abd72ec6352d608",
+    "e900bde6a34737d8",
+    "68fcdd78afb0c7b3",
+    "e48115aaa0a686f3"
+   ],
+   "title": "Retrieving Atmospheric Thermodynamic and Hydrometeor Profiles Using a Thermodynamic-Constrained Kalman Filter 1D-Var Framework Based on Ground-based Microwave Radiometer",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4393",
+   "families": [
+    "63f75c890b05405e",
+    "14bbfb46cb710ab5",
+    "5c625117b5389ff3",
+    "3c44c3e1b8b78447",
+    "337baea974b4d8c0",
+    "4ba739741e69e5d4"
+   ],
+   "title": "Explicit simulation of chemical composition, size distribution and cloud condensation nuclei of secondary organic aerosol from α-pinene ozonolysis",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4396",
+   "families": [
+    "d59d151bde68db89",
+    "1ef393f2c0772064",
+    "00a9e4255a5b6306",
+    "4a6b818707236ebc",
+    "7829dfe67fcf5431",
+    "3abd72ec6352d608"
+   ],
+   "title": "Predicting the amplitude and runup of the water waves induced by rotational cliff collapse, considering fragmentation",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4405",
+   "families": [
+    "4b1d9c2dffb7e62e",
+    "b204e28b8e4d61fb",
+    "442a1e1a81111842",
+    "4abb9fa0222beb8d"
+   ],
+   "title": "The 15 September 2022 floods in northern Marche (Central Italy): disaster analysis, case studies and mitigation strategies for geomorphological- hydraulic risk",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4412",
+   "families": [
+    "d2d26c738030e124",
+    "9d815562de59fcb9",
+    "53a899c084f11182",
+    "cc5c3649d8a50234",
+    "5fee5a0cc4fa5983",
+    "369d9080faa804a3",
+    "22c6db50ffa73ac3"
+   ],
+   "title": "Constraining the wavefield of volcano-seismic events on Mt. Etna, Italy through rotational sensor and array observations",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4428",
+   "families": [
+    "211c963a9272a140",
+    "85b84b1d3651476f",
+    "2e5311933467c02e",
+    "75d980f3888658d1",
+    "09bcc5a75751f2ed"
+   ],
+   "title": "Basic Earth Parameters from VLBI observations using Bayesian inversions in the time domain: updated insights of the Earth's interior",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4429",
+   "families": [
+    "45e9861cc3ff9d13",
+    "21886536a1ad8da4",
+    "1ecd289f903a32a0",
+    "251cebdc48e3f842",
+    "21cfbb3d62286794",
+    "cfa0a895c95b44e9"
+   ],
+   "title": "Intraseasonal modulation of Sea Surface Temperatures in the North Tropical Atlantic by African Easterly Waves",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4432",
+   "families": [
+    "a9450d6defa83ca2",
+    "089d820778a568ea",
+    "eb213cd6c3dcd1c7",
+    "8fa319f9b487d6ae",
+    "c424c24901b55eda",
+    "2be4e33aa3e21f6f",
+    "547da975cbcea755",
+    "e901914e0841b288",
+    "6f0d4623cc1c4e5e",
+    "04bae27dc0260916",
+    "1c06dbd27c4b7210",
+    "534baf31dcb2a512",
+    "5e7811b1e5a2b727"
+   ],
+   "title": "Modelling sun-induced chlorophyll fluorescence (SIF) in evergreen conifer forests with a terrestrial biosphere model",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4442",
+   "families": [
+    "dbca78f93508d115",
+    "1a815988fcdad6b8",
+    "f54523b98ed36f1d",
+    "27aa42f86a2d46c3",
+    "264d348d87736c8a"
+   ],
+   "title": "Impact of differential stress on fracture due to volume increasing hydration",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4452",
+   "families": [
+    "0a64ce10853f25cb",
+    "80c0fcbbfa9d03d8",
+    "802c038af88b8686",
+    "cf4e39ae462a0f95",
+    "1ed2b38c11c70aa0",
+    "2ac8129957801379",
+    "372f7e2fd2d01ce2",
+    "7e7ffc2a485f881e",
+    "8c13c3e88316efdb",
+    "00a9e4255a5b6306",
+    "d587914e2e167dd9"
+   ],
+   "title": "Study on the life cycle of ice crystal cloud over the Taklimakan desert using multi-source data",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4463",
+   "families": [
+    "d6dcaeadc1cc332b",
+    "0206f2eadec063e5",
+    "99d703d85a8806f3",
+    "d6270decb41236b9"
+   ],
+   "title": "Reduction of uncertainty in near-term climate forecast by combining observations and decadal predictions",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4468",
+   "families": [
+    "23876188e2ee0733",
+    "f2fdd58856e77152",
+    "ae8b2e8c3ad997ae"
+   ],
+   "title": "Drivers of the δ 18 O Changes in Indian Summer Monsoon Precipitation between the Last Glacial Maximum and Pre-industrial Period",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4476",
+   "families": [
+    "6627835f988e2c5e",
+    "bbfd6555ccc277cc",
+    "a2b0ff206611fb12",
+    "8b9b28baf5f711d6",
+    "f3e32f8eebe7816f",
+    "5cf7d7ec1cb5c221",
+    "718e1c2281e06d33",
+    "53a0d1559646fec3",
+    "66dea1fec6c6e3fa",
+    "527cc3a50a62c973",
+    "8c37f133db418627",
+    "de12636072f3f791",
+    "b62d74401ccd4cba",
+    "bb0624fd0973eb87",
+    "0a9602f1bd7787d7",
+    "533d3035e0a21c4f",
+    "8e924025a26c584a",
+    "a1a34636362a0a04",
+    "9706987d633e05a0"
+   ],
+   "title": "Response of ice sheets, sea-ice and sea level in climate stabilisation and reversibility simulations using a state-of-the-art Earth System Model",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4485",
+   "families": [
+    "14bbfb46cb710ab5",
+    "1ed2b38c11c70aa0",
+    "00a9e4255a5b6306",
+    "4de6bb4e4a6c2058",
+    "01380046d1d8e216",
+    "01a063c0525a8492",
+    "7f28c36e81730ee1",
+    "ded9c2181fd7ea46",
+    "14bbfb46cb710ab5"
+   ],
+   "title": "Weakened and Irregular Miocene Climate Response to Orbital Forcing compared to the modern day",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4489",
+   "families": [
+    "89e1a2056ce2be19",
+    "172d6c8eab12bbb3",
+    "ca573f1dbacbd9a7",
+    "8996d2fb2a1ad0ae",
+    "1aa42de957aa4c52",
+    "98874443d23f1191",
+    "d251835de0d6c81c"
+   ],
+   "title": "Imprint of eutrophication on methane-cycling microbes in freshwater sediment",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4490",
+   "families": [
+    "3abd72ec6352d608",
+    "542f099b0f7f92f5",
+    "ca46a3f7dabfcc47",
+    "cc0b798af77983e0",
+    "65ad28ffa140fbf8",
+    "bb8a91c22f6be07a"
+   ],
+   "title": "High resolution quantification of SO 2 emissions over India based on TROPOMI observations",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4492",
+   "families": [
+    "69c47e3573ab2c61",
+    "71542ad64f811627",
+    "a2f6279e15a9f1d3",
+    "fa881abf4b4d8eb1",
+    "1ca080a338cb7db4",
+    "cd85a4fcef1a98c0",
+    "5c625117b5389ff3",
+    "c7de13d2bdd1dcc9",
+    "7e50c855da9c9de5",
+    "57b605323b39690f"
+   ],
+   "title": "Strong springtime increase of ice-nucleating particle concentration in the Rocky Mountains",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4495",
+   "families": [
+    "b824872d196b9cec",
+    "5b92408a0fd2f977",
+    "9f3a83b9cd19c4b5"
+   ],
+   "title": "Driving Mechanisms for Subsiding Shells in Simulations of Deep Moist Convection",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4499",
+   "families": [
+    "8434782c9503bf52",
+    "9862492632e9eb9c",
+    "ccf54874c87e3cfc",
+    "8587ec71c18413d0",
+    "fb86d1128a27b240",
+    "fc11d4ae1259e219",
+    "7faabe854be71def"
+   ],
+   "title": "The State of Diversity, Equity, and Inclusion in the Cloud Physics Community",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4503",
+   "families": [
+    "1ed2b38c11c70aa0",
+    "976aa60b6856f29e",
+    "8693873cd8f8a2d9",
+    "80c0fcbbfa9d03d8",
+    "127b41a9b79d7623",
+    "d0c72fa36b36d47f",
+    "d39d350b3835c7dd"
+   ],
+   "title": "Leveraging JEDI for Atmospheric Composition: A unified framework for evaluating observations and model forecasts",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4505",
+   "families": [
+    "27756f050e14a1cb",
+    "85d94527bb9ded67"
+   ],
+   "title": "Assessing the impact of meteorological forcing and its uncertainty on snow modeling and reanalysis",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4512",
+   "families": [
+    "0ecca35df7fca8f2",
+    "1e43598854c9a83e"
+   ],
+   "title": "On the Weather Impact of Contrails: New Insights from Coupled ICON–CoCiP Simulations",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4517",
+   "families": [
+    "b6304d288b6eee8a",
+    "a1362d1620ccc3f1",
+    "8b946ab6b62e3a3c",
+    "67e720807780d0ff"
+   ],
+   "title": "Snow microphysical processes in orographic turbulence revealed by cloud radar and in situ snowfall camera observations",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4526",
+   "families": [
+    "5907919554b63764",
+    "5878199439fd644f",
+    "61fbd0ff685384af",
+    "6d955759a150a393",
+    "1c4408abe8dcc47f"
+   ],
+   "title": "Soil moisture droughts in Belgium during 2011–2020 were the worst in five decades",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4530",
+   "families": [
+    "d48e29053f13265c",
+    "c174a43658f84b0a",
+    "f78b392c1fa13148",
+    "975ca8a6e1db0996",
+    "f2e8098de1f9b8aa"
+   ],
+   "title": "Parameterization of the Subsolar Standoff Distance of Earth's Magnetopause based on Results from Machine Learning",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4552",
+   "families": [
+    "dd4566bb1ac02a30",
+    "a8b1fc83cb92ad90",
+    "2a971953cb93a5c8",
+    "7d8b9cb728dd8eec",
+    "93c97885a8202ae1",
+    "0ad081759c63452e",
+    "6c1ff09db3a73dc4",
+    "92aad48e487f3b94",
+    "3766edcd3dd39cc0",
+    "f30fc0e061eba665",
+    "c1f5eb41c6d9a740",
+    "20fe165fc822b525",
+    "c8711d542164f690",
+    "50928938830ae591"
+   ],
+   "title": "Towards routine shipborne measurements of columnar CO 2 , CH 4 , CO, and NO 2 : a case study for tracking regional-scale emission patterns",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4555",
+   "families": [
+    "dc4711f2b0c6a602",
+    "81b726f880cce963",
+    "d9f2b52f9db59a18",
+    "1a9a4d795047fd0f"
+   ],
+   "title": "Evaluating ocean alkalinity enhancement for carbon dioxide removal: evidence from a one-year saltmarsh field experiment",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4556",
+   "families": [
+    "406c1882dedf0424"
+   ],
+   "title": "Thermodynamic Concepts used in Physical Oceanography",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4559",
+   "families": [
+    "9de5e3c1b9695c7e",
+    "73ebe3aa41893ad0",
+    "1825499a043be3a8",
+    "b3d5a520c56a0e15",
+    "4003778668c4c536",
+    "61a259d387fd4480",
+    "964b4b1e75b77b7e",
+    "b66abc0628eaab96"
+   ],
+   "title": "Spatial Influence of Fault-Related Stress Perturbations in Northern Switzerland",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4581",
+   "families": [
+    "284e78d00d8f491a",
+    "93722a04fa35a4da",
+    "3cd3df2f035ce1fb",
+    "af1dd0ad7e7aaf61",
+    "f4a062147da192c4",
+    "2b8df31ac3e8d630",
+    "0dfa3fc08ed4be02",
+    "2c3827a002d7a48c",
+    "cd2ebef05f891e96",
+    "8b67bd7363d7de89",
+    "52610e3505010dec",
+    "905537c642509ecd",
+    "86854595704d89e1"
+   ],
+   "title": "Quiet New Particle Formation is a significant aerosol source in the Amazon boundary layer",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4584",
+   "families": [
+    "555dd6bfa3cb151a",
+    "aa8329a595beffb7",
+    "8d8d347398baccbc",
+    "ba482c6507785d7b",
+    "411eb57dd4655ee7",
+    "b52084818af8234b",
+    "1720b5bf165cebe2",
+    "0f9c00b3f38f964e",
+    "5d6d8c97b5d097c0",
+    "211c963a9272a140",
+    "50c0152c2952082a",
+    "59a0838c05543ca7",
+    "e61799194522fe78",
+    "34e19fceda7f034c",
+    "ec47860233d36cad",
+    "59a0838c05543ca7",
+    "394d5644f5067c87",
+    "1720b5bf165cebe2",
+    "fc7d0ab22e32a5df",
+    "4b594e4946346f7c",
+    "e1eaf451ed83afd4",
+    "2ac8129957801379",
+    "3a0376ecbf52163c",
+    "540cb2d1a1eaef2c",
+    "af1dd0ad7e7aaf61",
+    "91990c76d5ba3962",
+    "777addbc9f618b13"
+   ],
+   "title": "Transported African Dust in the Lower Marine Atmospheric Boundary Layer is Internally Mixed with Sea Salt Contributing to Increased Hygroscopicity and a Lower Lidar Depolarization Ratio",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4664",
+   "families": [
+    "3abd72ec6352d608",
+    "2ac8129957801379",
+    "1508b697895abf03",
+    "211c963a9272a140",
+    "2ac8129957801379"
+   ],
+   "title": "PAMS-Constrained Top-Down Calibration of VOC-Speciated CMAQ Simulations",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4686",
+   "families": [
+    "b0564d3ef8a628b4",
+    "5d1c38eceddf6cd9",
+    "5ed127cacb33b42d",
+    "ebf5a34336b4a3ec",
+    "ce887ad3376643f9",
+    "dfd83c1271763433"
+   ],
+   "title": "European summer precipitation",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4693",
+   "families": [
+    "ac76f497ff82b79b",
+    "316bee053cdd0116",
+    "f535c194638883a5",
+    "829f03a1ff27a3ee"
+   ],
+   "title": "Spatiotemporal assessment of landslide risk over large areas: A case study of the Valencian Community (1950–2021)",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4698",
+   "families": [
+    "ed44677583d8b910",
+    "b115ed489ac91c95",
+    "78e1b15e2f4c30e2"
+   ],
+   "title": "Structural joint modeling of magnetotelluric data and Rayleigh wave dispersion curves using Pareto-based particle swarm optimization: An example to delineate the crustal structure of the southeastern part of the Biga Peninsula in western Anatolia",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4718",
+   "families": [
+    "7a765f7898b39cee",
+    "c4ed9a5c3798260e"
+   ],
+   "title": "Seasonal impact of submesoscale eddies on the ocean heat budget near the sea ice edge",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/egusphere-2025-4736",
+   "families": [
+    "68f7319fe611dbdb",
+    "845e0ccd8fca5e70",
+    "20a5070c36b7d16e"
+   ],
+   "title": "Stabilizing feedbacks allow for multiple states of the Greenland Ice Sheet in a fully coupled Earth System Model",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/essd-2025-386",
+   "families": [
+    "eb9e5c2a708dd6c4",
+    "8ece232ca0633327",
+    "14bbfb46cb710ab5",
+    "433a3edcb8a0cd65"
+   ],
+   "title": "The First Road Surface Type Dataset for 50 African Countries and Regions",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/essd-2025-419",
+   "families": [
+    "14bbfb46cb710ab5",
+    "eb9e5c2a708dd6c4",
+    "3c44c3e1b8b78447",
+    "00a9e4255a5b6306",
+    "9c2f138690fca489",
+    "14bbfb46cb710ab5",
+    "1f6fa6f69d185e60",
+    "225ed6562f6887b1",
+    "00a9e4255a5b6306",
+    "00a9e4255a5b6306"
+   ],
+   "title": "A 1 km Hourly High-Resolution 3D Wind Field Dataset over the Yangtze River Delta Incorporating Dynamical Downscaling, Observational Assimilation, and Land Use Updates",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/essd-2025-448",
+   "families": [
+    "1299adb45549d44c",
+    "55e910d3b94bf159",
+    "2e64269047dc73bd",
+    "1ab6d0b39399e6a2",
+    "30976a5ccddf88fa",
+    "913593001dc5e13e",
+    "246691824640ecf8",
+    "deaeece9aa27c9d6"
+   ],
+   "title": "A new magnetic anomaly map for Greenland based on a combination of equivalent source modeling and spherical harmonic expansion",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/sp-2025-18",
+   "families": [
+    "0331bd66f143b3f2",
+    "b5f491c47d7dc191",
+    "7d647bd5381f4ab7",
+    "0ec8b6945bd00509",
+    "c3200d4f765b3507",
+    "f5cb507eb4a23093"
+   ],
+   "title": "Freshening of the Barents Sea during the recent decade and its impact on the outflow of dense waters",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/sp-2025-2",
+   "families": [
+    "39ceb7adafb04754",
+    "c74010bb1be25d37",
+    "59e32c40c6c5f969",
+    "e4d4dc9534b89a0a",
+    "4249d3d6fb91f4a3",
+    "39142efdd1c1f5e3",
+    "6b23787f46eed544",
+    "c58a59c814a61ac5"
+   ],
+   "title": "Decadal variability in the Eastern and Western Mediterranean sea level trends",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/sp-2025-6",
+   "families": [
+    "00211591ce366b87",
+    "83ac1f97ca072a0f",
+    "ab4cc331cbebc071",
+    "bbb73e0d982089de",
+    "65fa568dbbc05b13",
+    "e0bc886e7d1ea156",
+    "8376820642ffe725",
+    "4c617e204d9c1bf3",
+    "39142efdd1c1f5e3",
+    "ed6e901d48664f0d",
+    "6b23787f46eed544"
+   ],
+   "title": "Establishing a Monitoring Approach for Marine Heatwaves in the Black and Mediterranean Seas",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/sp-2025-7",
+   "families": [
+    "11b5ce6cb6f9ecb7",
+    "4dca67bfb1b90d7f",
+    "f562d47db8330e7f",
+    "dacab4d2b548dd6e",
+    "2902f1d41f80b941",
+    "21d8edc0fc770de9"
+   ],
+   "title": "Long term trends and variability of the mixed layer depth in the Baltic Sea",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/sp-2025-8",
+   "families": [
+    "11b5ce6cb6f9ecb7",
+    "f562d47db8330e7f",
+    "91e48865387da881",
+    "dacab4d2b548dd6e",
+    "d9b928313f612717",
+    "7e11784e95054d1e",
+    "37a680133bd09342",
+    "21d8edc0fc770de9",
+    "b4f1e8697305cf28",
+    "d00834dcd115ef34",
+    "9af72a916d03c627"
+   ],
+   "title": "Metocean study for the planning of the FSRU terminal: a case study at the Estonian coast of the Gulf of Finland",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/wes-2025-162",
+   "families": [
+    "6fa3d5da614cd5b6",
+    "b391de72d9ed1b73",
+    "12479742db9a1808",
+    "cc2ed1c0beb71242",
+    "5e45c8f7e35dbedf"
+   ],
+   "title": "Model sensitivity across scales: a case study of simulating an offshore low-level jet",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/wes-2025-167",
+   "families": [
+    "c6d6c0b4e927e626",
+    "ca69699882a2f526",
+    "04db248bd13040d5",
+    "3abd72ec6352d608",
+    "a1b1374b3ba4a785",
+    "eb9e5c2a708dd6c4",
+    "05ad62a22ae8bdfa",
+    "404d5840440d5daa",
+    "6027937741c38b5c",
+    "1a3e669a811dd0d5",
+    "8c827276508c2197",
+    "b3c4842d95a961ba",
+    "aaa5eae5d8980cda"
+   ],
+   "title": "Performance of reanalysis and mesoscale models for wind resource assessment off the coast of Hawaii",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/wes-2025-168",
+   "families": [
+    "9fb146c542ab8a5e",
+    "0b9ff13580ff61a3",
+    "f371863057c72c95",
+    "3f8d40ad6a1d0038",
+    "00a9e4255a5b6306",
+    "dd6b079f455bea52",
+    "b1ed6d99814162a3",
+    "7c8045a66fcb89d3",
+    "ab485355d3a217f7",
+    "976e761dab368049",
+    "e900bde6a34737d8",
+    "1ad41d898ec8ea26",
+    "7f314df9ac6502db",
+    "3c26b9df5670a784",
+    "f6a4f6b859ff76db",
+    "789bdc2ff39ecd43",
+    "bb7aa507ee307613",
+    "8c45bd40e13a820c",
+    "8c981f6306a145c8",
+    "bd8fa67ee09bcc6e",
+    "97db33dde4508189",
+    "ccf54874c87e3cfc",
+    "f7694c1b786a6fa6",
+    "63891ae740856864",
+    "40cf72f12c5f5ef2"
+   ],
+   "title": "Condition monitoring of wind turbine drivetrains: State-of-the-art technologies, recent trends, and future outlook",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/wes-2025-173",
+   "families": [
+    "98b60d181c19ade4",
+    "aefc8e8ddc71e74f",
+    "94f890d46fa1198e",
+    "b7b23ad6a05be572"
+   ],
+   "title": "A machine learning based approach for better prediction of fatigue life of offshore wind turbine foundations using smaller datasizes",
+   "year": 2025
+  },
+  {
+   "doi": "10.5194/wes-2025-174",
+   "families": [
+    "64bbcc8fe0b439eb",
+    "14eb256fea469041",
+    "f6cddac08931f577",
+    "34d2a310885595d8"
+   ],
+   "title": "Analyzing the Impact of Aeroelastic Model Fidelity on Control-Co Design Optimization of Floating Offshore Wind Turbines",
+   "year": 2025
+  }
+ ]
+}
