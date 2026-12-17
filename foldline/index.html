@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Foldline — pocket zine studio</title>
+<style>
+*{box-sizing:border-box} :root{--ink:#162e50;--rust:#b03817;--paper:#fffdf5;--edge:#c6ccca;--desk:#e5e8e3}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 "Segoe UI",Arial,sans-serif}
+header,.row,nav,.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{padding:14px 3.2vw;border-bottom:1px solid var(--edge)}
+h1{font: bold 31px Georgia,serif;letter-spacing:-1.6px;margin:0;display:flex;align-items:center;gap:9px}
+h2{font: 28px Georgia,serif;letter-spacing:-.6px;margin:6px 0 14px}
+button,input,textarea,select{font:inherit;color:inherit}button,select{cursor:pointer;font-size:14px;font-weight:600;background:var(--paper);border:1px solid var(--edge);padding:9px 15px;border-radius:5px}
+button:hover,select:hover{border-color:var(--ink);background:#eef0ec}button:active{transform:translateY(1px)}button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid #ce5329;outline-offset:3px}
+.primary,.active,.primary:hover{background:var(--ink);color:white;border-color:var(--ink)}
+.primary:hover{background:#2d486b}#print{background:var(--rust);border-color:var(--rust);color:white}
+#field{padding:30px clamp(20px,2.7vw,48px);border-right:1px solid var(--edge)}
+main{display:grid;grid-template-columns:minmax(325px,30%) 1fr;min-height:calc(100vh - 76px)}
+.workspace{background-color:var(--desk);background-image:radial-gradient(#c9ceca 0.8px,transparent 0.8px);background-size:14px 14px;padding:24px 4vw;min-width:0;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.bar,.legend,#proof{width:min(100%,105vh,1000px)}
+small,.caps{font: bold 11px/1.5 Consolas,"Courier New",monospace;text-transform:uppercase;letter-spacing:1.25px}
+#saved{font-size:12px;color:#45604c}label{display:block;font-size:13px;font-weight:600;margin:17px 0 6px}
+input[type=text],textarea{display:block;padding:10px 12px;border:1px solid #b3bdbd;border-radius:5px;width:100%;background:white}
+textarea{resize:vertical;min-height:100px;line-height:1.45}#pages{display:grid;grid-template-columns:repeat(8,1fr);gap:4px}
+#pages button{padding:7px 0;font:600 14px Consolas,monospace;border-radius:3px}#pages .active{border-color:var(--ink);background:var(--ink);color:white}
+#swatches{display:flex;gap:8px}#swatches button{width:28px;height:28px;border-radius:50%;padding:0;box-shadow:0 0 0 2px var(--paper);border:1px solid #0002}
+#swatches button[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:2px}
+#proof{position:relative;isolation:isolate;margin:19px auto;box-shadow:0 20px 44px #2231271a,0 3px 6px #172e501c;background:white}
+#proof svg{display:block;width:100%;height:auto}#proof button{position:absolute;width:25%;height:50%;border:none;background:none;border-radius:0}
+#proof button:hover,#proof button:focus-visible{background:#162e5010;outline:2px solid var(--ink);outline-offset:-3px}
+#proof button[aria-pressed=true]{box-shadow:inset 0 0 0 3px #db522b}
+#proof.single{max-width:min(45vh,92%)}#proof.single button{display:none}
+.group{display:flex;align-items:center}.group button{border-radius:0}.group button:first-child{border-radius:5px 0 0 5px}.group button+button{border-left:0;border-radius:0 5px 5px 0}
+.legend{font-size:13px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}.legend span{display:inline-flex;align-items:center;gap:7px}
+.fold,.cut{width:27px;border-top:2px dashed var(--ink)}.cut{border-top:2px solid var(--rust)}
+#status{font-size:13px;margin:10px 0;color:#42604c;min-height:20px}#status.err{color:var(--rust);font-weight:bold}
+.line{border-top:1px solid var(--edge);margin:20px 0}
+.muted{font-size:13px;color:#4a5f74}dialog{color:var(--ink);padding:27px;max-width:min(91vw,525px);background:var(--paper);border:1px solid var(--edge);border-radius:6px}
+dialog::backdrop{background:#12213a85}li{padding:6px 0}ol{padding-left:20px}.mini{font-size:13px;padding:6px 10px}
+#out{display:none}
+@media(max-width:920px){main{grid-template-columns:308px 1fr}.workspace{padding:24px 2vw}.bar{justify-content:center}#field{padding:22px 19px}}
+@media(max-width:740px){header{gap:9px;padding:12px 16px}h1{font-size:24px}header button{font-size:13px;padding:7px 10px}nav{gap:5px}main{display:flex;flex-direction:column}#field{order:2;padding-top:18px}.workspace{padding:16px}.legend{font-size:12px}.legend span:last-child{display:none}.bar{justify-content:space-between}.bar button,.bar select{font-size:12px;padding:7px 9px}#proof{margin:14px 0}#proof.single{max-width:42vw}#saved{display:none}}
+@media print{body{margin:0;padding:0}body>:not(#out){display:none!important}#out,#out svg{display:block;width:100%;height:auto;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style>
+<style id="size"></style>
+<header><h1><svg width="34" height="31" viewBox="0 0 34 31" aria-hidden="true"><path d="M1 8 12 2 22 8 33 2V23L22 29 12 23 1 29Z" fill="#162e50"/><path d="M12 2V23L22 29V8Z" fill="#d54c27"/><path d="M1 18L12 12 22 18 33 12" fill="none" stroke="#fffdf5" stroke-width="1.5" stroke-dasharray="3 2"/></svg>Foldline</h1><nav><span id="saved" role="status"></span><button id="how">How to fold</button><button id="svg">Save sheet</button><button id="print">Print zine</button></nav></header>
+<main>
+<section id="field" aria-label="Page editor">
+<div class="row"><small>Page editor</small><button class="mini" id="clear">New booklet</button></div>
+<h2 id="title"></h2><div id="pages" aria-label="Choose a page"></div>
+<label for="head">Heading</label><input id="head" type="text" maxlength="65">
+<div class="row"><label for="body">Page text</label><span id="count" class="muted"></span></div>
+<textarea id="body" rows="4" maxlength="340"></textarea>
+<div id="status" role="status"></div>
+<div class="row"><span class="caps">Illustration</span><select id="art" aria-label="Illustration"><option value="sun">Horizon</option><option value="wave">Ripples</option><option value="star">Compass</option><option value="gate">Archway</option><option value="none">Text only</option></select></div>
+<div class="line"></div><div class="row"><span class="caps">Ink pair</span><div id="swatches"></div></div>
+<div class="line"></div><div class="row"><button class="mini" id="load">Open draft</button><button class="mini" id="save">Save draft</button><button class="mini" id="demo">Example</button></div>
+<input id="file" hidden type="file" accept=".json">
+<p class="muted">Your writing stays in this browser. Save a draft to keep an editable copy.</p>
+</section>
+<section class="workspace" aria-label="Print preview">
+<div class="bar"><div class="group"><button id="sheet" class="active" aria-pressed="true">Print sheet</button><button id="page" aria-pressed="false">Read page</button></div>
+<select id="paper" aria-label="Paper size"><option value="A4">A4 · 297 × 210 mm</option><option value="Letter">Letter · 11 × 8.5 in</option></select></div>
+<div id="proof"></div>
+<div class="legend"><span><i class="fold"></i>Fold</span><span><i class="cut"></i>Cut only here</span><span>Choose any panel to edit</span></div>
+</section></main><div id="out"></div>
+<dialog id="help"><h2>Eight pages, one cut</h2><ol>
+<li>Print single-sided in landscape on the chosen paper. Use 100% scale, no margins or headers. If your printer clips the edges, center the sheet and use “Fit”.</li>
+<li>Crease the sheet in half lengthwise, unfold, then fold across its width into four equal columns. Open flat.</li>
+<li>Cut just the solid center line between the first and last vertical creases. Both ends stay attached.</li>
+<li>Fold lengthwise with ink facing out. Push the short ends together until the slit opens into a diamond, then a cross.</li>
+<li>Bring the covers around the other leaves. Start at page 1, with page 8 on the back.</li></ol>
+<form method="dialog"><button class="primary">Back to my zine</button></form></dialog>
+<script src="press.js"></script><script src="desk.js"></script></html>
