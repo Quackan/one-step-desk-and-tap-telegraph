@@ -1,0 +1,26 @@
+{
+  "all": {
+    "papers": 400,
+    "covered": 394,
+    "uncovered": 6,
+    "percent": 98.5,
+    "meets_20_percent": true,
+    "reports": 965
+  },
+  "2542-4653": {
+    "papers": 380,
+    "covered": 376,
+    "uncovered": 4,
+    "percent": 98.947,
+    "meets_20_percent": true,
+    "reports": 928
+  },
+  "2590-1990": {
+    "papers": 20,
+    "covered": 18,
+    "uncovered": 2,
+    "percent": 90.0,
+    "meets_20_percent": true,
+    "reports": 37
+  }
+}

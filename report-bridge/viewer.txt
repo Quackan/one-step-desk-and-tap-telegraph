@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Report Bridge · Peer review index</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.55 system-ui,sans-serif;color:#113d37;background:#f5f6ef;margin:0}
+main{width:min(990px,92%);margin:auto;padding:5vh 0}header{padding-bottom:26px;border-bottom:2px solid}
+small{font-weight:700;letter-spacing:2px;font-size:12px;text-transform:uppercase}
+h1{letter-spacing:-.04em;font:normal clamp(44px,7vw,78px)/1 Georgia,serif;margin:17px 0}
+p{margin:9px 0;color:#3f5950}label{font-weight:650}
+input,select,button{border:1px solid #94a59d;padding:12px 14px;background:#fff;font:inherit;border-radius:4px;color:inherit;max-width:100%}
+input{flex:1;min-width:180px}button{background:#144c42;color:#fff;cursor:pointer}button:disabled{opacity:.45}
+section,footer{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0;align-items:center}footer{justify-content:space-between}
+article{background:white;display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:19px;border-bottom:1px solid #d4ddd3;overflow-wrap:anywhere}
+article>a{font-weight:650}a{color:#155953;text-underline-offset:3px}aside a{color:#25647b;display:block}
+output{margin:16px 0;display:block;font-size:15px}strong{color:#99460d}#note{font-size:14px}h2{margin:24px 0 5px;font-size:18px}
+@media(max-width:630px){article{grid-template-columns:1fr;gap:4px}aside{padding-left:12px;border-left:3px solid #e5bf65}}
+</style>
+<main>
+<header><small>Quackan &nbsp; / &nbsp; Editorial tools</small>
+<h1>Report Bridge</h1>
+<p id="statement"></p></header>
+<h2><label for="q">Look up a paper or review DOI</label></h2>
+<section><input id="q" type="search" placeholder="Enter a DOI or part of one">
+<select aria-label="Journal ISSN" id="journal"><option value="">All journals</option></select>
+<select id="state" aria-label="Coverage"><option value="">All papers</option><option value="yes">Linked</option><option value="no">Needs review</option></select></section>
+<output id="status" aria-live="polite"></output><div id="results"></div>
+<footer><button id="prev">← Previous</button><span id="count"></span><button id="next">Next →</button></footer>
+<p id="note">Left column shows the article. The right lists all verified report DOIs for that paper. A missing link calls for a metadata check. It does not prove a paper went unreviewed. Searches run locally. Opening a DOI uses the internet.</p>
+</main>
+<script>
+const data=/*CORPUS*/, by=id=>document.getElementById(id), pageSize=12;
+let page=0;
+const link=doi=>{let a=document.createElement('a');a.href='https://doi.org/'+doi;a.textContent=doi;a.target='_blank';a.rel='noopener noreferrer';return a};
+for(const issn of new Set(data.map(row=>row[1])))by('journal').add(new Option('ISSN '+issn,issn));
+by('statement').textContent=data.filter(r=>r[2].length).length+' of '+data.length+' papers have reciprocal review links. '+data.reduce((n,r)=>n+r[2].length,0)+' reports verified.';
+function draw(){
+ const key=by('q').value.trim().toLowerCase().replace(/^https?:\/\/doi\.org\//,'');
+ const state=by('state').value,journal=by('journal').value;
+ const matches=data.filter(([p,s,rs])=>(!journal||s===journal)&&(!state||(rs.length?'yes':'no')===state)&&[p,...rs].some(d=>d.includes(key)));
+ const root=by('results');root.replaceChildren();
+ by('status').textContent=matches.length+' papers in view · '+matches.reduce((n,r)=>n+r[2].length,0)+' linked reports';
+ for(const [p,s,rs] of matches.slice(page*pageSize,(page+1)*pageSize)){
+  const row=document.createElement('article'),right=document.createElement('aside');
+  row.append(link(p),right);rs.forEach(d=>right.append(link(d)));
+  if(!rs.length){let call=document.createElement('strong');call.textContent='Check editorial records';right.append(call)}
+  root.append(row);
+ }
+ by('prev').disabled=page===0;by('next').disabled=(page+1)*pageSize>=matches.length;
+ by('count').textContent=matches.length?'Page '+(page+1)+' of '+Math.ceil(matches.length/pageSize):'No match';
+}
+for(const id of ['q','journal','state'])by(id).oninput=()=>{page=0;draw()};
+for(const [id,move] of [['prev',-1],['next',1]])by(id).onclick=()=>{page+=move;draw();by('status').scrollIntoView()};
+draw();
+</script></html>
