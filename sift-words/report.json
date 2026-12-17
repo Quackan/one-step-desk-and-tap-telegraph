@@ -1,0 +1,76 @@
+{
+  "arxiv_calibration_originals": 2031,
+  "cutoff": 0.542532,
+  "features": 3655,
+  "fresh": {
+    "spinbot": {
+      "FN": 16,
+      "FNR": 0.00543,
+      "FP": 19,
+      "FPR": 0.01156,
+      "TN": 1624,
+      "TP": 2928,
+      "original": 1643,
+      "recall": 0.99457,
+      "rewritten": 2944
+    },
+    "spinnerchief": {
+      "FN": 2720,
+      "FNR": 0.97807,
+      "FP": 24,
+      "FPR": 0.01424,
+      "TN": 1661,
+      "TP": 61,
+      "original": 1685,
+      "recall": 0.02193,
+      "rewritten": 2781
+    }
+  },
+  "spinbot": {
+    "FN": 38,
+    "FNR": 0.00808,
+    "FP": 56,
+    "FPR": 0.01731,
+    "TN": 3179,
+    "TP": 4666,
+    "original": 3235,
+    "recall": 0.99192,
+    "rewritten": 4704
+  },
+  "spinbot_wiki_pilot": {
+    "FN": 0,
+    "FNR": 0.0,
+    "FP": 830,
+    "FPR": 0.25657,
+    "TN": 2405,
+    "TP": 4704,
+    "original": 3235,
+    "recall": 1.0,
+    "rewritten": 4704
+  },
+  "spinnerchief": {
+    "FN": 4481,
+    "FNR": 0.97625,
+    "FP": 62,
+    "FPR": 0.01252,
+    "TN": 4892,
+    "TP": 109,
+    "original": 4954,
+    "recall": 0.02375,
+    "rewritten": 4590
+  },
+  "spinnerchief_wiki_pilot": {
+    "FN": 3316,
+    "FNR": 0.72244,
+    "FP": 1273,
+    "FPR": 0.25696,
+    "TN": 3681,
+    "TP": 1274,
+    "original": 4954,
+    "recall": 0.27756,
+    "rewritten": 4590
+  },
+  "train": 16436,
+  "wiki_calibration_originals": 2124,
+  "wiki_pilot_threshold": -0.750651
+}
