@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Null Shelf · Research index</title>
+<style>
+*{box-sizing:border-box}body{background:#f8f6ef;color:#133830;margin:4vw auto;width:min(94vw,980px);font:17px/1.5 system-ui}
+header{border-top:5px solid;padding-top:1em}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.05}
+h1{font-size:clamp(48px,8vw,98px);letter-spacing:-.05em;margin:.25em 0}h2{margin:.6em 0;font-size:27px}
+header p{max-width:680px}small{color:#7c401f;font-weight:650}a{color:#005c55;overflow-wrap:anywhere}
+form{display:flex;gap:1rem;flex-wrap:wrap;background:#123a33;color:white;padding:1rem;margin:1.5em 0 .5em}
+label{flex:1 1 220px}input,select{font:inherit;padding:.55em;width:100%;border:1px solid #aec8bd;background:white;color:#133830}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(315px,100%),1fr));gap:1rem;margin-top:1rem}
+article{padding:1.3em;background:#fff;border-top:2px solid #246454;overflow-wrap:anywhere}
+article p{font-size:15px;color:#394d49}output{font-variant-numeric:tabular-nums}details{margin:1rem 0}summary{cursor:pointer;font-weight:bold}
+</style><header><small>QUACKAN &nbsp; / &nbsp; OPEN RESEARCH INDEX</small>
+<h1>Null Shelf</h1><p>Find reported negative and null findings across four fields. Each card leads to a published Zenodo record. Some link to supporting data or code. A lack of evidence does not establish that an effect is absent.</p>
+<details><summary>Register a finding</summary><p>Describe the question, population, outcome, estimate, uncertainty and limitations. Include a precise finding in your title. Check disclosure rights before sharing any data. Use <a href="https://help.zenodo.org/docs/get-started/quickstart/">Zenodo’s deposit workflow</a> to obtain a DOI on publication. Then run the local registry importer described in the README. It checks your version DOI and DataCite metadata before local review. Local additions stay on your device.</p></details></header>
+<form onsubmit="return false"><label>Search titles, topics or DOI<input type="search" id="q" placeholder="e.g. coyote"></label><label>Field<select id="f"><option value="">All fields</option><option value="A">Astronomy</option><option value="E">Ecology</option><option value="G">Earth and environment</option><option value="H">Human behavior</option></select></label></form>
+<output aria-live="polite" id="count"></output><main><!--cards--></main>
+<script>
+const search=document.querySelector('#q'),field=document.querySelector('#f'),cards=[...document.querySelectorAll('article')];
+function update(){
+ let visible=0;
+ for(const c of cards){
+ c.hidden=(field.value!=='' && c.dataset.field!==field.value)||!c.textContent.toLowerCase().includes(search.value.trim().toLowerCase());
+ if(!c.hidden)visible++;
+ }
+ document.querySelector('#count').textContent=visible+' of '+cards.length+' records';
+}
+search.oninput=field.onchange=update;update();
+</script></html>

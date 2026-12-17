@@ -1,0 +1,48 @@
+10.5281/zenodo.1313703 H Cycling performance after stimulation
+10.5281/zenodo.3565463 H Workplace climate and satisfaction
+10.5281/zenodo.3593746 H Age and mobile payments
+10.5281/zenodo.3630877 E Mate choice in island birds
+10.5281/zenodo.3704938 E Nectar competition and bee foraging
+10.5281/zenodo.4018225 H Urban experience of nature
+10.5281/zenodo.4686757 E Winter survival of ant colonies
+10.5281/zenodo.4719481 E Long range insect signals
+10.5281/zenodo.5358394 H Temperature extremes and historical conflict
+10.5281/zenodo.5496240 G Lake bloom intensity
+10.5281/zenodo.5526348 E Recruitment in cooperative hunting
+10.5281/zenodo.5558770 H Motivation in virtual training
+10.5281/zenodo.4708174 E Plant breeding and frog diversification
+10.5281/zenodo.6385664 E Paternal care in rayaditos
+10.5281/zenodo.6504621 E Dietary specialization of bees
+10.5281/zenodo.6954441 E Salinity and thermal tolerance in fish
+10.5281/zenodo.7048650 E Urban filtering of solitary pollinators
+10.5281/zenodo.7154170 E Acoustic disturbance and mussel clearance
+10.5281/zenodo.7388842 E Maternal care in earwigs
+10.5281/zenodo.7767352 E Site selection in flies
+10.5281/zenodo.7649989 E Winter survival in bumblebees
+10.5281/zenodo.8225958 E Local adaptation of duckweed
+10.5281/zenodo.8265507 G Drought propagation across regions
+10.5281/zenodo.8339133 A Atmospheric signatures of HD 209458b
+10.5281/zenodo.10990194 H Luminance and attention
+10.5281/zenodo.10865968 E Mammal ranges and feeding
+10.5281/zenodo.11262783 G Mining and forest loss
+10.5281/zenodo.12796052 A Evaporation in young planets
+10.5281/zenodo.12786318 E Tropical bird population growth
+10.5281/zenodo.13765962 E Spider coloration and range
+10.5281/zenodo.13912786 E Carcass availability and coyote abundance
+10.5281/zenodo.13830992 E Bee learning and plant pollination
+10.5281/zenodo.13761078 E Insect coloration and water loss
+10.5281/zenodo.14052925 H Color discrimination and language
+10.5281/zenodo.14177006 G Global soil carbon
+10.5281/zenodo.13971504 E Plasticity and species interactions
+10.5281/zenodo.14561153 E Note order in bird calls
+10.5281/zenodo.14772376 E Spider mating tactics
+10.5281/zenodo.14811583 H Gender bias in abstract evaluation
+10.5281/zenodo.14907921 E Nestling condition in grassland birds
+10.5281/zenodo.15789126 E Soil communities and earthworms
+10.5281/zenodo.16890817 A LIGO modulation search
+10.5281/zenodo.16942291 G Fire plumes and atmospheric chemistry
+10.5281/zenodo.17317532 A Microwave background testing
+10.5281/zenodo.17561008 A Temporal variation in Hubble measurements
+10.5281/zenodo.17699673 E Decoy flowers and bee choice
+10.5281/zenodo.17875049 E Elevation and hoverfly morphology
+10.5281/zenodo.17932298 A Atmosphere on LHS 1140 c
