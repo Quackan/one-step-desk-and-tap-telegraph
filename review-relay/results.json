@@ -1,0 +1,563 @@
+{
+  "2015": {
+    "reviewers": 201,
+    "papers": 613,
+    "yes": 1257,
+    "shuffled_greedy_two_seats": {
+      "minimum": 25,
+      "median": 32.5,
+      "maximum": 39
+    },
+    "explicit_conflicts": null,
+    "by_capacity": {
+      "1": {
+        "greedy": {
+          "papers": 613,
+          "two": 6,
+          "one": 168,
+          "zero": 439,
+          "seats": 180,
+          "distinct_reviewers": 180,
+          "max_load": 1
+        },
+        "scarce": {
+          "papers": 613,
+          "two": 2,
+          "one": 176,
+          "zero": 435,
+          "seats": 180,
+          "distinct_reviewers": 180,
+          "max_load": 1
+        },
+        "relay": {
+          "papers": 613,
+          "two": 0,
+          "one": 180,
+          "zero": 433,
+          "seats": 180,
+          "distinct_reviewers": 180,
+          "max_load": 1
+        }
+      },
+      "2": {
+        "greedy": {
+          "papers": 613,
+          "two": 32,
+          "one": 280,
+          "zero": 301,
+          "seats": 344,
+          "distinct_reviewers": 180,
+          "max_load": 2
+        },
+        "scarce": {
+          "papers": 613,
+          "two": 18,
+          "one": 308,
+          "zero": 287,
+          "seats": 344,
+          "distinct_reviewers": 180,
+          "max_load": 2
+        },
+        "relay": {
+          "papers": 613,
+          "two": 8,
+          "one": 328,
+          "zero": 277,
+          "seats": 344,
+          "distinct_reviewers": 180,
+          "max_load": 2
+        }
+      },
+      "3": {
+        "greedy": {
+          "papers": 613,
+          "two": 93,
+          "one": 290,
+          "zero": 230,
+          "seats": 476,
+          "distinct_reviewers": 180,
+          "max_load": 3
+        },
+        "scarce": {
+          "papers": 613,
+          "two": 75,
+          "one": 331,
+          "zero": 207,
+          "seats": 481,
+          "distinct_reviewers": 180,
+          "max_load": 3
+        },
+        "relay": {
+          "papers": 613,
+          "two": 73,
+          "one": 337,
+          "zero": 203,
+          "seats": 483,
+          "distinct_reviewers": 180,
+          "max_load": 3
+        }
+      },
+      "4": {
+        "greedy": {
+          "papers": 613,
+          "two": 155,
+          "one": 269,
+          "zero": 189,
+          "seats": 579,
+          "distinct_reviewers": 180,
+          "max_load": 4
+        },
+        "scarce": {
+          "papers": 613,
+          "two": 139,
+          "one": 307,
+          "zero": 167,
+          "seats": 585,
+          "distinct_reviewers": 180,
+          "max_load": 4
+        },
+        "relay": {
+          "papers": 613,
+          "two": 141,
+          "one": 308,
+          "zero": 164,
+          "seats": 590,
+          "distinct_reviewers": 180,
+          "max_load": 4
+        }
+      },
+      "5": {
+        "greedy": {
+          "papers": 613,
+          "two": 202,
+          "one": 246,
+          "zero": 165,
+          "seats": 650,
+          "distinct_reviewers": 180,
+          "max_load": 5
+        },
+        "scarce": {
+          "papers": 613,
+          "two": 202,
+          "one": 257,
+          "zero": 154,
+          "seats": 661,
+          "distinct_reviewers": 180,
+          "max_load": 5
+        },
+        "relay": {
+          "papers": 613,
+          "two": 205,
+          "one": 254,
+          "zero": 154,
+          "seats": 664,
+          "distinct_reviewers": 180,
+          "max_load": 5
+        }
+      },
+      "6": {
+        "greedy": {
+          "papers": 613,
+          "two": 239,
+          "one": 218,
+          "zero": 156,
+          "seats": 696,
+          "distinct_reviewers": 180,
+          "max_load": 6
+        },
+        "scarce": {
+          "papers": 613,
+          "two": 244,
+          "one": 219,
+          "zero": 150,
+          "seats": 707,
+          "distinct_reviewers": 180,
+          "max_load": 6
+        },
+        "relay": {
+          "papers": 613,
+          "two": 245,
+          "one": 218,
+          "zero": 150,
+          "seats": 708,
+          "distinct_reviewers": 180,
+          "max_load": 6
+        }
+      }
+    }
+  },
+  "2016": {
+    "reviewers": 161,
+    "papers": 442,
+    "yes": 800,
+    "shuffled_greedy_two_seats": {
+      "minimum": 26,
+      "median": 32.0,
+      "maximum": 37
+    },
+    "explicit_conflicts": null,
+    "by_capacity": {
+      "1": {
+        "greedy": {
+          "papers": 442,
+          "two": 6,
+          "one": 125,
+          "zero": 311,
+          "seats": 137,
+          "distinct_reviewers": 137,
+          "max_load": 1
+        },
+        "scarce": {
+          "papers": 442,
+          "two": 3,
+          "one": 131,
+          "zero": 308,
+          "seats": 137,
+          "distinct_reviewers": 137,
+          "max_load": 1
+        },
+        "relay": {
+          "papers": 442,
+          "two": 0,
+          "one": 137,
+          "zero": 305,
+          "seats": 137,
+          "distinct_reviewers": 137,
+          "max_load": 1
+        }
+      },
+      "2": {
+        "greedy": {
+          "papers": 442,
+          "two": 26,
+          "one": 203,
+          "zero": 213,
+          "seats": 255,
+          "distinct_reviewers": 137,
+          "max_load": 2
+        },
+        "scarce": {
+          "papers": 442,
+          "two": 21,
+          "one": 215,
+          "zero": 206,
+          "seats": 257,
+          "distinct_reviewers": 137,
+          "max_load": 2
+        },
+        "relay": {
+          "papers": 442,
+          "two": 17,
+          "one": 225,
+          "zero": 200,
+          "seats": 259,
+          "distinct_reviewers": 137,
+          "max_load": 2
+        }
+      },
+      "3": {
+        "greedy": {
+          "papers": 442,
+          "two": 68,
+          "one": 213,
+          "zero": 161,
+          "seats": 349,
+          "distinct_reviewers": 137,
+          "max_load": 3
+        },
+        "scarce": {
+          "papers": 442,
+          "two": 64,
+          "one": 225,
+          "zero": 153,
+          "seats": 353,
+          "distinct_reviewers": 137,
+          "max_load": 3
+        },
+        "relay": {
+          "papers": 442,
+          "two": 63,
+          "one": 230,
+          "zero": 149,
+          "seats": 356,
+          "distinct_reviewers": 137,
+          "max_load": 3
+        }
+      },
+      "4": {
+        "greedy": {
+          "papers": 442,
+          "two": 116,
+          "one": 186,
+          "zero": 140,
+          "seats": 418,
+          "distinct_reviewers": 137,
+          "max_load": 4
+        },
+        "scarce": {
+          "papers": 442,
+          "two": 108,
+          "one": 205,
+          "zero": 129,
+          "seats": 421,
+          "distinct_reviewers": 137,
+          "max_load": 4
+        },
+        "relay": {
+          "papers": 442,
+          "two": 112,
+          "one": 201,
+          "zero": 129,
+          "seats": 425,
+          "distinct_reviewers": 137,
+          "max_load": 4
+        }
+      },
+      "5": {
+        "greedy": {
+          "papers": 442,
+          "two": 149,
+          "one": 164,
+          "zero": 129,
+          "seats": 462,
+          "distinct_reviewers": 137,
+          "max_load": 5
+        },
+        "scarce": {
+          "papers": 442,
+          "two": 152,
+          "one": 166,
+          "zero": 124,
+          "seats": 470,
+          "distinct_reviewers": 137,
+          "max_load": 5
+        },
+        "relay": {
+          "papers": 442,
+          "two": 155,
+          "one": 163,
+          "zero": 124,
+          "seats": 473,
+          "distinct_reviewers": 137,
+          "max_load": 5
+        }
+      },
+      "6": {
+        "greedy": {
+          "papers": 442,
+          "two": 172,
+          "one": 146,
+          "zero": 124,
+          "seats": 490,
+          "distinct_reviewers": 137,
+          "max_load": 6
+        },
+        "scarce": {
+          "papers": 442,
+          "two": 177,
+          "one": 142,
+          "zero": 123,
+          "seats": 496,
+          "distinct_reviewers": 137,
+          "max_load": 6
+        },
+        "relay": {
+          "papers": 442,
+          "two": 178,
+          "one": 141,
+          "zero": 123,
+          "seats": 497,
+          "distinct_reviewers": 137,
+          "max_load": 6
+        }
+      }
+    }
+  },
+  "2021": {
+    "reviewers": 667,
+    "papers": 526,
+    "yes": 6665,
+    "shuffled_greedy_two_seats": {
+      "minimum": 459,
+      "median": 469.0,
+      "maximum": 478
+    },
+    "explicit_conflicts": 2945,
+    "by_capacity": {
+      "1": {
+        "greedy": {
+          "papers": 526,
+          "two": 162,
+          "one": 317,
+          "zero": 47,
+          "seats": 641,
+          "distinct_reviewers": 641,
+          "max_load": 1
+        },
+        "scarce": {
+          "papers": 526,
+          "two": 143,
+          "one": 361,
+          "zero": 22,
+          "seats": 647,
+          "distinct_reviewers": 647,
+          "max_load": 1
+        },
+        "relay": {
+          "papers": 526,
+          "two": 136,
+          "one": 378,
+          "zero": 12,
+          "seats": 650,
+          "distinct_reviewers": 650,
+          "max_load": 1
+        }
+      },
+      "2": {
+        "greedy": {
+          "papers": 526,
+          "two": 474,
+          "one": 41,
+          "zero": 11,
+          "seats": 989,
+          "distinct_reviewers": 641,
+          "max_load": 2
+        },
+        "scarce": {
+          "papers": 526,
+          "two": 499,
+          "one": 17,
+          "zero": 10,
+          "seats": 1015,
+          "distinct_reviewers": 647,
+          "max_load": 2
+        },
+        "relay": {
+          "papers": 526,
+          "two": 503,
+          "one": 13,
+          "zero": 10,
+          "seats": 1019,
+          "distinct_reviewers": 647,
+          "max_load": 2
+        }
+      },
+      "3": {
+        "greedy": {
+          "papers": 526,
+          "two": 504,
+          "one": 12,
+          "zero": 10,
+          "seats": 1020,
+          "distinct_reviewers": 641,
+          "max_load": 3
+        },
+        "scarce": {
+          "papers": 526,
+          "two": 507,
+          "one": 9,
+          "zero": 10,
+          "seats": 1023,
+          "distinct_reviewers": 647,
+          "max_load": 3
+        },
+        "relay": {
+          "papers": 526,
+          "two": 507,
+          "one": 9,
+          "zero": 10,
+          "seats": 1023,
+          "distinct_reviewers": 647,
+          "max_load": 3
+        }
+      },
+      "4": {
+        "greedy": {
+          "papers": 526,
+          "two": 507,
+          "one": 9,
+          "zero": 10,
+          "seats": 1023,
+          "distinct_reviewers": 641,
+          "max_load": 4
+        },
+        "scarce": {
+          "papers": 526,
+          "two": 507,
+          "one": 9,
+          "zero": 10,
+          "seats": 1023,
+          "distinct_reviewers": 647,
+          "max_load": 3
+        },
+        "relay": {
+          "papers": 526,
+          "two": 507,
+          "one": 9,
+          "zero": 10,
+          "seats": 1023,
+          "distinct_reviewers": 647,
+          "max_load": 3
+        }
+      },
+      "5": {
+        "greedy": {
+          "papers": 526,
+          "two": 507,
+          "one": 9,
+          "zero": 10,
+          "seats": 1023,
+          "distinct_reviewers": 641,
+          "max_load": 4
+        },
+        "scarce": {
+          "papers": 526,
+          "two": 507,
+          "one": 9,
+          "zero": 10,
+          "seats": 1023,
+          "distinct_reviewers": 647,
+          "max_load": 3
+        },
+        "relay": {
+          "papers": 526,
+          "two": 507,
+          "one": 9,
+          "zero": 10,
+          "seats": 1023,
+          "distinct_reviewers": 647,
+          "max_load": 3
+        }
+      },
+      "6": {
+        "greedy": {
+          "papers": 526,
+          "two": 507,
+          "one": 9,
+          "zero": 10,
+          "seats": 1023,
+          "distinct_reviewers": 641,
+          "max_load": 4
+        },
+        "scarce": {
+          "papers": 526,
+          "two": 507,
+          "one": 9,
+          "zero": 10,
+          "seats": 1023,
+          "distinct_reviewers": 647,
+          "max_load": 3
+        },
+        "relay": {
+          "papers": 526,
+          "two": 507,
+          "one": 9,
+          "zero": 10,
+          "seats": 1023,
+          "distinct_reviewers": 647,
+          "max_load": 3
+        }
+      }
+    }
+  }
+}
