@@ -1,0 +1,56 @@
+{
+  "positive": {
+    "identity": {
+      "camera": "NIKON D4",
+      "capture": "2015:11:28 07:07:18",
+      "archive_id": "ISS045-E-155026",
+      "article": "10.3390/jimaging5050054",
+      "figure": 2
+    },
+    "raw_dimensions": [
+      4940,
+      3292
+    ],
+    "panel_dimensions": [
+      744,
+      1054
+    ],
+    "geometry": {
+      "pairs": 518,
+      "fitting": 345,
+      "fit_inliers": 282,
+      "held_out": 173,
+      "held_out_inliers": 151,
+      "grid_cells": 9,
+      "affine": [
+        [
+          -0.173835,
+          0.923077,
+          116.890827
+        ],
+        [
+          -0.836352,
+          -0.219188,
+          1122.688938
+        ]
+      ],
+      "passed": true
+    }
+  },
+  "wrong_expected_hashes_rejected": 3,
+  "same_camera_previous_exposure": {
+    "timestamp": "2015:11:28 07:06:32",
+    "geometry": {
+      "pairs": 10,
+      "passed": false
+    },
+    "sha256": "eb8b221fd347694298e0e12cb6c49bf211b4a233b1a198b2377686d191b059ec"
+  },
+  "wrong_figure": {
+    "geometry": {
+      "pairs": 11,
+      "passed": false
+    },
+    "sha256": "e2e11a8ecb4e51616bf71b94692d96cf2544f346f8a0771656e9b7e342dad4ed"
+  }
+}
