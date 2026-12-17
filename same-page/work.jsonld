@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "urn:uuid:117ba951-f461-46c0-a63b-4cc12c4da737",
+  "version": 1,
+  "name": "Ai đi xe đạp nhiều hơn?",
+  "inLanguage": "vi",
+  "author": {
+    "@type": "Person",
+    "name": "Quackan"
+  },
+  "citation": "https://doi.org/10.24432/C5W894",
+  "workTranslation": [
+    {
+      "@id": "urn:uuid:117ba951-f461-46c0-a63b-4cc12c4da737#en",
+      "@type": "ScholarlyArticle",
+      "name": "Who took the extra bike trips?",
+      "inLanguage": "en",
+      "translationOfWork": {
+        "@id": "urn:uuid:117ba951-f461-46c0-a63b-4cc12c4da737"
+      }
+    }
+  ]
+}

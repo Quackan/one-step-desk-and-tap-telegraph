@@ -1,0 +1,41 @@
+{
+  "work": "urn:uuid:117ba951-f461-46c0-a63b-4cc12c4da737",
+  "version": 1,
+  "author": "Quackan",
+  "original": "vi",
+  "source": "https://doi.org/10.24432/C5W894",
+  "editions": {
+    "vi": {
+      "label": "Tiếng Việt",
+      "title": "Ai đi xe đạp nhiều hơn?",
+      "subtitle": "Số lượt thuê xe tại Capital Bikeshare tăng mạnh. Dữ liệu cho biết nhóm nào đóng góp nhiều nhất vào mức tăng đó.",
+      "lead": "Từ {y1} đến {y2}, số lượt thuê xe tăng từ {a} lên {b}. Trong {delta} lượt tăng thêm, khách đã đăng ký chiếm {part} lượt, tương đương {share}%.",
+      "figure": "Số lượt thuê xe theo nhóm",
+      "reg": "Khách đã đăng ký",
+      "cas": "Khách vãng lai",
+      "method": "Chúng tôi cộng số lượt thuê của từng nhóm theo năm. Cả {days} ngày đều có số liệu. Tổng của hai nhóm khớp với tổng số lượt thuê từng ngày.",
+      "limit": "Một người có thể thuê xe nhiều lần. Dữ liệu cho biết số lượt thuê, không cho biết có bao nhiêu người mới tham gia hoặc vì sao họ đi xe nhiều hơn.",
+      "methodName": "Cách tính",
+      "limitName": "Giới hạn",
+      "sourceName": "Nguồn dữ liệu",
+      "edition": "Bản gốc",
+      "notice": "OpenAI Codex soạn thảo, dịch và kiểm tra số liệu. Bản dịch chưa qua chuyên gia thẩm định."
+    },
+    "en": {
+      "label": "English",
+      "title": "Who took the extra bike trips?",
+      "subtitle": "Capital Bikeshare rentals rose sharply. The records show which group accounted for most of the increase.",
+      "lead": "From {y1} to {y2}, rentals rose from {a} to {b}. Of the {delta} additional rentals, registered users accounted for {part}, or {share}%.",
+      "figure": "Rentals by user group",
+      "reg": "Registered",
+      "cas": "Casual",
+      "method": "We summed each group’s rentals by year. All {days} days had records. The two groups added up to the reported daily total every day.",
+      "limit": "The same person can rent a bike many times. These records cannot tell us how many people joined or why people rode more.",
+      "methodName": "Method",
+      "limitName": "Limitations",
+      "sourceName": "Data source",
+      "edition": "Translation",
+      "notice": "OpenAI Codex wrote and translated this note and checked the figures. It has not had independent language review."
+    }
+  }
+}
