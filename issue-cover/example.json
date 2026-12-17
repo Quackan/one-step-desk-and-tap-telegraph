@@ -1,0 +1,41 @@
+{
+  "annual_fixed_cents": 225300,
+  "per_article_cents": 2100,
+  "reserve_months": 3,
+  "shock_percent": 25,
+  "missing_sponsors": 2,
+  "opening_cents": 0,
+  "volumes": [
+    401,
+    550,
+    529
+  ],
+  "sponsor_caps_cents": {
+    "small-1": 25000,
+    "small-2": 25000,
+    "small-3": 25000,
+    "small-4": 25000,
+    "small-5": 25000,
+    "small-6": 25000,
+    "small-7": 25000,
+    "small-8": 25000,
+    "standard-1": 75000,
+    "standard-2": 75000,
+    "standard-3": 75000,
+    "standard-4": 75000,
+    "standard-5": 75000,
+    "standard-6": 75000,
+    "standard-7": 75000,
+    "standard-8": 75000,
+    "standard-9": 75000,
+    "standard-10": 75000,
+    "large-1": 160000,
+    "large-2": 160000,
+    "large-3": 160000,
+    "large-4": 160000,
+    "large-5": 160000,
+    "large-6": 160000,
+    "large-7": 160000,
+    "large-8": 160000
+  }
+}

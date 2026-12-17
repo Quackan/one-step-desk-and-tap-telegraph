@@ -1,0 +1,72 @@
+{
+  "units": "US cents",
+  "loss_sets_checked": 1056,
+  "simulation": [
+    {
+      "articles": 401,
+      "author_fee": 0,
+      "opening": 0,
+      "stressed_cost": 1334250,
+      "protected_reserve": 333563,
+      "needed": 1667813,
+      "gap": 0,
+      "call_ceiling": 119636,
+      "after_losses": 1667816,
+      "proposal": "CONDITIONAL",
+      "simulated": {
+        "decision": "COVERED",
+        "cash_gap": 0,
+        "closing": 333566
+      }
+    },
+    {
+      "articles": 550,
+      "author_fee": 0,
+      "opening": 333566,
+      "stressed_cost": 1725375,
+      "protected_reserve": 431344,
+      "needed": 1823153,
+      "gap": 0,
+      "call_ceiling": 145526,
+      "after_losses": 1823156,
+      "proposal": "CONDITIONAL",
+      "simulated": {
+        "decision": "COVERED",
+        "cash_gap": 0,
+        "closing": 431347
+      }
+    },
+    {
+      "articles": 529,
+      "author_fee": 0,
+      "opening": 431347,
+      "stressed_cost": 1670250,
+      "protected_reserve": 417563,
+      "needed": 1656466,
+      "gap": 0,
+      "call_ceiling": 117745,
+      "after_losses": 1656470,
+      "proposal": "CONDITIONAL",
+      "simulated": {
+        "decision": "COVERED",
+        "cash_gap": 0,
+        "closing": 417567
+      }
+    }
+  ],
+  "unprotected_plan_losing_two": {
+    "decision": "HOLD",
+    "cash_gap": 179451,
+    "closing": null
+  },
+  "third_loss": {
+    "decision": "HOLD",
+    "cash_gap": 119633,
+    "closing": null
+  },
+  "extra_funds_needed_in_failed_plans": {
+    "cold_start_550": 246719,
+    "double_labour": 1010938,
+    "price_shock_50pct": 91375
+  }
+}
