@@ -1,0 +1,28 @@
+{
+  "fold0": {
+    "pin": "3ff04ba6f5675ef896c4d996e3bbed838fd4b2db706067f15f6bdf6f978df342",
+    "example": "10.1017/jfm.2014.675",
+    "membership": {
+      "tp": 1000,
+      "tn": 1000,
+      "fp": 0,
+      "fn": 0
+    },
+    "heldout_correct": 848,
+    "heldout_total": 1000,
+    "tamper_rejected": 4
+  },
+  "fold1": {
+    "pin": "ce0a8fd2a5cfdc8e523dfa0c4863593544c01c1207b9b672ff9cbbf03480cac9",
+    "example": "10.1017/jfm.2014.647",
+    "membership": {
+      "tp": 1000,
+      "tn": 1000,
+      "fp": 0,
+      "fn": 0
+    },
+    "heldout_correct": 864,
+    "heldout_total": 1000,
+    "tamper_rejected": 4
+  }
+}
