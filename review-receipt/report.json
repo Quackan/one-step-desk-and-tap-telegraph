@@ -1,0 +1,109 @@
+{
+  "calibration_human": 605,
+  "counts": {
+    "ai": {
+      "pass": 46,
+      "query": 1326
+    },
+    "ai / deepseek.v3-v1:0": {
+      "pass": 2,
+      "query": 341
+    },
+    "ai / gemini-2.5-flash": {
+      "pass": 1,
+      "query": 342
+    },
+    "ai / gemini-2.5-pro": {
+      "pass": 37,
+      "query": 306
+    },
+    "ai / iclr_2021": {
+      "pass": 10,
+      "query": 358
+    },
+    "ai / iclr_2022": {
+      "pass": 5,
+      "query": 299
+    },
+    "ai / neurips_2021": {
+      "pass": 17,
+      "query": 255
+    },
+    "ai / neurips_2022": {
+      "pass": 14,
+      "query": 414
+    },
+    "ai / qwen.qwen3-235b-a22b-2507-v1:0": {
+      "pass": 6,
+      "query": 337
+    },
+    "human": {
+      "pass": 599,
+      "query": 11
+    },
+    "human / human": {
+      "pass": 599,
+      "query": 11
+    },
+    "human / iclr_2021": {
+      "pass": 148
+    },
+    "human / iclr_2022": {
+      "pass": 159,
+      "query": 2
+    },
+    "human / neurips_2021": {
+      "pass": 111,
+      "query": 5
+    },
+    "human / neurips_2022": {
+      "pass": 181,
+      "query": 4
+    },
+    "rewrite": {
+      "abstain": 1,
+      "pass": 327,
+      "query": 2144
+    },
+    "rewrite / deepseek.v3-v1:0": {
+      "abstain": 1,
+      "pass": 88,
+      "query": 529
+    },
+    "rewrite / gemini-2.5-flash": {
+      "pass": 69,
+      "query": 549
+    },
+    "rewrite / gemini-2.5-pro": {
+      "pass": 130,
+      "query": 488
+    },
+    "rewrite / iclr_2021": {
+      "pass": 68,
+      "query": 524
+    },
+    "rewrite / iclr_2022": {
+      "abstain": 1,
+      "pass": 66,
+      "query": 577
+    },
+    "rewrite / neurips_2021": {
+      "pass": 74,
+      "query": 422
+    },
+    "rewrite / neurips_2022": {
+      "pass": 119,
+      "query": 621
+    },
+    "rewrite / qwen.qwen3-235b-a22b-2507-v1:0": {
+      "pass": 40,
+      "query": 578
+    }
+  },
+  "cut": -2.123698,
+  "fit": 13356,
+  "rows": 22165,
+  "source": "https://huggingface.co/datasets/Sem-Detect/ML_Conferences-Peer-Reviews/resolve/18b74b551670bff6b04e57570232a1694997863b/reviews/",
+  "test": 4454,
+  "test_submissions": 159
+}
